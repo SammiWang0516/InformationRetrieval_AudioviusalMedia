@@ -193,6 +193,15 @@ For every query, 50 candidate documents were pooled from BM25 results for the qu
 
 `prepare_evaluation.py` shows the pooling approach but does not reproduce the committed pool exactly: the committed file also pools the paired English query's BM25 results and uses different column names. The script that produced the committed pool still needs to be added.
 
+The original pool came only from BM25 and random documents, so the newer methods returned many unlabelled movies. The pool was expanded in two steps:
+
+| Step | Pairs added | Source |
+|---|---|---|
+| `prepare_additional_judgments.py` | 599 | Every unlabelled top-10 result of BM25 + translation, Dense (full), Dense (plot), and Hybrid at `alpha = 0.5` |
+| Hybrid weight sweep | 2 | Unlabelled top-10 results of Hybrid at `alpha = 0.4` |
+
+The expanded labels are in `data/evaluation/additional/combined_human_relevance_judgments.csv` (2,601 pairs). With them, every method's top 10 is fully labelled for every query.
+
 ## Baseline Retrieval
 
 `baseline_retrieval.py` implements two baselines over the English `retrieval_text` field:
@@ -208,7 +217,7 @@ python baseline_retrieval.py --query "a robot stranded on an island" --method bm
 
 ## Cross-Lingual Methods
 
-Both methods leave the English index unchanged and differ only in how the query reaches it.
+All three methods leave the English index unchanged and differ only in how the query reaches it.
 
 ### Translated-query BM25
 
@@ -235,6 +244,32 @@ The model averages its token vectors into one document vector, so every field di
 .venv\Scripts\python dense_retrieval.py --query "一個機器人困在荒島上" --text_mode plot
 ```
 
+### Hybrid retrieval
+
+`hybrid_retrieval.py` combines the two. It retrieves 100 candidates from translated-query BM25 and 100 from plot-only dense retrieval on the original query, scales each method's scores to 0–1, and ranks by
+
+```
+score = alpha × BM25 score + (1 − alpha) × dense score
+```
+
+`alpha = 0` is pure dense retrieval and `alpha = 1` is pure translated-query BM25. The default is `alpha = 0.4`, chosen with `tune_hybrid_weights.py`, which scores every `alpha` from 0 to 1 in steps of 0.1:
+
+| alpha | Known-item MRR@10, English / Chinese | Exploratory nDCG@10, English / Chinese |
+|---|---|---|
+| 0.0 (Dense plot) | 0.900 / 0.670 | 0.751 / 0.639 |
+| 0.2 | 1.000 / 0.810 | 0.733 / 0.639 |
+| 0.3 | 1.000 / 0.820 | 0.695 / 0.613 |
+| **0.4** | **1.000 / 0.911** | **0.648 / 0.594** |
+| 0.5 | 1.000 / 0.920 | 0.587 / 0.480 |
+| 0.6 | 1.000 / 0.930 | 0.448 / 0.419 |
+| 1.0 (BM25 + translation) | 0.950 / 0.920 | 0.347 / 0.350 |
+
+Lower `alpha` helps exploratory queries and higher `alpha` helps known-item queries. Above 0.4, exploratory quality falls sharply because the scaled BM25 scores outweigh the dense scores. `alpha = 0.4` keeps known-item accuracy at the 0.5 level and raises exploratory nDCG@10 by 0.06 (English) and 0.11 (Chinese). The sweep values change smoothly rather than peaking at one setting, but `alpha` was chosen on the same 40 queries reported below, so these results slightly favour the hybrid.
+
+```powershell
+.venv\Scripts\python tune_hybrid_weights.py
+```
+
 ## Running the Evaluation
 
 Score the original baselines:
@@ -247,9 +282,12 @@ Compare all methods:
 
 ```powershell
 .venv\Scripts\python evaluate_checkpoint.py `
-  --methods bm25,random,bm25_translated,dense_full,dense_plot `
-  --out data/evaluation/results/method_comparison.csv
+  --annotations data/evaluation/additional/combined_human_relevance_judgments.csv `
+  --methods bm25,random,bm25_translated,dense_full,dense_plot,hybrid `
+  --out data/evaluation/results/tuned_comparison.csv
 ```
+
+The hybrid uses `alpha = 0.4` unless `--hybrid_alpha` is given.
 
 The script evaluates only queries whose 50 candidates are all labelled, writes per-query metrics to the output file, and prints means overall and by language and query type.
 
@@ -265,6 +303,8 @@ MRR@10 uses only `target_doc_id`. Similar movies that were labelled 4 or 5 do no
 
 ## Checkpoint Results
 
+These BM25 results use the original 2,000-label pool. The method comparison below uses the expanded pool.
+
 | Queries | Method | nDCG@10 | MAP@10 | MRR@10 |
 |---|---|---|---|---|
 | English known-item | BM25 | 0.860 | 0.724 | 0.950 |
@@ -278,37 +318,37 @@ BM25 works well for English queries and returns nothing for Chinese queries. The
 
 ## Method Comparison Results
 
-All five methods on the same 40 queries. Known-item rows use MRR@10; exploratory rows use nDCG@10.
+All six methods on the same 40 queries, scored with the expanded pool (2,601 labels). Every method's top 10 is fully labelled, except BM25 on Chinese queries, which returns no results. Known-item rows use MRR@10; exploratory rows use nDCG@10. Per-query results are in `data/evaluation/results/tuned_comparison.csv`.
 
-| Queries | BM25 | BM25 + translation | Dense (full) | Dense (plot) | Random |
-|---|---|---|---|---|---|
-| English known-item (MRR@10) | 0.950 | 0.950 | 0.731 | 0.900 | 0.000 |
-| Chinese known-item (MRR@10) | 0.000 | **0.920** | 0.249 | 0.670 | 0.000 |
-| English exploratory (nDCG@10) | 0.752 | 0.752 | 0.230* | 0.301* | 0.014 |
-| Chinese exploratory (nDCG@10) | 0.000 | **0.483** | 0.090* | 0.145* | 0.024 |
-
-\* Fewer than 4 of each top 10 were judged, so these values underestimate the method.
+| Queries | BM25 | BM25 + translation | Dense (full) | Dense (plot) | Hybrid (`alpha = 0.4`) | Random |
+|---|---|---|---|---|---|---|
+| English known-item (MRR@10) | 0.950 | 0.950 | 0.731 | 0.900 | **1.000** | 0.000 |
+| Chinese known-item (MRR@10) | 0.000 | **0.920** | 0.249 | 0.670 | 0.911 | 0.000 |
+| English exploratory (nDCG@10) | 0.347 | 0.347 | 0.660 | **0.751** | 0.648 | 0.003 |
+| Chinese exploratory (nDCG@10) | 0.000 | 0.350 | 0.545 | **0.639** | 0.594 | 0.016 |
+| All 40 queries (nDCG@10) | 0.293 | 0.542 | 0.523 | 0.649 | **0.658** | 0.007 |
 
 English rows are identical for BM25 and BM25 + translation because English queries are not translated.
 
-Findings so far:
+Findings:
 
-- **Translated-query BM25 is the strongest method.** It ranks 9 of 10 Chinese known-item targets first, close to English performance, and shows no language bias.
-- **Dense retrieval works without translation but trails it.** With plot-only text it ranks 6 of 10 Chinese targets first and 8 of 10 in the top 10. Its two clear failures, *Anora* (rank 39) and *A Minecraft Movie* (rank 23), depend on specific cultural or wording cues.
+- **The hybrid is the strongest single method.** It has the best overall nDCG@10 and MRR@10 (0.956). It ranks 9 of 10 Chinese known-item targets first and all 10 within the top 10, and it recovers the two targets plot-only dense retrieval misses.
+- **Translated-query BM25 is best for finding a specific Chinese movie,** essentially tied with the hybrid (0.920 against 0.911). It is the weakest real method for exploratory queries.
+- **Plot-only dense retrieval is best for exploratory queries** in both languages, ahead of the hybrid by 0.10 (English) and 0.05 (Chinese). It misses two Chinese known-item targets, *Anora* (rank 39) and *A Minecraft Movie* (rank 23), which depend on specific cultural or wording cues.
+- **The expanded pool changed the exploratory picture.** With the original BM25-only pool, BM25 scored 0.752 on English exploratory queries. The new labels found many highly relevant movies that BM25 does not return, so its score fell to 0.347 and the dense methods moved ahead.
 - **Document text matters for dense retrieval.** Removing person names raised Chinese known-item MRR from 0.25 to 0.67 and English from 0.73 to 0.90.
-- **A language bias remains.** Chinese queries still return Chinese-language films 38% of the time with plot-only dense retrieval, against 6% for translated-query BM25.
-- **The exploratory comparison is unresolved.** Dense results are mostly unjudged, so labels are needed before drawing conclusions.
+- **A language bias remains.** Chinese-language films make up 7% of the collection but 68% of Chinese queries' top 10 with Dense (full), 38% with Dense (plot), 31% with the hybrid, and 6% with translated-query BM25.
 - **Each group has only 10 queries,** so one query moves MRR by up to 0.1. Large differences are reliable; differences under about 0.1 are not.
 
 ## Next Steps
 
 Each new method plugs into the same evaluation: it takes a query, returns a top-10 list, and is scored by `evaluate_checkpoint.py` with the existing labels.
 
-1. **Hybrid retrieval:** combine translated-query BM25 and dense scores. The two methods fail in different ways, and the hybrid also restores name matching that plot-only dense retrieval drops.
-2. **Judge new results:** label the dense method's unjudged top-10 documents so exploratory scores become reliable.
-3. **Reduce the remaining language bias:** try dropping non-English keywords from plot text, or a stronger model such as BGE-M3.
-4. **Image retrieval:** download backdrop and poster images, index them with an image–text model such as CLIP, and create a small set of image queries.
-5. **More queries:** expand the evaluation set, including Spanish queries, once the pipeline is stable.
+Done: hybrid retrieval, labelling every method's unjudged top-10 results, and tuning the hybrid weight.
+
+1. **Reduce the remaining language bias:** try dropping non-English keywords from plot text, or a stronger model such as BGE-M3.
+2. **Image retrieval:** download backdrop and poster images, index them with an image–text model such as CLIP, and create a small set of image queries.
+3. **More queries:** expand the evaluation set, including Spanish queries, once the pipeline is stable. Re-check the hybrid weight on the new queries, since `alpha = 0.4` was chosen on the current 40.
 
 ## Planned Collection Extension
 
