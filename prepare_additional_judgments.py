@@ -48,6 +48,7 @@ def main():
     args = SimpleNamespace(
         translated=TRANSLATED_PATH,
         dense_model="intfloat/multilingual-e5-base",
+        hybrid_alpha=0.5,  # The weight this judgment pool was built with.
     )  # Reuse the existing retrieval configuration.
 
     rankers = build_rankers(

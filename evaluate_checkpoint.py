@@ -186,9 +186,9 @@ def build_rankers(method_keys: list[str], documents: dict, args) -> dict:
             hybrid = HybridRetriever(
                 bm25,
                 dense,
-                alpha=0.5,
+                alpha=args.hybrid_alpha,
                 candidate_k=100,
-            )  # Combine BM25 and dense retrieval with equal weights.
+            )  # Weight BM25 by alpha and dense retrieval by 1 - alpha.
 
             rankers[key] = lambda query, hybrid=hybrid, translated=translated: [
                 doc_id
@@ -226,6 +226,13 @@ def main() -> None:
         help="Output of translate_queries.py, used by bm25_translated",
     )
     parser.add_argument("--dense_model", default="intfloat/multilingual-e5-base")
+    parser.add_argument(
+        "--hybrid_alpha",
+        type=float,
+        default=0.4,
+        help="BM25 weight in the hybrid (0 = dense only, 1 = BM25 only); "
+        "0.4 was chosen from tune_hybrid_weights.py",
+    )
     args = parser.parse_args()
 
     method_keys = [key.strip() for key in args.methods.split(",") if key.strip()]

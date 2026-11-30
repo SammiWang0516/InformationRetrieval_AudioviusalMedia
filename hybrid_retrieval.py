@@ -34,7 +34,7 @@ class HybridRetriever:
         self,
         bm25_ranker,
         dense_ranker,
-        alpha: float = 0.5,
+        alpha: float = 0.4,
         candidate_k: int = 100,
     ):
 
@@ -68,6 +68,22 @@ class HybridRetriever:
             candidate_k,
         )  # Retrieve movies using the original query.
 
+        return self.fuse(bm25_results, dense_results, self.alpha, top_k)
+
+
+    def fuse(
+        self,
+        bm25_results: list[tuple[str, float]],
+        dense_results: list[tuple[str, float]],
+        alpha: float,
+        top_k: int = 10,
+    ) -> list[tuple[str, float]]:
+        """Combine already-retrieved BM25 and dense candidates with weight alpha.
+
+        Kept separate from query() so a weight sweep can retrieve candidates
+        once per query and re-fuse them for every alpha.
+        """
+
         bm25_scores = normalize_scores(bm25_results)  # Normalize lexical scores.
         dense_scores = normalize_scores(dense_results)  # Normalize semantic scores.
 
@@ -81,8 +97,8 @@ class HybridRetriever:
             dense_score = dense_scores.get(doc_id, 0.0)  # Get its semantic score.
 
             score = (
-                self.alpha * bm25_score
-                + (1.0 - self.alpha) * dense_score
+                alpha * bm25_score
+                + (1.0 - alpha) * dense_score
             )  # Calculate the weighted hybrid score.
 
             hybrid_scores.append((doc_id, score))  # Save the movie and score.
