@@ -30,6 +30,9 @@ METHOD_NAMES = {
     "bm25_translated": "BM25+MT",
     "dense_full": "Dense-full",
     "dense_plot": "Dense-plot",
+    #==========================================================================================
+    "hybrid": "Hybrid",  # Add the hybrid retrieval method.
+    #==========================================================================================
 }
 
 # A missing label means "not judged"; it is scored like the lowest label (gain 0).
@@ -111,7 +114,9 @@ def print_summary(results: list[dict], label: str, methods: list[str]) -> None:
 def build_rankers(method_keys: list[str], documents: dict, args) -> dict:
     """Create a function per method that maps a query row to a top-10 doc list."""
     rankers = {}
-    needs_bm25 = {"bm25", "bm25_translated"} & set(method_keys)
+    #==========================================================================================
+    needs_bm25 = {"bm25", "bm25_translated", "hybrid"} & set(method_keys)  # Include hybrid.
+    #==========================================================================================
     bm25 = None
     if needs_bm25:
         index = build_index(documents)
@@ -152,6 +157,50 @@ def build_rankers(method_keys: list[str], documents: dict, args) -> dict:
             rankers[key] = lambda query, dense=dense: [
                 d for d, _ in dense.query(query["query"], 10)
             ]
+
+
+        #==========================================================================================
+        elif key == "hybrid":
+
+            from dense_retrieval import DenseRetriever  # Import the existing dense retriever.
+            from hybrid_retrieval import HybridRetriever  # Import our hybrid retriever.
+
+            translated_path = Path(args.translated)  # Locate the translated query file.
+
+            if not translated_path.is_file():  # Check whether translations exist.
+                raise FileNotFoundError(
+                    f"{translated_path} not found. Run translate_queries.py first."
+                )
+
+            translated = {
+                row["query_id"]: row["query_en"]
+                for row in read_csv(args.translated)
+            }  # Load the translated English queries.
+
+            dense = DenseRetriever(
+                documents,
+                args.dense_model,
+                "plot",
+            )  # Initialize the plot-based dense retriever.
+
+            hybrid = HybridRetriever(
+                bm25,
+                dense,
+                alpha=0.5,
+                candidate_k=100,
+            )  # Combine BM25 and dense retrieval with equal weights.
+
+            rankers[key] = lambda query, hybrid=hybrid, translated=translated: [
+                doc_id
+                for doc_id, _ in hybrid.query(
+                    query["query"],
+                    translated[query["query_id"]],
+                    top_k=10,
+                )
+            ]  # Return the hybrid top-10 document IDs.
+
+        #==========================================================================================
+
 
         else:
             raise ValueError(f"Unknown method '{key}'. Choose from {list(METHOD_NAMES)}")
