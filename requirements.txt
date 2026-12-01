@@ -10,3 +10,6 @@ sentence-transformers==6.3.0
 sentencepiece==0.2.3
 sacremoses==0.2.0
 numpy==2.5.5
+
+# Image retrieval (CLIP poster index).
+pillow==13.0.0
