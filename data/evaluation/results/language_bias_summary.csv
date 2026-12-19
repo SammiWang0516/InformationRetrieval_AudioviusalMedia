@@ -1,0 +1,10 @@
+query_language,method,returned_movies,zh_share,en_share
+en,BM25,200,0.055,0.485
+en,BM25+MT,200,0.055,0.485
+en,Dense-full,200,0.065,0.58
+en,Dense-plot,200,0.045,0.525
+en,Hybrid,200,0.04,0.495
+zh,BM25+MT,200,0.05,0.51
+zh,Dense-full,200,0.655,0.1
+zh,Dense-plot,200,0.325,0.235
+zh,Hybrid,200,0.27,0.275
