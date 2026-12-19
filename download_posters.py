@@ -42,6 +42,15 @@ def poster_file_name(doc_id: str) -> str:
     return doc_id.split(":", 1)[1] + ".jpg"
 
 
+def looks_like_image(content: bytes) -> bool:
+    """Return True if the bytes start with a JPEG, PNG, or WebP signature."""
+    return (
+        content[:3] == b"\xff\xd8\xff"
+        or content[:8] == b"\x89PNG\r\n\x1a\n"
+        or (content[:4] == b"RIFF" and content[8:12] == b"WEBP")
+    )
+
+
 def download(session: requests.Session, url: str, target: Path, retries: int) -> str:
     """Download one image to target; return 'downloaded' or an error message."""
     for attempt in range(1, retries + 1):
@@ -52,8 +61,10 @@ def download(session: requests.Session, url: str, target: Path, retries: int) ->
             if response.status_code == 429 or response.status_code >= 500:
                 raise requests.HTTPError(f"HTTP {response.status_code}")
             response.raise_for_status()
-            if not response.headers.get("Content-Type", "").startswith("image/"):
-                return f"error: not an image ({response.headers.get('Content-Type')})"
+            content_type = response.headers.get("Content-Type", "")
+            # The CDN occasionally omits Content-Type; then check the file signature.
+            if not (content_type.startswith("image/") or looks_like_image(response.content)):
+                return f"error: not an image ({content_type or 'no Content-Type'})"
 
             partial = target.with_suffix(".part")
             partial.write_bytes(response.content)

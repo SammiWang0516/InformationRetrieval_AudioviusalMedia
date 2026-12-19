@@ -4,7 +4,7 @@ This SI 650 / EECS 549 final project studies how users can find movies when they
 
 **Authors:** Sammi Wang and Kenny Wang
 
-**Final status:** 5,000 movies, 40 bilingual text queries, 2,601 graded query–movie relevance judgments, and 40 image queries. All six text methods, hybrid weight tuning, CLIP image retrieval, language exposure analysis, error analysis, and final visualizations are complete.
+**Final status:** 5,000 movies, 40 bilingual text queries, 2,601 graded query–movie relevance judgments, and 40 image queries. All six text methods, hybrid weight tuning, CLIP image retrieval (including a backdrop-index experiment), language exposure analysis, error analysis, and final visualizations are complete.
 
 The index deliberately stays English. Indexing the stored Chinese translations would turn the task into same-language retrieval and remove the cross-lingual problem, so each method instead changes how the query reaches the English index.
 
@@ -181,8 +181,10 @@ The retrieval and evaluation scripts sit alongside the collection scripts in the
 | `tune_hybrid_weights.py` | Sweep hybrid weights |
 | `download_posters.py` | Download movie posters |
 | `prepare_image_queries.py` | Prepare backdrop queries |
-| `image_retrieval.py` | Build the CLIP poster index and retrieve images |
+| `image_retrieval.py` | Build the CLIP poster index (optionally with backdrops) and retrieve images |
 | `evaluate_image_queries.py` | Evaluate known-target image retrieval |
+| `download_backdrops.py` | Download one backdrop per movie for the backdrop experiment |
+| `image_duplicates.py` | Detect copies of a query image among a movie's backdrops |
 | `analyze_language_bias.py` | Measure original-language exposure in top-10 results |
 | `analyze_errors.py` | Compare query-level performance and selected retrieval cases |
 | `plot_final_analysis.py` | Generate final figures |
@@ -386,17 +388,34 @@ Hybrid leads on all three aggregate metrics, but its nDCG advantage over Dense-p
 
 The `clip-ViT-B-32` image encoder maps backdrop queries and movie posters to a shared embedding space. Poster vectors are cached, and cosine similarity ranks the posters. The 40 image queries use known target movies: 10 targets selected from the known-item text query set and 30 randomly selected movie targets. Here, relevance means retrieving the exact target movie, rather than finding a visually similar movie.
 
+Each query is the most-voted TMDB backdrop with no language tag, which usually means no title or other text is printed on it. A query showing the title would let CLIP read the answer instead of recognising the film. The tag is not always correct: one selected backdrop showed its title in Malayalam script and ranked first. That movie is excluded in `prepare_image_queries.py` and replaced by the next random movie (IQ27, *I Know What You Did Last Summer*, rank 9), which lowered MRR@10 from 0.3229 to 0.3007.
+
 | Metric | Result |
 |---|---:|
-| Hit@1 | 0.275 (11/40) |
+| Hit@1 | 0.250 (10/40) |
 | Hit@10 | 0.400 (16/40) |
-| MRR@10 | 0.3229 |
+| MRR@10 | 0.3007 |
+
+Known-item targets, which are popular films, score MRR@10 0.467; random targets score 0.245.
 
 ![Cumulative image retrieval performance](figures/final_analysis/05_image_rank_curve.png)
 
 The example cases show a successful search (Inside Out 2, rank 1), a near miss (Anora, rank 6), and a lower-ranked correct film (A Minecraft Movie, rank 100). CLIP can recognize shared visual features, but similar appearance does not always identify the correct film.
 
 [View the image retrieval examples](figures/final_analysis/06_image_error_examples.png).
+
+### Backdrop experiment
+
+A poster often shares nothing visible with a scene, so we also tested indexing one backdrop per movie alongside its poster. A movie's score is its best-matching image, and the index still covers the same movies (4,997 posters and 4,928 backdrops).
+
+A query movie must not index a copy of its own query image. TMDB often stores one picture several times under different file names: plain, with the title printed on it, or cropped differently. A file-name check missed these copies and inflated MRR@10 to 0.391. `image_duplicates.py` now compares pixels: it slides a crop of one image over the other at several zoom levels and measures how well they line up. Its cutoff was set from 190 query–backdrop pairs checked by eye. `download_backdrops.py` indexes the first backdrop that is not the same picture, and all 40 final pairs were checked by eye. Four query movies are indexed by poster only: two have no other backdrop, and for two every backdrop is the same artwork as the query.
+
+| Index | MRR@10 | Hit@1 | Hit@10 | Median rank |
+|---|---:|---:|---:|---:|
+| Posters only | **0.3007** | **10/40** | 16/40 | **21** |
+| Posters + backdrops | 0.2755 | 9/40 | **17/40** | 38 |
+
+Adding backdrops did not help: 15 queries ranked better, 19 worse, and 6 the same (sign test p = 0.61). Backdrops help when the query scene resembles the indexed one, such as *Blazing Fists* (rank 1,527 to 1) and *Pushpa 2* (15 to 1). They hurt because every other movie also gains a second image that can outscore the right answer, such as *Brothers* (1 to 5) and *Anora* (6 to 53). Posters only therefore remains the main image method.
 
 ## Language Exposure Analysis
 
@@ -448,6 +467,16 @@ python analyze_errors.py
 python plot_final_analysis.py
 ```
 
+### Backdrop experiment (optional)
+
+```bash
+python download_backdrops.py
+python image_retrieval.py --build --sources posters,backdrops
+python evaluate_image_queries.py --sources posters,backdrops
+```
+
+`download_backdrops.py` skips backdrops already on disk. The index cache stores a hash of every image file, so a replaced image is re-encoded on the next build.
+
 ### Key outputs
 
 | File | Description |
@@ -455,6 +484,8 @@ python plot_final_analysis.py
 | `data/evaluation/results/tuned_comparison.csv` | Final per-query text evaluation |
 | `data/evaluation/results/alpha_sweep.csv` | Hybrid weight tuning |
 | `data/evaluation/results/image_results.csv` | Per-query CLIP ranks |
+| `data/evaluation/results/image_results_posters_backdrops.csv` | Per-query CLIP ranks with posters + backdrops |
+| `data/images/backdrops_manifest.csv` | Which backdrop each movie indexes, and why |
 | `data/evaluation/results/language_bias_rankings.csv` | Retrieved movie-language exposure records |
 | `data/evaluation/results/language_bias_summary.csv` | Summary of language exposure |
 | `data/evaluation/results/error_analysis_cases.csv` | Selected error cases |
@@ -466,8 +497,8 @@ python plot_final_analysis.py
 - Hybrid weights were selected and evaluated on the same query set, so the tuned scores are not independent test results.
 - Pooled relevance judgments do not cover the entire collection. The original judgment-pool generation script is not fully reproducible from the provided example, although the committed labels permit scoring.
 - Original language is an exposure diagnostic, not a direct measure of unfairness.
-- The image experiment measures exact-target retrieval from movie backdrops to posters, not general visual relevance.
-- Future work could evaluate intent-specific weights on held-out queries, collect more judgments and query languages, improve visual retrieval, and extend the collection to television series.
+- The image experiment measures exact-target retrieval from movie backdrops to posters, not general visual relevance. It has 40 queries, so one query changes MRR@10 by up to 0.025.
+- Future work could evaluate intent-specific weights on held-out queries, collect more judgments and query languages, improve visual retrieval with a larger image model such as CLIP ViT-L/14, and extend the collection to television series.
 
 ## Team Contributions
 

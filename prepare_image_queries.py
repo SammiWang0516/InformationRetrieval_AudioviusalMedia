@@ -15,6 +15,10 @@ For each movie the script picks one text-free backdrop: an image TMDB lists
 with no language, which normally means no title or other text is printed on
 it. A query showing the title would let CLIP read the answer instead of
 recognising the film. Among text-free backdrops the most-voted one is used.
+The tag is not always right, so every chosen backdrop was also checked by eye;
+movies whose backdrop still shows text are listed in EXCLUDED_MOVIES. An
+excluded random movie is replaced by the next qualifying movie in the shuffled
+order, in the same slot, so the other query IDs do not change.
 
 The query list is written to data/evaluation/image/image_queries.csv. It also
 records, for each movie, other movies whose posters look very similar (such as
@@ -22,7 +26,8 @@ sequels in one series), so near misses can be told apart from real failures.
 
 Backdrops are saved to data/images/queries/<query_id>.jpg. Like
 download_posters.py, the script skips files already on disk and can be
-re-run safely. Use --no_download to write the query list only.
+re-run safely; a query whose image URL changed since the last run is
+downloaded again. Use --no_download to write the query list only.
 """
 import argparse
 import csv
@@ -40,6 +45,12 @@ from download_posters import download
 IMAGE_BASE_URL = "https://image.tmdb.org/t/p"
 QUERY_SIZE = "w780"  # About 80 KB per backdrop; CLIP resizes to 224 px anyway.
 SIMILAR_POSTER_THRESHOLD = 0.85
+
+# Movies not to use as queries, with the reason (found by checking each image).
+EXCLUDED_MOVIES = {
+    "movie:1290703": "Oru Durooha Saahacharyathil: its only text-free backdrop "
+                     "shows the title in Malayalam script",
+}
 
 
 def read_csv(file_path: str) -> list[dict]:
@@ -115,6 +126,9 @@ def main() -> None:
 
     selected = []  # (doc_id, source, backdrop)
     for doc_id in targets:
+        if doc_id in EXCLUDED_MOVIES:
+            print(f"Skipping known-item target {doc_id}: {EXCLUDED_MOVIES[doc_id]}")
+            continue
         backdrop = text_free_backdrop(documents[doc_id], raw_dir)
         if doc_id not in position or backdrop is None:
             print(f"Skipping known-item target {doc_id}: no poster or no text-free backdrop.")
@@ -124,15 +138,29 @@ def main() -> None:
     # Draw random movies in a fixed shuffled order until enough qualify.
     pool = sorted(set(index_ids) - set(targets))
     random.Random(args.seed).shuffle(pool)
-    random_selected = 0
-    for doc_id in pool:
-        if random_selected == args.random_count:
+    # An excluded movie keeps its slot (None) and is filled from later in the order.
+    slots: list[tuple[str, dict] | None] = []
+    draws = iter(pool)
+    for doc_id in draws:
+        if len(slots) == args.random_count:
             break
         backdrop = text_free_backdrop(documents[doc_id], raw_dir)
         if backdrop is None:
             continue
-        selected.append((doc_id, "random", backdrop))
-        random_selected += 1
+        slots.append(None if doc_id in EXCLUDED_MOVIES else (doc_id, backdrop))
+        if doc_id in EXCLUDED_MOVIES:
+            print(f"Replacing random movie {doc_id}: {EXCLUDED_MOVIES[doc_id]}")
+    for number, slot in enumerate(slots):
+        if slot is not None:
+            continue
+        for doc_id in draws:
+            backdrop = text_free_backdrop(documents[doc_id], raw_dir)
+            if backdrop is not None and doc_id not in EXCLUDED_MOVIES:
+                slots[number] = (doc_id, backdrop)
+                break
+    for slot in slots:
+        if slot is not None:
+            selected.append((slot[0], "random", slot[1]))
 
     image_dir = Path(args.image_dir)
     rows = []
@@ -154,6 +182,11 @@ def main() -> None:
         })
 
     output = Path(args.out)
+    # Remember the previous image URL of each query, to re-download changed ones.
+    previous_urls = (
+        {row["query_id"]: row["image_url"] for row in read_csv(args.out)}
+        if output.is_file() else {}
+    )
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open("w", encoding="utf-8-sig", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=list(rows[0]))
@@ -175,8 +208,11 @@ def main() -> None:
     errors = 0
     for row in rows:
         target = Path(row["image_file"])
-        if target.is_file() and target.stat().st_size > 0:
+        changed = previous_urls.get(row["query_id"], row["image_url"]) != row["image_url"]
+        if target.is_file() and target.stat().st_size > 0 and not changed:
             continue
+        if changed:
+            print(f"  {row['query_id']}: query movie changed, downloading its new image")
         status = download(session, row["image_url"], target, retries=3)
         if status != "downloaded":
             errors += 1

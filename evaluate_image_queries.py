@@ -23,7 +23,7 @@ from pathlib import Path
 import numpy as np
 
 from baseline_retrieval import load_documents
-from image_retrieval import ImageRetriever
+from image_retrieval import ImageRetriever, parse_sources
 
 
 def read_csv(file_path: str) -> list[dict]:
@@ -50,7 +50,17 @@ def main() -> None:
     parser.add_argument("--data", default="data/processed/documents.jsonl")
     parser.add_argument("--queries", default="data/evaluation/image/image_queries.csv")
     parser.add_argument("--model", default="clip-ViT-B-32")
-    parser.add_argument("--out", default="data/evaluation/results/image_results.csv")
+    parser.add_argument(
+        "--sources",
+        default="posters",
+        help="Comma-separated image sources to search: posters, backdrops",
+    )
+    parser.add_argument(
+        "--out",
+        default=None,
+        help="Defaults to image_results.csv for posters only, "
+        "otherwise image_results_<sources>.csv",
+    )
     args = parser.parse_args()
 
     documents = load_documents(args.data)
@@ -63,12 +73,17 @@ def main() -> None:
             "Run prepare_image_queries.py to download them."
         )
 
-    retriever = ImageRetriever(documents, args.model)
+    sources = parse_sources(args.sources)
+    if args.out is None:
+        suffix = "" if sources == ("posters",) else "_" + "_".join(sources)
+        args.out = f"data/evaluation/results/image_results{suffix}.csv"
+
+    retriever = ImageRetriever(documents, args.model, sources)
     results = []
 
     for query in queries:
         target = query["doc_id"]
-        scores = retriever.doc_vectors @ retriever.encode_image(query["image_file"])
+        scores = retriever.score_all(retriever.encode_image(query["image_file"]))
         order = np.argsort(-scores, kind="stable")
         ranked_ids = [retriever.doc_ids[i] for i in order]
         rank = ranked_ids.index(target) + 1  # Rank among all posters.
@@ -94,7 +109,8 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(results)
 
-    print(f"\nImage retrieval ({args.model}, {len(retriever.doc_ids)} posters):")
+    counts = ", ".join(f"{len(ids)} {s}" for s, ids in retriever.source_ids.items())
+    print(f"\nImage retrieval ({args.model}, {len(retriever.doc_ids)} movies: {counts}):")
     summarize(results, "all queries")
     for source in sorted({row["source"] for row in results}):
         summarize([row for row in results if row["source"] == source], source)
