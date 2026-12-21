@@ -1,16 +1,20 @@
 # Multilingual Audiovisual Media Retrieval
 
-This project studies cross-lingual retrieval of English media metadata from multilingual queries: a user describes a movie in Chinese or English (Spanish planned), and the system searches an English-only catalog. Image queries are also in scope. We compare lexical retrieval, translated-query retrieval, and multilingual semantic retrieval, all scored with the same queries, relevance labels, and evaluation script.
+This SI 650 / EECS 549 final project studies how users can find movies when they remember a description or visual scene but not necessarily the title. The text system searches English metadata using English or Chinese queries. We compare lexical retrieval, translated-query BM25, multilingual dense retrieval, and hybrid retrieval on the same evaluation set. A separate CLIP experiment retrieves movie posters from backdrop images.
+
+**Authors:** Sammi Wang and Kenny Wang
+
+**Final status:** 5,000 movies, 40 bilingual text queries, 2,601 graded query–movie relevance judgments, and 40 image queries. All six text methods, hybrid weight tuning, CLIP image retrieval (including a backdrop-index experiment), language exposure analysis, error analysis, and final visualizations are complete.
 
 The index deliberately stays English. Indexing the stored Chinese translations would turn the task into same-language retrieval and remove the cross-lingual problem, so each method instead changes how the query reaches the English index.
 
 ## Current Scope
 
-- **Query languages:** English and Chinese first. Spanish queries may be added later. Because documents stay in English, a new language needs only new queries, not a new index. The saved TMDB responses already contain Spanish translations for most movies (about 64% in a 300-movie sample), so no extra collection is needed to write Spanish queries.
-- **Image queries:** in scope. A user submits a movie image and the system returns matching titles. Backdrops or screenshots are preferred over posters as queries, because a poster query would trivially match the identical poster in the collection.
-- **Query set:** the 40 bilingual queries in `data/evaluation/checkpoint/` are the official evaluation set. The set will be expanded later.
+- **Query languages:** English and Chinese. Spanish queries may be added later. Because documents stay in English, a new language needs only new queries, not a new index. The saved TMDB responses already contain Spanish translations for most movies (about 64% in a 300-movie sample), so no extra collection is needed to write Spanish queries.
+- **Image queries:** implemented and evaluated using CLIP. A user submits a movie image and the system returns matching titles. Backdrops or screenshots are preferred over posters as queries, because a poster query would trivially match the identical poster in the collection.
+- **Query set:** the 40 bilingual queries in `data/evaluation/checkpoint/` are the official evaluation set. The final text evaluation uses these 40 queries.
 
-The current work focuses on building the document collection from The Movie Database (TMDB). The collection script is implemented for movies. TV series will be added through the corresponding TMDB TV endpoints. Animation will be identified using TMDB genre ID `16`; it may be either a movie or a television series.
+The completed TMDB collection contains 5,000 movies released in 2024–2026. Television series and additional query languages remain possible future extensions.
 
 ## Data Selection
 
@@ -47,12 +51,15 @@ flowchart LR
     classDef completed fill:#d9ead3,stroke:#38761d,stroke-width:2px,color:#000000;
     classDef checkpoint fill:#fff2cc,stroke:#bf9000,stroke-width:2px,color:#000000;
     classDef planned fill:#eeeeee,stroke:#999999,stroke-width:1px,stroke-dasharray:4 3,color:#000000;
-    class A,B,C,D,E,F,R,G,H,I,K,M completed;
+    N --> O["Final text evaluation<br/>and error analysis"]
+    L --> P["40 image queries<br/>and CLIP evaluation"]
+    O --> Q["Final results<br/>and visualizations"]
+    P --> Q
+    class A,B,C,D,E,F,R,G,H,I,K,M,N,L,O,P,Q completed;
     class J checkpoint;
-    class N,L planned;
 ```
 
-Green blocks are implemented and tested; grey dashed blocks are planned. The collection contains 5,000 movies released 2024–2026. The baselines, translated-query BM25, and multilingual dense retrieval have been evaluated on all 40 queries.
+Green blocks are implemented and tested. All six text methods have been evaluated on the same 40 text queries. Image retrieval was evaluated separately on 40 image queries.
 
 Raw candidate metadata is retained even when a movie does not pass the bilingual filter. This allows the collection process to be audited and resumed without requesting the same details again.
 
@@ -83,7 +90,15 @@ python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 ```
 
-Run the scripts with `.venv\Scripts\python`. The translation and embedding models download from Hugging Face on first use. Encoding the collection needs several GB of free memory.
+On macOS or Linux, use:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+Run scripts from the repository root with the virtual environment activated. The translation and embedding models download from Hugging Face on first use. Encoding the collection needs several GB of free memory. Cached embeddings are stored under `data/indexes/`.
 
 Create a `.env` file in the project folder:
 
@@ -113,7 +128,7 @@ python collect_tmdb_movies.py `
 
 The collector saves each API response as it is received. If the program is interrupted, running the same command again reuses valid files already stored on disk. Previously accepted IDs are reconstructed from the saved metadata, so increasing the target from 20 to 5,000 does not create duplicate documents.
 
-## Output Structure
+## Output Structure (Collection and Original Checkpoint)
 
 ```text
 project_proposal/
@@ -161,6 +176,18 @@ The retrieval and evaluation scripts sit alongside the collection scripts in the
 | `dense_retrieval.py` | Multilingual dense retrieval |
 | `evaluate_checkpoint.py` | Scores any combination of methods |
 | `prepare_evaluation.py` | Example of building the judging pool |
+| `prepare_additional_judgments.py` | Expand the relevance judgment pool |
+| `hybrid_retrieval.py` | Combine translated BM25 and dense-plot scores |
+| `tune_hybrid_weights.py` | Sweep hybrid weights |
+| `download_posters.py` | Download movie posters |
+| `prepare_image_queries.py` | Prepare backdrop queries |
+| `image_retrieval.py` | Build the CLIP poster index (optionally with backdrops) and retrieve images |
+| `evaluate_image_queries.py` | Evaluate known-target image retrieval |
+| `download_backdrops.py` | Download one backdrop per movie for the backdrop experiment |
+| `image_duplicates.py` | Detect copies of a query image among a movie's backdrops |
+| `analyze_language_bias.py` | Measure original-language exposure in top-10 results |
+| `analyze_errors.py` | Compare query-level performance and selected retrieval cases |
+| `plot_final_analysis.py` | Generate final figures |
 
 `accepted_movies.json` is an index of qualifying records. The complete metadata remains under `raw/details/movie/`. Image paths and video references are stored as metadata, but the associated media files are not downloaded during this stage.
 
@@ -200,7 +227,7 @@ The original pool came only from BM25 and random documents, so the newer methods
 | `prepare_additional_judgments.py` | 599 | Every unlabelled top-10 result of BM25 + translation, Dense (full), Dense (plot), and Hybrid at `alpha = 0.5` |
 | Hybrid weight sweep | 2 | Unlabelled top-10 results of Hybrid at `alpha = 0.4` |
 
-The expanded labels are in `data/evaluation/additional/combined_human_relevance_judgments.csv` (2,601 pairs). With them, every method's top 10 is fully labelled for every query.
+The expanded labels are in `data/evaluation/additional/combined_human_relevance_judgments.csv` (2,601 pairs). With them, all returned top-10 results of the six final text methods are labelled. BM25 returned no results for Chinese queries.
 
 ## Baseline Retrieval
 
@@ -332,24 +359,147 @@ English rows are identical for BM25 and BM25 + translation because English queri
 
 Findings:
 
-- **The hybrid is the strongest single method.** It has the best overall nDCG@10 and MRR@10 (0.956). It ranks 9 of 10 Chinese known-item targets first and all 10 within the top 10, and it recovers the two targets plot-only dense retrieval misses.
-- **Translated-query BM25 is best for finding a specific Chinese movie,** essentially tied with the hybrid (0.920 against 0.911). It is the weakest real method for exploratory queries.
+- **The hybrid has the highest aggregate scores in this evaluation.** It has the best overall nDCG@10 and MRR@10 (0.956). It ranks 9 of 10 Chinese known-item targets first and all 10 within the top 10, and it recovers the two targets plot-only dense retrieval misses.
+- **Translated-query BM25 is best for finding a specific Chinese movie,** essentially tied with the hybrid (0.920 against 0.911). Its exploratory performance is lower than the dense methods.
 - **Plot-only dense retrieval is best for exploratory queries** in both languages, ahead of the hybrid by 0.10 (English) and 0.05 (Chinese). It misses two Chinese known-item targets, *Anora* (rank 39) and *A Minecraft Movie* (rank 23), which depend on specific cultural or wording cues.
 - **The expanded pool changed the exploratory picture.** With the original BM25-only pool, BM25 scored 0.752 on English exploratory queries. The new labels found many highly relevant movies that BM25 does not return, so its score fell to 0.347 and the dense methods moved ahead.
 - **Document text matters for dense retrieval.** Removing person names raised Chinese known-item MRR from 0.25 to 0.67 and English from 0.73 to 0.90.
 - **A language bias remains.** Chinese-language films make up 7% of the collection but 68% of Chinese queries' top 10 with Dense (full), 38% with Dense (plot), 31% with the hybrid, and 6% with translated-query BM25.
-- **Each group has only 10 queries,** so one query moves MRR by up to 0.1. Large differences are reliable; differences under about 0.1 are not.
+- **Each group has only 10 queries,** so one query moves MRR by up to 0.1. The results are descriptive, not significance tests. Larger independent query sets are needed to assess reliability.
 
-## Next Steps
+## Final Overall Text Retrieval Results
 
-Each new method plugs into the same evaluation: it takes a query, returns a top-10 list, and is scored by `evaluate_checkpoint.py` with the existing labels.
+| Method | nDCG@10 (40 queries) | MAP@10 (40 queries) | MRR@10 (20 known-item queries) |
+|---|---:|---:|---:|
+| Random | 0.0072 | 0.0025 | 0.0000 |
+| BM25 | 0.2933 | 0.2300 | 0.4750 |
+| BM25 + translation | 0.5420 | 0.4078 | 0.9350 |
+| Dense-full | 0.5234 | 0.3218 | 0.4899 |
+| Dense-plot | 0.6488 | 0.4570 | 0.7850 |
+| Hybrid (alpha = 0.4) | **0.6577** | **0.4771** | **0.9556** |
 
-Done: hybrid retrieval, labelling every method's unjudged top-10 results, and tuning the hybrid weight.
+![Overall score matrix](figures/final_analysis/01_score_matrix.png)
 
-1. **Reduce the remaining language bias:** try dropping non-English keywords from plot text, or a stronger model such as BGE-M3.
-2. **Image retrieval:** download backdrop and poster images, index them with an image–text model such as CLIP, and create a small set of image queries.
-3. **More queries:** expand the evaluation set, including Spanish queries, once the pipeline is stable. Re-check the hybrid weight on the new queries, since `alpha = 0.4` was chosen on the current 40.
+Hybrid leads on all three aggregate metrics, but its nDCG advantage over Dense-plot is only 0.0089. The language and intent breakdown explains the trade-off more clearly.
 
-## Planned Collection Extension
+![Language and search-intent comparison](figures/final_analysis/02_language_gap.png)
 
-The next collection step will add television series using `/discover/tv` and `/tv/{series_id}`. Each normalized record will use a composite identifier such as `movie:129` or `tv:1399` so movie and TV identifiers cannot conflict. Records with genre ID `16` will be marked with `is_animation: true` rather than treated as a separate TMDB media type.
+## Image Retrieval (CLIP)
+
+The `clip-ViT-B-32` image encoder maps backdrop queries and movie posters to a shared embedding space. Poster vectors are cached, and cosine similarity ranks the posters. The 40 image queries use known target movies: 10 targets selected from the known-item text query set and 30 randomly selected movie targets. Here, relevance means retrieving the exact target movie, rather than finding a visually similar movie.
+
+Each query is the most-voted TMDB backdrop with no language tag, which usually means no title or other text is printed on it. A query showing the title would let CLIP read the answer instead of recognising the film. The tag is not always correct: one selected backdrop showed its title in Malayalam script and ranked first. That movie is excluded in `prepare_image_queries.py` and replaced by the next random movie (IQ27, *I Know What You Did Last Summer*, rank 9), which lowered MRR@10 from 0.3229 to 0.3007.
+
+| Metric | Result |
+|---|---:|
+| Hit@1 | 0.250 (10/40) |
+| Hit@10 | 0.400 (16/40) |
+| MRR@10 | 0.3007 |
+
+Known-item targets, which are popular films, score MRR@10 0.467; random targets score 0.245.
+
+![Cumulative image retrieval performance](figures/final_analysis/05_image_rank_curve.png)
+
+The example cases show a successful search (Inside Out 2, rank 1), a near miss (Anora, rank 6), and a lower-ranked correct film (A Minecraft Movie, rank 100). CLIP can recognize shared visual features, but similar appearance does not always identify the correct film.
+
+[View the image retrieval examples](figures/final_analysis/06_image_error_examples.png).
+
+### Backdrop experiment
+
+A poster often shares nothing visible with a scene, so we also tested indexing one backdrop per movie alongside its poster. A movie's score is its best-matching image, and the index still covers the same movies (4,997 posters and 4,928 backdrops).
+
+A query movie must not index a copy of its own query image. TMDB often stores one picture several times under different file names: plain, with the title printed on it, or cropped differently. A file-name check missed these copies and inflated MRR@10 to 0.391. `image_duplicates.py` now compares pixels: it slides a crop of one image over the other at several zoom levels and measures how well they line up. Its cutoff was set from 190 query–backdrop pairs checked by eye. `download_backdrops.py` indexes the first backdrop that is not the same picture, and all 40 final pairs were checked by eye. Four query movies are indexed by poster only: two have no other backdrop, and for two every backdrop is the same artwork as the query.
+
+| Index | MRR@10 | Hit@1 | Hit@10 | Median rank |
+|---|---:|---:|---:|---:|
+| Posters only | **0.3007** | **10/40** | 16/40 | **21** |
+| Posters + backdrops | 0.2755 | 9/40 | **17/40** | 38 |
+
+Adding backdrops did not help: 15 queries ranked better, 19 worse, and 6 the same (sign test p = 0.61). Backdrops help when the query scene resembles the indexed one, such as *Blazing Fists* (rank 1,527 to 1) and *Pushpa 2* (15 to 1). They hurt because every other movie also gains a second image that can outscore the right answer, such as *Brothers* (1 to 5) and *Anora* (6 to 53). Posters only therefore remains the main image method.
+
+## Language Exposure Analysis
+
+Original-language codes `zh` and `cn` cover 334 of 5,000 movies (6.68%). We measured the share of retrieved top-10 result slots from these languages, separately by query language. Each successful method has 200 result slots per query language (20 queries × 10).
+
+| Method | English-query exposure | Chinese-query exposure |
+|---|---:|---:|
+| BM25 | 6.0% | No results |
+| BM25 + translation | 6.0% | 6.0% |
+| Dense-full | 7.5% | 67.5% |
+| Dense-plot | 5.5% | 38.5% |
+| Hybrid | 5.0% | 31.0% |
+
+The dense methods retrieve Chinese-language films disproportionately often for Chinese queries, even though the indexed metadata is English. Translation and hybrid retrieval reduce this imbalance relative to Dense-full. These percentages measure exposure, not fairness or relevance by themselves.
+
+## Query-Level Error Analysis
+
+| Intent | Hybrid wins | Ties | Dense-plot wins |
+|---|---:|---:|---:|
+| Known-item (RR@10) | 6 | 14 | 0 |
+| Exploratory (nDCG@10) | 3 | 0 | 17 |
+
+- Q018, A Minecraft Movie: Hybrid placed the target at rank 1; Dense-plot missed the top 10.
+- Q014, Anora: translated BM25 placed the target at rank 5, Hybrid at rank 9, and Dense-plot missed the top 10.
+- Q027, fantasy adventures: Dense-plot nDCG@10 was 0.765, compared with 0.461 for Hybrid.
+
+These comparisons suggest using query intent to guide retrieval weights rather than assuming one fixed hybrid weight works best for every search.
+
+[Hybrid weight sweep](figures/final_analysis/03_hybrid_weight_sweep.png) · [Query-level trade-offs](figures/final_analysis/04_query_level_tradeoffs.png)
+
+## Reproducing the Final Results
+
+Run the following commands from the repository root after activating the environment and installing `requirements.txt`. The repository includes the processed documents, saved query sets, relevance judgments, result CSVs, poster images, and query backdrops. The first retrieval run may download models and build the embedding indexes. To inspect committed results without recomputing embeddings, run the plotting script on the saved CSV files.
+
+### Text evaluation and tuning
+
+```bash
+python translate_queries.py
+python tune_hybrid_weights.py
+python evaluate_checkpoint.py --annotations data/evaluation/additional/combined_human_relevance_judgments.csv --methods bm25,random,bm25_translated,dense_full,dense_plot,hybrid --out data/evaluation/results/tuned_comparison.csv
+```
+
+### Image evaluation and final analysis
+
+```bash
+python evaluate_image_queries.py
+python analyze_language_bias.py
+python analyze_errors.py
+python plot_final_analysis.py
+```
+
+### Backdrop experiment (optional)
+
+```bash
+python download_backdrops.py
+python image_retrieval.py --build --sources posters,backdrops
+python evaluate_image_queries.py --sources posters,backdrops
+```
+
+`download_backdrops.py` skips backdrops already on disk. The index cache stores a hash of every image file, so a replaced image is re-encoded on the next build.
+
+### Key outputs
+
+| File | Description |
+|---|---|
+| `data/evaluation/results/tuned_comparison.csv` | Final per-query text evaluation |
+| `data/evaluation/results/alpha_sweep.csv` | Hybrid weight tuning |
+| `data/evaluation/results/image_results.csv` | Per-query CLIP ranks |
+| `data/evaluation/results/image_results_posters_backdrops.csv` | Per-query CLIP ranks with posters + backdrops |
+| `data/images/backdrops_manifest.csv` | Which backdrop each movie indexes, and why |
+| `data/evaluation/results/language_bias_rankings.csv` | Retrieved movie-language exposure records |
+| `data/evaluation/results/language_bias_summary.csv` | Summary of language exposure |
+| `data/evaluation/results/error_analysis_cases.csv` | Selected error cases |
+| `figures/final_analysis/` | Six final figures |
+
+## Limitations and Future Work
+
+- The 40 text queries cover only 20 underlying information needs. Each language and intent group has 10 queries.
+- Hybrid weights were selected and evaluated on the same query set, so the tuned scores are not independent test results.
+- Pooled relevance judgments do not cover the entire collection. The original judgment-pool generation script is not fully reproducible from the provided example, although the committed labels permit scoring.
+- Original language is an exposure diagnostic, not a direct measure of unfairness.
+- The image experiment measures exact-target retrieval from movie backdrops to posters, not general visual relevance. It has 40 queries, so one query changes MRR@10 by up to 0.025.
+- Future work could evaluate intent-specific weights on held-out queries, collect more judgments and query languages, improve visual retrieval with a larger image model such as CLIP ViT-L/14, and extend the collection to television series.
+
+## Team Contributions
+
+Sammi Wang and Kenny Wang contributed equally to the project, including planning, data preparation, relevance judgment, retrieval implementation, evaluation, and result interpretation.

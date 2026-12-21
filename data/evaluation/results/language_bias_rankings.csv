@@ -1,0 +1,1801 @@
+query_id,query_language,query_type,method,rank,doc_id,title,movie_language
+Q001,en,known-item,BM25,1,movie:687163,Project Hail Mary,en
+Q001,en,known-item,BM25,2,movie:605722,Long Distance,en
+Q001,en,known-item,BM25,3,movie:1130875,Operation Taco Gary's,en
+Q001,en,known-item,BM25,4,movie:1023915,2073,en
+Q001,en,known-item,BM25,5,movie:1437707,Unstoppable,zh
+Q001,en,known-item,BM25,6,movie:959646,Zombie Land Saga: Yumeginga Paradise,ja
+Q001,en,known-item,BM25,7,movie:1333141,Lesbian Space Princess,en
+Q001,en,known-item,BM25,8,movie:1275987,Don't You Let Me Go,es
+Q001,en,known-item,BM25,9,movie:1698869,Alien Disclosure Day,en
+Q001,en,known-item,BM25,10,movie:1148677,Doraemon the Movie: Nobita's Earth Symphony,ja
+Q001,en,known-item,BM25+MT,1,movie:687163,Project Hail Mary,en
+Q001,en,known-item,BM25+MT,2,movie:605722,Long Distance,en
+Q001,en,known-item,BM25+MT,3,movie:1130875,Operation Taco Gary's,en
+Q001,en,known-item,BM25+MT,4,movie:1023915,2073,en
+Q001,en,known-item,BM25+MT,5,movie:1437707,Unstoppable,zh
+Q001,en,known-item,BM25+MT,6,movie:959646,Zombie Land Saga: Yumeginga Paradise,ja
+Q001,en,known-item,BM25+MT,7,movie:1333141,Lesbian Space Princess,en
+Q001,en,known-item,BM25+MT,8,movie:1275987,Don't You Let Me Go,es
+Q001,en,known-item,BM25+MT,9,movie:1698869,Alien Disclosure Day,en
+Q001,en,known-item,BM25+MT,10,movie:1148677,Doraemon the Movie: Nobita's Earth Symphony,ja
+Q002,zh,known-item,BM25+MT,1,movie:687163,Project Hail Mary,en
+Q002,zh,known-item,BM25+MT,2,movie:1698869,Alien Disclosure Day,en
+Q002,zh,known-item,BM25+MT,3,movie:605722,Long Distance,en
+Q002,zh,known-item,BM25+MT,4,movie:931349,Ash,en
+Q002,zh,known-item,BM25+MT,5,movie:454639,Masters of the Universe,en
+Q002,zh,known-item,BM25+MT,6,movie:693134,Dune: Part Two,en
+Q002,zh,known-item,BM25+MT,7,movie:653346,Kingdom of the Planet of the Apes,en
+Q002,zh,known-item,BM25+MT,8,movie:1500531,Shinsei Galverse,ja
+Q002,zh,known-item,BM25+MT,9,movie:1315772,Minions & Monsters,en
+Q002,zh,known-item,BM25+MT,10,movie:1448497,Ocean with David Attenborough,en
+Q003,en,known-item,BM25,1,movie:1184918,The Wild Robot,en
+Q003,en,known-item,BM25,2,movie:1214140,Monster Island,en
+Q003,en,known-item,BM25,3,movie:1201753,Get Away,en
+Q003,en,known-item,BM25,4,movie:1234821,Jurassic World Rebirth,en
+Q003,en,known-item,BM25,5,movie:890216,Pacific,es
+Q003,en,known-item,BM25,6,movie:1786344,Sudden Rain,cn
+Q003,en,known-item,BM25,7,movie:1239121,Secret Lives of Orangutans,en
+Q003,en,known-item,BM25,8,movie:1315405,Hanami,pt
+Q003,en,known-item,BM25,9,movie:1559123,Until We Meet Again,ja
+Q003,en,known-item,BM25,10,movie:1423756,The Land That Time Forgot,en
+Q003,en,known-item,BM25+MT,1,movie:1184918,The Wild Robot,en
+Q003,en,known-item,BM25+MT,2,movie:1214140,Monster Island,en
+Q003,en,known-item,BM25+MT,3,movie:1201753,Get Away,en
+Q003,en,known-item,BM25+MT,4,movie:1234821,Jurassic World Rebirth,en
+Q003,en,known-item,BM25+MT,5,movie:890216,Pacific,es
+Q003,en,known-item,BM25+MT,6,movie:1786344,Sudden Rain,cn
+Q003,en,known-item,BM25+MT,7,movie:1239121,Secret Lives of Orangutans,en
+Q003,en,known-item,BM25+MT,8,movie:1315405,Hanami,pt
+Q003,en,known-item,BM25+MT,9,movie:1559123,Until We Meet Again,ja
+Q003,en,known-item,BM25+MT,10,movie:1423756,The Land That Time Forgot,en
+Q004,zh,known-item,BM25+MT,1,movie:1184918,The Wild Robot,en
+Q004,zh,known-item,BM25+MT,2,movie:1266800,The Desert Child,fr
+Q004,zh,known-item,BM25+MT,3,movie:1432706,Bury the Devil,en
+Q004,zh,known-item,BM25+MT,4,movie:1239121,Secret Lives of Orangutans,en
+Q004,zh,known-item,BM25+MT,5,movie:537921,Fixed,en
+Q004,zh,known-item,BM25+MT,6,movie:1214069,A Dog Named Palma 2,ru
+Q004,zh,known-item,BM25+MT,7,movie:1249435,New Life,zh
+Q004,zh,known-item,BM25+MT,8,movie:1467486,You and Idol Precure♪ the Movie For You! Our Kirakilala Concert!,ja
+Q004,zh,known-item,BM25+MT,9,movie:1705081,Luiza's Desert,pt
+Q004,zh,known-item,BM25+MT,10,movie:1258626,Face Off 7: One Wish,vi
+Q005,en,known-item,BM25,1,movie:1022789,Inside Out 2,en
+Q005,en,known-item,BM25,2,movie:1064307,Spermageddon,no
+Q005,en,known-item,BM25,3,movie:1235137,Boys Go to Jupiter,en
+Q005,en,known-item,BM25,4,movie:1290205,Flat Girls,th
+Q005,en,known-item,BM25,5,movie:610219,The Fire Inside,en
+Q005,en,known-item,BM25,6,movie:1154304,Buffalo Kids,es
+Q005,en,known-item,BM25,7,movie:971606,Out of My Mind,en
+Q005,en,known-item,BM25,8,movie:914206,The Beast,fr
+Q005,en,known-item,BM25,9,movie:1355755,An Almost Christmas Story,en
+Q005,en,known-item,BM25,10,movie:967847,Ghostbusters: Frozen Empire,en
+Q005,en,known-item,BM25+MT,1,movie:1022789,Inside Out 2,en
+Q005,en,known-item,BM25+MT,2,movie:1064307,Spermageddon,no
+Q005,en,known-item,BM25+MT,3,movie:1235137,Boys Go to Jupiter,en
+Q005,en,known-item,BM25+MT,4,movie:1290205,Flat Girls,th
+Q005,en,known-item,BM25+MT,5,movie:610219,The Fire Inside,en
+Q005,en,known-item,BM25+MT,6,movie:1154304,Buffalo Kids,es
+Q005,en,known-item,BM25+MT,7,movie:971606,Out of My Mind,en
+Q005,en,known-item,BM25+MT,8,movie:914206,The Beast,fr
+Q005,en,known-item,BM25+MT,9,movie:1355755,An Almost Christmas Story,en
+Q005,en,known-item,BM25+MT,10,movie:967847,Ghostbusters: Frozen Empire,en
+Q006,zh,known-item,BM25+MT,1,movie:1022789,Inside Out 2,en
+Q006,zh,known-item,BM25+MT,2,movie:1159311,My Hero Academia: You're Next,ja
+Q006,zh,known-item,BM25+MT,3,movie:1208491,Zak & Wowo: The Legend of Lendarys,fr
+Q006,zh,known-item,BM25+MT,4,movie:1445043,Bleed for Past,zh
+Q006,zh,known-item,BM25+MT,5,movie:1221061,Sound of Falling,de
+Q006,zh,known-item,BM25+MT,6,movie:1379520,Rule Breakers,en
+Q006,zh,known-item,BM25+MT,7,movie:1452267,cocoon - One Summer of Girlhood,ja
+Q006,zh,known-item,BM25+MT,8,movie:1500099,Versa,en
+Q006,zh,known-item,BM25+MT,9,movie:1236419,Piece by Piece,en
+Q006,zh,known-item,BM25+MT,10,movie:1537768,Girls Remix in Halloween Party,ja
+Q007,en,known-item,BM25,1,movie:823219,Flow,lv
+Q007,en,known-item,BM25,2,movie:1020829,Wild Foxes,fr
+Q007,en,known-item,BM25,3,movie:1659077,Adgwa-Ata,xx
+Q007,en,known-item,BM25,4,movie:1329578,Dream Animals the Movie,ja
+Q007,en,known-item,BM25,5,movie:1493680,Full Nest,xx
+Q007,en,known-item,BM25,6,movie:1030588,Ghost Cat Anzu,ja
+Q007,en,known-item,BM25,7,movie:1252428,Anaconda,zh
+Q007,en,known-item,BM25,8,movie:567811,10 Lives,en
+Q007,en,known-item,BM25,9,movie:1285965,Dangerous Animals,en
+Q007,en,known-item,BM25,10,movie:1205229,Night of the Zoopocalypse,en
+Q007,en,known-item,BM25+MT,1,movie:823219,Flow,lv
+Q007,en,known-item,BM25+MT,2,movie:1020829,Wild Foxes,fr
+Q007,en,known-item,BM25+MT,3,movie:1659077,Adgwa-Ata,xx
+Q007,en,known-item,BM25+MT,4,movie:1329578,Dream Animals the Movie,ja
+Q007,en,known-item,BM25+MT,5,movie:1493680,Full Nest,xx
+Q007,en,known-item,BM25+MT,6,movie:1030588,Ghost Cat Anzu,ja
+Q007,en,known-item,BM25+MT,7,movie:1252428,Anaconda,zh
+Q007,en,known-item,BM25+MT,8,movie:567811,10 Lives,en
+Q007,en,known-item,BM25+MT,9,movie:1285965,Dangerous Animals,en
+Q007,en,known-item,BM25+MT,10,movie:1205229,Night of the Zoopocalypse,en
+Q008,zh,known-item,BM25+MT,1,movie:823219,Flow,lv
+Q008,zh,known-item,BM25+MT,2,movie:1493680,Full Nest,xx
+Q008,zh,known-item,BM25+MT,3,movie:1601885,Light Pillar,zh
+Q008,zh,known-item,BM25+MT,4,movie:636706,Spaceman,en
+Q008,zh,known-item,BM25+MT,5,movie:567811,10 Lives,en
+Q008,zh,known-item,BM25+MT,6,movie:974397,My Freaky Family,en
+Q008,zh,known-item,BM25+MT,7,movie:1329578,Dream Animals the Movie,ja
+Q008,zh,known-item,BM25+MT,8,movie:1046758,Sew Torn,en
+Q008,zh,known-item,BM25+MT,9,movie:683367,The Squirrel,fi
+Q008,zh,known-item,BM25+MT,10,movie:1604628,Wild London,en
+Q009,en,known-item,BM25,1,movie:1537690,Busted Water Pipes,zh
+Q009,en,known-item,BM25,2,movie:774370,Dog Man,en
+Q009,en,known-item,BM25,3,movie:1130022,Sovereign,en
+Q009,en,known-item,BM25,4,movie:1468013,Body Blow,en
+Q009,en,known-item,BM25,5,movie:1374534,Almost Cops,nl
+Q009,en,known-item,BM25,6,movie:1572604,The Finder,zh
+Q009,en,known-item,BM25,7,movie:573435,Bad Boys: Ride or Die,en
+Q009,en,known-item,BM25,8,movie:1266798,Dog 51,fr
+Q009,en,known-item,BM25,9,movie:1241934,Mob Cops,en
+Q009,en,known-item,BM25,10,movie:1545621,Detective Conan: Fallen Angel of the Highway,ja
+Q009,en,known-item,BM25+MT,1,movie:1537690,Busted Water Pipes,zh
+Q009,en,known-item,BM25+MT,2,movie:774370,Dog Man,en
+Q009,en,known-item,BM25+MT,3,movie:1130022,Sovereign,en
+Q009,en,known-item,BM25+MT,4,movie:1468013,Body Blow,en
+Q009,en,known-item,BM25+MT,5,movie:1374534,Almost Cops,nl
+Q009,en,known-item,BM25+MT,6,movie:1572604,The Finder,zh
+Q009,en,known-item,BM25+MT,7,movie:573435,Bad Boys: Ride or Die,en
+Q009,en,known-item,BM25+MT,8,movie:1266798,Dog 51,fr
+Q009,en,known-item,BM25+MT,9,movie:1241934,Mob Cops,en
+Q009,en,known-item,BM25+MT,10,movie:1545621,Detective Conan: Fallen Angel of the Highway,ja
+Q010,zh,known-item,BM25+MT,1,movie:774370,Dog Man,en
+Q010,zh,known-item,BM25+MT,2,movie:1341685,Jailbreak: Love on the Run,en
+Q010,zh,known-item,BM25+MT,3,movie:715222,27,hu
+Q010,zh,known-item,BM25+MT,4,movie:1439112,Muzzle: City of Wolves,en
+Q010,zh,known-item,BM25+MT,5,movie:1263337,Heart of the Beast,en
+Q010,zh,known-item,BM25+MT,6,movie:1233208,Santosh,fr
+Q010,zh,known-item,BM25+MT,7,movie:338969,The Toxic Avenger Unrated,en
+Q010,zh,known-item,BM25+MT,8,movie:1058424,Hope,ko
+Q010,zh,known-item,BM25+MT,9,movie:1033148,Die My Love,en
+Q010,zh,known-item,BM25+MT,10,movie:1081003,Supergirl,en
+Q011,en,known-item,BM25,1,movie:402431,Wicked,en
+Q011,en,known-item,BM25,2,movie:1463232,I Have a Secret,ja
+Q011,en,known-item,BM25,3,movie:1473279,The Sunflower's Bloom,tl
+Q011,en,known-item,BM25,4,movie:1465948,"No Matter What, I Love You",ja
+Q011,en,known-item,BM25,5,movie:1119377,Xeno,en
+Q011,en,known-item,BM25,6,movie:574451,Turtles All the Way Down,en
+Q011,en,known-item,BM25,7,movie:1113466,Camera,en
+Q011,en,known-item,BM25,8,movie:1591675,Look Back,ja
+Q011,en,known-item,BM25,9,movie:1523145,Your Heart Will Be Broken,ru
+Q011,en,known-item,BM25,10,movie:1257407,When the Light Breaks,is
+Q011,en,known-item,BM25+MT,1,movie:402431,Wicked,en
+Q011,en,known-item,BM25+MT,2,movie:1463232,I Have a Secret,ja
+Q011,en,known-item,BM25+MT,3,movie:1473279,The Sunflower's Bloom,tl
+Q011,en,known-item,BM25+MT,4,movie:1465948,"No Matter What, I Love You",ja
+Q011,en,known-item,BM25+MT,5,movie:1119377,Xeno,en
+Q011,en,known-item,BM25+MT,6,movie:574451,Turtles All the Way Down,en
+Q011,en,known-item,BM25+MT,7,movie:1113466,Camera,en
+Q011,en,known-item,BM25+MT,8,movie:1591675,Look Back,ja
+Q011,en,known-item,BM25+MT,9,movie:1523145,Your Heart Will Be Broken,ru
+Q011,en,known-item,BM25+MT,10,movie:1257407,When the Light Breaks,is
+Q012,zh,known-item,BM25+MT,1,movie:402431,Wicked,en
+Q012,zh,known-item,BM25+MT,2,movie:1463232,I Have a Secret,ja
+Q012,zh,known-item,BM25+MT,3,movie:1591675,Look Back,ja
+Q012,zh,known-item,BM25+MT,4,movie:1416811,Tom Green: I Got a Mule!,en
+Q012,zh,known-item,BM25+MT,5,movie:1244492,Look Back,ja
+Q012,zh,known-item,BM25+MT,6,movie:934866,Bad Genius,en
+Q012,zh,known-item,BM25+MT,7,movie:1421461,Ladies & Gentlemen... 50 Years of SNL Music,en
+Q012,zh,known-item,BM25+MT,8,movie:1523145,Your Heart Will Be Broken,ru
+Q012,zh,known-item,BM25+MT,9,movie:536097,Rogue Trooper,en
+Q012,zh,known-item,BM25+MT,10,movie:971606,Out of My Mind,en
+Q013,en,known-item,BM25,1,movie:1064213,Anora,en
+Q013,en,known-item,BM25,2,movie:1285660,Son of a Rich,tr
+Q013,en,known-item,BM25,3,movie:1706450,Our Child,en
+Q013,en,known-item,BM25,4,movie:1590780,My Lying Lover,tr
+Q013,en,known-item,BM25,5,movie:1114919,Smoking Tigers,en
+Q013,en,known-item,BM25,6,movie:1585239,Club Kid,en
+Q013,en,known-item,BM25,7,movie:1418522,Delicious,de
+Q013,en,known-item,BM25,8,movie:1376484,Roid,bn
+Q013,en,known-item,BM25,9,movie:1230085,Ashes,tr
+Q013,en,known-item,BM25,10,movie:1411778,Sugar Mama,en
+Q013,en,known-item,BM25+MT,1,movie:1064213,Anora,en
+Q013,en,known-item,BM25+MT,2,movie:1285660,Son of a Rich,tr
+Q013,en,known-item,BM25+MT,3,movie:1706450,Our Child,en
+Q013,en,known-item,BM25+MT,4,movie:1590780,My Lying Lover,tr
+Q013,en,known-item,BM25+MT,5,movie:1114919,Smoking Tigers,en
+Q013,en,known-item,BM25+MT,6,movie:1585239,Club Kid,en
+Q013,en,known-item,BM25+MT,7,movie:1418522,Delicious,de
+Q013,en,known-item,BM25+MT,8,movie:1376484,Roid,bn
+Q013,en,known-item,BM25+MT,9,movie:1230085,Ashes,tr
+Q013,en,known-item,BM25+MT,10,movie:1411778,Sugar Mama,en
+Q014,zh,known-item,BM25+MT,1,movie:1285660,Son of a Rich,tr
+Q014,zh,known-item,BM25+MT,2,movie:1787570,Changed Forever,en
+Q014,zh,known-item,BM25+MT,3,movie:1661910,Penguin,et
+Q014,zh,known-item,BM25+MT,4,movie:1187058,Munjya,hi
+Q014,zh,known-item,BM25+MT,5,movie:1064213,Anora,en
+Q014,zh,known-item,BM25+MT,6,movie:1572017,Love and Wine,en
+Q014,zh,known-item,BM25+MT,7,movie:1269315,Eel,zh
+Q014,zh,known-item,BM25+MT,8,movie:1093231,Mother of the Bride,en
+Q014,zh,known-item,BM25+MT,9,movie:1091862,Black Diamond,en
+Q014,zh,known-item,BM25+MT,10,movie:1230085,Ashes,tr
+Q015,en,known-item,BM25,1,movie:933260,The Substance,en
+Q015,en,known-item,BM25,2,movie:1233506,The Incredible Shrinking Man,fr
+Q015,en,known-item,BM25,3,movie:1572017,Love and Wine,en
+Q015,en,known-item,BM25,4,movie:1186563,The Friend,en
+Q015,en,known-item,BM25,5,movie:687163,Project Hail Mary,en
+Q015,en,known-item,BM25,6,movie:1047884,Family Matters,zh
+Q015,en,known-item,BM25,7,movie:1179505,Make a Girl,ja
+Q015,en,known-item,BM25,8,movie:1076178,Pond,de
+Q015,en,known-item,BM25,9,movie:1285366,Shape of My Heart,ja
+Q015,en,known-item,BM25,10,movie:1309584,A Daughter,it
+Q015,en,known-item,BM25+MT,1,movie:933260,The Substance,en
+Q015,en,known-item,BM25+MT,2,movie:1233506,The Incredible Shrinking Man,fr
+Q015,en,known-item,BM25+MT,3,movie:1572017,Love and Wine,en
+Q015,en,known-item,BM25+MT,4,movie:1186563,The Friend,en
+Q015,en,known-item,BM25+MT,5,movie:687163,Project Hail Mary,en
+Q015,en,known-item,BM25+MT,6,movie:1047884,Family Matters,zh
+Q015,en,known-item,BM25+MT,7,movie:1179505,Make a Girl,ja
+Q015,en,known-item,BM25+MT,8,movie:1076178,Pond,de
+Q015,en,known-item,BM25+MT,9,movie:1285366,Shape of My Heart,ja
+Q015,en,known-item,BM25+MT,10,movie:1309584,A Daughter,it
+Q016,zh,known-item,BM25+MT,1,movie:933260,The Substance,en
+Q016,zh,known-item,BM25+MT,2,movie:1047884,Family Matters,zh
+Q016,zh,known-item,BM25+MT,3,movie:927547,All We Imagine as Light,ml
+Q016,zh,known-item,BM25+MT,4,movie:1470473,Erogenesis,en
+Q016,zh,known-item,BM25+MT,5,movie:947891,My Old Ass,en
+Q016,zh,known-item,BM25+MT,6,movie:1304096,Horror Express,ko
+Q016,zh,known-item,BM25+MT,7,movie:1569364,Zara Larsson - Up Close,sv
+Q016,zh,known-item,BM25+MT,8,movie:1301874,Windless,bg
+Q016,zh,known-item,BM25+MT,9,movie:1476682,Gail Daughtry and the Celebrity Sex Pass,en
+Q016,zh,known-item,BM25+MT,10,movie:1437195,Livestream from Hell,en
+Q017,en,known-item,BM25,1,movie:950387,A Minecraft Movie,en
+Q017,en,known-item,BM25,2,movie:1720684,Tales of the Bizarre: 2026 Summer Special,ja
+Q017,en,known-item,BM25,3,movie:1521352,Sai: Disaster,ja
+Q017,en,known-item,BM25,4,movie:793058,Hi-Five,ko
+Q017,en,known-item,BM25,5,movie:1715543,A Sense of Dread,en
+Q017,en,known-item,BM25,6,movie:1298727,The Volunteers: The Battle of Life and Death,zh
+Q017,en,known-item,BM25,7,movie:1465063,Forgotten Island,en
+Q017,en,known-item,BM25,8,movie:1466747,Portal in the Pines,en
+Q017,en,known-item,BM25,9,movie:1147416,"Miraculous World: London, at the Edge of Time",fr
+Q017,en,known-item,BM25,10,movie:1322752,COLORFUL STAGE! The Movie: A Miku Who Can't Sing,ja
+Q017,en,known-item,BM25+MT,1,movie:950387,A Minecraft Movie,en
+Q017,en,known-item,BM25+MT,2,movie:1720684,Tales of the Bizarre: 2026 Summer Special,ja
+Q017,en,known-item,BM25+MT,3,movie:1521352,Sai: Disaster,ja
+Q017,en,known-item,BM25+MT,4,movie:793058,Hi-Five,ko
+Q017,en,known-item,BM25+MT,5,movie:1715543,A Sense of Dread,en
+Q017,en,known-item,BM25+MT,6,movie:1298727,The Volunteers: The Battle of Life and Death,zh
+Q017,en,known-item,BM25+MT,7,movie:1465063,Forgotten Island,en
+Q017,en,known-item,BM25+MT,8,movie:1466747,Portal in the Pines,en
+Q017,en,known-item,BM25+MT,9,movie:1147416,"Miraculous World: London, at the Edge of Time",fr
+Q017,en,known-item,BM25+MT,10,movie:1322752,COLORFUL STAGE! The Movie: A Miku Who Can't Sing,ja
+Q018,zh,known-item,BM25+MT,1,movie:950387,A Minecraft Movie,en
+Q018,zh,known-item,BM25+MT,2,movie:1720684,Tales of the Bizarre: 2026 Summer Special,ja
+Q018,zh,known-item,BM25+MT,3,movie:1147416,"Miraculous World: London, at the Edge of Time",fr
+Q018,zh,known-item,BM25+MT,4,movie:1521352,Sai: Disaster,ja
+Q018,zh,known-item,BM25+MT,5,movie:1715543,A Sense of Dread,en
+Q018,zh,known-item,BM25+MT,6,movie:1037035,Janet Planet,en
+Q018,zh,known-item,BM25+MT,7,movie:1298727,The Volunteers: The Battle of Life and Death,zh
+Q018,zh,known-item,BM25+MT,8,movie:1147400,"Miraculous World: Paris, Tales of Shadybug and Claw Noir",fr
+Q018,zh,known-item,BM25+MT,9,movie:1322752,COLORFUL STAGE! The Movie: A Miku Who Can't Sing,ja
+Q018,zh,known-item,BM25+MT,10,movie:793058,Hi-Five,ko
+Q019,en,known-item,BM25,1,movie:552524,Lilo & Stitch,en
+Q019,en,known-item,BM25,2,movie:1119377,Xeno,en
+Q019,en,known-item,BM25,3,movie:626412,Alienoid: Return to the Future,ko
+Q019,en,known-item,BM25,4,movie:605722,Long Distance,en
+Q019,en,known-item,BM25,5,movie:1395661,Feels Like Home,hu
+Q019,en,known-item,BM25,6,movie:917496,Beetlejuice Beetlejuice,en
+Q019,en,known-item,BM25,7,movie:1217954,Lucy Lost,fr
+Q019,en,known-item,BM25,8,movie:1429592,All About Corinne,fr
+Q019,en,known-item,BM25,9,movie:1175351,Bosco,en
+Q019,en,known-item,BM25,10,movie:1546343,Love Is a Dog's Best Friend,en
+Q019,en,known-item,BM25+MT,1,movie:552524,Lilo & Stitch,en
+Q019,en,known-item,BM25+MT,2,movie:1119377,Xeno,en
+Q019,en,known-item,BM25+MT,3,movie:626412,Alienoid: Return to the Future,ko
+Q019,en,known-item,BM25+MT,4,movie:605722,Long Distance,en
+Q019,en,known-item,BM25+MT,5,movie:1395661,Feels Like Home,hu
+Q019,en,known-item,BM25+MT,6,movie:917496,Beetlejuice Beetlejuice,en
+Q019,en,known-item,BM25+MT,7,movie:1217954,Lucy Lost,fr
+Q019,en,known-item,BM25+MT,8,movie:1429592,All About Corinne,fr
+Q019,en,known-item,BM25+MT,9,movie:1175351,Bosco,en
+Q019,en,known-item,BM25+MT,10,movie:1546343,Love Is a Dog's Best Friend,en
+Q020,zh,known-item,BM25+MT,1,movie:552524,Lilo & Stitch,en
+Q020,zh,known-item,BM25+MT,2,movie:1463232,I Have a Secret,ja
+Q020,zh,known-item,BM25+MT,3,movie:1383673,Don't Hang Up,en
+Q020,zh,known-item,BM25+MT,4,movie:1227694,Snow Bear,xx
+Q020,zh,known-item,BM25+MT,5,movie:1555986,Mira,da
+Q020,zh,known-item,BM25+MT,6,movie:1395661,Feels Like Home,hu
+Q020,zh,known-item,BM25+MT,7,movie:1425714,Mieruko-chan,ja
+Q020,zh,known-item,BM25+MT,8,movie:1179505,Make a Girl,ja
+Q020,zh,known-item,BM25+MT,9,movie:1336415,D(e)ad,en
+Q020,zh,known-item,BM25+MT,10,movie:1022789,Inside Out 2,en
+Q021,en,exploratory,BM25,1,movie:1319522,Gohan,th
+Q021,en,exploratory,BM25,2,movie:1205229,Night of the Zoopocalypse,en
+Q021,en,exploratory,BM25,3,movie:898335,Collective Monologue,es
+Q021,en,exploratory,BM25,4,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q021,en,exploratory,BM25,5,movie:1241894,Woodwalkers,de
+Q021,en,exploratory,BM25,6,movie:1653973,Our Walls,sl
+Q021,en,exploratory,BM25,7,movie:1239115,Warlord,en
+Q021,en,exploratory,BM25,8,movie:1572116,Monster Mia,en
+Q021,en,exploratory,BM25,9,movie:1295415,Mutant,zh
+Q021,en,exploratory,BM25,10,movie:1660526,Please,en
+Q021,en,exploratory,BM25+MT,1,movie:1319522,Gohan,th
+Q021,en,exploratory,BM25+MT,2,movie:1205229,Night of the Zoopocalypse,en
+Q021,en,exploratory,BM25+MT,3,movie:898335,Collective Monologue,es
+Q021,en,exploratory,BM25+MT,4,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q021,en,exploratory,BM25+MT,5,movie:1241894,Woodwalkers,de
+Q021,en,exploratory,BM25+MT,6,movie:1653973,Our Walls,sl
+Q021,en,exploratory,BM25+MT,7,movie:1239115,Warlord,en
+Q021,en,exploratory,BM25+MT,8,movie:1572116,Monster Mia,en
+Q021,en,exploratory,BM25+MT,9,movie:1295415,Mutant,zh
+Q021,en,exploratory,BM25+MT,10,movie:1660526,Please,en
+Q022,zh,exploratory,BM25+MT,1,movie:1241894,Woodwalkers,de
+Q022,zh,exploratory,BM25+MT,2,movie:1319522,Gohan,th
+Q022,zh,exploratory,BM25+MT,3,movie:1374686,Light of the World,en
+Q022,zh,exploratory,BM25+MT,4,movie:1653973,Our Walls,sl
+Q022,zh,exploratory,BM25+MT,5,movie:1660526,Please,en
+Q022,zh,exploratory,BM25+MT,6,movie:1205229,Night of the Zoopocalypse,en
+Q022,zh,exploratory,BM25+MT,7,movie:1481390,Curious Tales of a Temple,zh
+Q022,zh,exploratory,BM25+MT,8,movie:898335,Collective Monologue,es
+Q022,zh,exploratory,BM25+MT,9,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q022,zh,exploratory,BM25+MT,10,movie:1487864,Nando Between Two Worlds - A Sintonia Film,pt
+Q023,en,exploratory,BM25,1,movie:1590097,Afterlight,en
+Q023,en,exploratory,BM25,2,movie:650033,Free Fall,ru
+Q023,en,exploratory,BM25,3,movie:1086260,The Astronaut,en
+Q023,en,exploratory,BM25,4,movie:434853,Space/Time,en
+Q023,en,exploratory,BM25,5,movie:1404169,Space Cadet,en
+Q023,en,exploratory,BM25,6,movie:1167366,Uranus 2324,th
+Q023,en,exploratory,BM25,7,movie:1013052,U Are the Universe,uk
+Q023,en,exploratory,BM25,8,movie:790462,I.S.S.,en
+Q023,en,exploratory,BM25,9,movie:1482036,Alien Invasion : Rise of the Phoenix,en
+Q023,en,exploratory,BM25,10,movie:83533,Avatar: Fire and Ash,en
+Q023,en,exploratory,BM25+MT,1,movie:1590097,Afterlight,en
+Q023,en,exploratory,BM25+MT,2,movie:650033,Free Fall,ru
+Q023,en,exploratory,BM25+MT,3,movie:1086260,The Astronaut,en
+Q023,en,exploratory,BM25+MT,4,movie:434853,Space/Time,en
+Q023,en,exploratory,BM25+MT,5,movie:1404169,Space Cadet,en
+Q023,en,exploratory,BM25+MT,6,movie:1167366,Uranus 2324,th
+Q023,en,exploratory,BM25+MT,7,movie:1013052,U Are the Universe,uk
+Q023,en,exploratory,BM25+MT,8,movie:790462,I.S.S.,en
+Q023,en,exploratory,BM25+MT,9,movie:1482036,Alien Invasion : Rise of the Phoenix,en
+Q023,en,exploratory,BM25+MT,10,movie:83533,Avatar: Fire and Ash,en
+Q024,zh,exploratory,BM25+MT,1,movie:650033,Free Fall,ru
+Q024,zh,exploratory,BM25+MT,2,movie:849178,ZsaZsa Zaturnnah vs The Amazonistas of Planet X,en
+Q024,zh,exploratory,BM25+MT,3,movie:605722,Long Distance,en
+Q024,zh,exploratory,BM25+MT,4,movie:1590097,Afterlight,en
+Q024,zh,exploratory,BM25+MT,5,movie:1381202,The Outer Threat,en
+Q024,zh,exploratory,BM25+MT,6,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q024,zh,exploratory,BM25+MT,7,movie:1086260,The Astronaut,en
+Q024,zh,exploratory,BM25+MT,8,movie:434853,Space/Time,en
+Q024,zh,exploratory,BM25+MT,9,movie:1404169,Space Cadet,en
+Q024,zh,exploratory,BM25+MT,10,movie:1167366,Uranus 2324,th
+Q025,en,exploratory,BM25,1,movie:1404400,Tell Me Everything,he
+Q025,en,exploratory,BM25,2,movie:1221451,Salawahan,tl
+Q025,en,exploratory,BM25,3,movie:1364608,Anemone,en
+Q025,en,exploratory,BM25,4,movie:1629475,A Lifetime of Love,zh
+Q025,en,exploratory,BM25,5,movie:1367642,Reminders of Him,en
+Q025,en,exploratory,BM25,6,movie:1272149,Bridget Jones: Mad About the Boy,en
+Q025,en,exploratory,BM25,7,movie:1003504,"Bon Voyage, Marie",fr
+Q025,en,exploratory,BM25,8,movie:1103621,How to Make Millions Before Grandma Dies,th
+Q025,en,exploratory,BM25,9,movie:1371540,Umjolo: The Gone Girl,zu
+Q025,en,exploratory,BM25,10,movie:843416,Daddio,en
+Q025,en,exploratory,BM25+MT,1,movie:1404400,Tell Me Everything,he
+Q025,en,exploratory,BM25+MT,2,movie:1221451,Salawahan,tl
+Q025,en,exploratory,BM25+MT,3,movie:1364608,Anemone,en
+Q025,en,exploratory,BM25+MT,4,movie:1629475,A Lifetime of Love,zh
+Q025,en,exploratory,BM25+MT,5,movie:1367642,Reminders of Him,en
+Q025,en,exploratory,BM25+MT,6,movie:1272149,Bridget Jones: Mad About the Boy,en
+Q025,en,exploratory,BM25+MT,7,movie:1003504,"Bon Voyage, Marie",fr
+Q025,en,exploratory,BM25+MT,8,movie:1103621,How to Make Millions Before Grandma Dies,th
+Q025,en,exploratory,BM25+MT,9,movie:1371540,Umjolo: The Gone Girl,zu
+Q025,en,exploratory,BM25+MT,10,movie:843416,Daddio,en
+Q026,zh,exploratory,BM25+MT,1,movie:1404400,Tell Me Everything,he
+Q026,zh,exploratory,BM25+MT,2,movie:1629475,A Lifetime of Love,zh
+Q026,zh,exploratory,BM25+MT,3,movie:1247811,"Wind, Talk to Me",sr
+Q026,zh,exploratory,BM25+MT,4,movie:1003504,"Bon Voyage, Marie",fr
+Q026,zh,exploratory,BM25+MT,5,movie:1418508,All I Had Was Nothingness,fr
+Q026,zh,exploratory,BM25+MT,6,movie:1469141,Dear Stranger,ja
+Q026,zh,exploratory,BM25+MT,7,movie:858017,I Saw the TV Glow,en
+Q026,zh,exploratory,BM25+MT,8,movie:1487864,Nando Between Two Worlds - A Sintonia Film,pt
+Q026,zh,exploratory,BM25+MT,9,movie:1452110,Clean Hands,en
+Q026,zh,exploratory,BM25+MT,10,movie:1374686,Light of the World,en
+Q027,en,exploratory,BM25,1,movie:1151265,Cloud Girl,fr
+Q027,en,exploratory,BM25,2,movie:1140521,The Magic Faraway Tree,en
+Q027,en,exploratory,BM25,3,movie:1208491,Zak & Wowo: The Legend of Lendarys,fr
+Q027,en,exploratory,BM25,4,movie:1555734,A Mighty Adventure,xx
+Q027,en,exploratory,BM25,5,movie:1275096,Heartsping : Teenieping of Love,ko
+Q027,en,exploratory,BM25,6,movie:1566269,The First Snow of Fraggle Rock,en
+Q027,en,exploratory,BM25,7,movie:1440523,Dragon Seduction,zh
+Q027,en,exploratory,BM25,8,movie:1325332,Odekake Kozame Movie,ja
+Q027,en,exploratory,BM25,9,movie:1154304,Buffalo Kids,es
+Q027,en,exploratory,BM25,10,movie:1358491,Yoroï,fr
+Q027,en,exploratory,BM25+MT,1,movie:1151265,Cloud Girl,fr
+Q027,en,exploratory,BM25+MT,2,movie:1140521,The Magic Faraway Tree,en
+Q027,en,exploratory,BM25+MT,3,movie:1208491,Zak & Wowo: The Legend of Lendarys,fr
+Q027,en,exploratory,BM25+MT,4,movie:1555734,A Mighty Adventure,xx
+Q027,en,exploratory,BM25+MT,5,movie:1275096,Heartsping : Teenieping of Love,ko
+Q027,en,exploratory,BM25+MT,6,movie:1566269,The First Snow of Fraggle Rock,en
+Q027,en,exploratory,BM25+MT,7,movie:1440523,Dragon Seduction,zh
+Q027,en,exploratory,BM25+MT,8,movie:1325332,Odekake Kozame Movie,ja
+Q027,en,exploratory,BM25+MT,9,movie:1154304,Buffalo Kids,es
+Q027,en,exploratory,BM25+MT,10,movie:1358491,Yoroï,fr
+Q028,zh,exploratory,BM25+MT,1,movie:1140521,The Magic Faraway Tree,en
+Q028,zh,exploratory,BM25+MT,2,movie:1208491,Zak & Wowo: The Legend of Lendarys,fr
+Q028,zh,exploratory,BM25+MT,3,movie:791523,Wildwood,en
+Q028,zh,exploratory,BM25+MT,4,movie:1358491,Yoroï,fr
+Q028,zh,exploratory,BM25+MT,5,movie:974397,My Freaky Family,en
+Q028,zh,exploratory,BM25+MT,6,movie:1586876,Chiikawa the Movie: The Secret of the Mermaid Island,ja
+Q028,zh,exploratory,BM25+MT,7,movie:1426265,Belovezhskaya Pushcha. Bison Bublik and the Great Escape,ru
+Q028,zh,exploratory,BM25+MT,8,movie:1076178,Pond,de
+Q028,zh,exploratory,BM25+MT,9,movie:1253000,Deathstalker,en
+Q028,zh,exploratory,BM25+MT,10,movie:1484919,Bebefinn Sing-Along Movie: Into the Pinkfong World,ko
+Q029,en,exploratory,BM25,1,movie:1282960,Detained,en
+Q029,en,exploratory,BM25,2,movie:1330443,Strange Harvest,en
+Q029,en,exploratory,BM25,3,movie:1555951,Salikmata,tl
+Q029,en,exploratory,BM25,4,movie:1153399,Coolie,ta
+Q029,en,exploratory,BM25,5,movie:1307759,Matrioshka,es
+Q029,en,exploratory,BM25,6,movie:1255030,Secrets of the Neanderthals,en
+Q029,en,exploratory,BM25,7,movie:1618200,The Dark Heaven,ta
+Q029,en,exploratory,BM25,8,movie:1363899,True Beauty: The Movie - Part 1,ja
+Q029,en,exploratory,BM25,9,movie:1315986,Man with No Past,en
+Q029,en,exploratory,BM25,10,movie:1059345,Cult Killer,en
+Q029,en,exploratory,BM25+MT,1,movie:1282960,Detained,en
+Q029,en,exploratory,BM25+MT,2,movie:1330443,Strange Harvest,en
+Q029,en,exploratory,BM25+MT,3,movie:1555951,Salikmata,tl
+Q029,en,exploratory,BM25+MT,4,movie:1153399,Coolie,ta
+Q029,en,exploratory,BM25+MT,5,movie:1307759,Matrioshka,es
+Q029,en,exploratory,BM25+MT,6,movie:1255030,Secrets of the Neanderthals,en
+Q029,en,exploratory,BM25+MT,7,movie:1618200,The Dark Heaven,ta
+Q029,en,exploratory,BM25+MT,8,movie:1363899,True Beauty: The Movie - Part 1,ja
+Q029,en,exploratory,BM25+MT,9,movie:1315986,Man with No Past,en
+Q029,en,exploratory,BM25+MT,10,movie:1059345,Cult Killer,en
+Q030,zh,exploratory,BM25+MT,1,movie:1271314,GTO Revival,ja
+Q030,zh,exploratory,BM25+MT,2,movie:1330443,Strange Harvest,en
+Q030,zh,exploratory,BM25+MT,3,movie:1263037,Cheekatilo,te
+Q030,zh,exploratory,BM25+MT,4,movie:1495473,The Man in the Window,en
+Q030,zh,exploratory,BM25+MT,5,movie:1031962,What We Hide,en
+Q030,zh,exploratory,BM25+MT,6,movie:1219537,The Three Investigators and the Carpathian Dog,de
+Q030,zh,exploratory,BM25+MT,7,movie:1214539,Soundtrack to a Coup d'Etat,fr
+Q030,zh,exploratory,BM25+MT,8,movie:1301421,The Sheep Detectives,en
+Q030,zh,exploratory,BM25+MT,9,movie:1184502,Homeward Bound,ko
+Q030,zh,exploratory,BM25+MT,10,movie:1480382,The Voice of Hind Rajab,ar
+Q031,en,exploratory,BM25,1,movie:1371727,Sing: Thriller,en
+Q031,en,exploratory,BM25,2,movie:996448,Bury Us in a Lone Desert,vi
+Q031,en,exploratory,BM25,3,movie:1649424,70 Up,en
+Q031,en,exploratory,BM25,4,movie:1640615,Porridge Monster,pl
+Q031,en,exploratory,BM25,5,movie:1540029,The Dollhouse,en
+Q031,en,exploratory,BM25,6,movie:1022789,Inside Out 2,en
+Q031,en,exploratory,BM25,7,movie:1304800,The Lion King at the Hollywood Bowl,en
+Q031,en,exploratory,BM25,8,movie:1418565,Fwends,en
+Q031,en,exploratory,BM25,9,movie:1554020,Lift Me Up,vi
+Q031,en,exploratory,BM25,10,movie:1660526,Please,en
+Q031,en,exploratory,BM25+MT,1,movie:1371727,Sing: Thriller,en
+Q031,en,exploratory,BM25+MT,2,movie:996448,Bury Us in a Lone Desert,vi
+Q031,en,exploratory,BM25+MT,3,movie:1649424,70 Up,en
+Q031,en,exploratory,BM25+MT,4,movie:1640615,Porridge Monster,pl
+Q031,en,exploratory,BM25+MT,5,movie:1540029,The Dollhouse,en
+Q031,en,exploratory,BM25+MT,6,movie:1022789,Inside Out 2,en
+Q031,en,exploratory,BM25+MT,7,movie:1304800,The Lion King at the Hollywood Bowl,en
+Q031,en,exploratory,BM25+MT,8,movie:1418565,Fwends,en
+Q031,en,exploratory,BM25+MT,9,movie:1554020,Lift Me Up,vi
+Q031,en,exploratory,BM25+MT,10,movie:1660526,Please,en
+Q032,zh,exploratory,BM25+MT,1,movie:996448,Bury Us in a Lone Desert,vi
+Q032,zh,exploratory,BM25+MT,2,movie:1640615,Porridge Monster,pl
+Q032,zh,exploratory,BM25+MT,3,movie:1540029,The Dollhouse,en
+Q032,zh,exploratory,BM25+MT,4,movie:1022789,Inside Out 2,en
+Q032,zh,exploratory,BM25+MT,5,movie:741324,Remember What I Forgot,cn
+Q032,zh,exploratory,BM25+MT,6,movie:1418565,Fwends,en
+Q032,zh,exploratory,BM25+MT,7,movie:1554020,Lift Me Up,vi
+Q032,zh,exploratory,BM25+MT,8,movie:1660526,Please,en
+Q032,zh,exploratory,BM25+MT,9,movie:1364538,The Blood,es
+Q032,zh,exploratory,BM25+MT,10,movie:1529395,After the Ashes,fr
+Q033,en,exploratory,BM25,1,movie:1690760,Capio,en
+Q033,en,exploratory,BM25,2,movie:1507206,Weird to Be Human,pl
+Q033,en,exploratory,BM25,3,movie:1084199,Companion,en
+Q033,en,exploratory,BM25,4,movie:1295415,Mutant,zh
+Q033,en,exploratory,BM25,5,movie:1549620,Personhood,en
+Q033,en,exploratory,BM25,6,movie:1790935,Instadocs: AI Gone Wild,en
+Q033,en,exploratory,BM25,7,movie:1493590,Attack of the Killer Tomatoes: Organic Intelligence,en
+Q033,en,exploratory,BM25,8,movie:1451944,Lust Stories 3,hi
+Q033,en,exploratory,BM25,9,movie:1379045,After the Quake,ja
+Q033,en,exploratory,BM25,10,movie:1660526,Please,en
+Q033,en,exploratory,BM25+MT,1,movie:1690760,Capio,en
+Q033,en,exploratory,BM25+MT,2,movie:1507206,Weird to Be Human,pl
+Q033,en,exploratory,BM25+MT,3,movie:1084199,Companion,en
+Q033,en,exploratory,BM25+MT,4,movie:1295415,Mutant,zh
+Q033,en,exploratory,BM25+MT,5,movie:1549620,Personhood,en
+Q033,en,exploratory,BM25+MT,6,movie:1790935,Instadocs: AI Gone Wild,en
+Q033,en,exploratory,BM25+MT,7,movie:1493590,Attack of the Killer Tomatoes: Organic Intelligence,en
+Q033,en,exploratory,BM25+MT,8,movie:1451944,Lust Stories 3,hi
+Q033,en,exploratory,BM25+MT,9,movie:1379045,After the Quake,ja
+Q033,en,exploratory,BM25+MT,10,movie:1660526,Please,en
+Q034,zh,exploratory,BM25+MT,1,movie:1507206,Weird to Be Human,pl
+Q034,zh,exploratory,BM25+MT,2,movie:1446946,Pets,en
+Q034,zh,exploratory,BM25+MT,3,movie:1295415,Mutant,zh
+Q034,zh,exploratory,BM25+MT,4,movie:1549620,Personhood,en
+Q034,zh,exploratory,BM25+MT,5,movie:1084199,Companion,en
+Q034,zh,exploratory,BM25+MT,6,movie:1790935,Instadocs: AI Gone Wild,en
+Q034,zh,exploratory,BM25+MT,7,movie:1493590,Attack of the Killer Tomatoes: Organic Intelligence,en
+Q034,zh,exploratory,BM25+MT,8,movie:881415,Love Me,en
+Q034,zh,exploratory,BM25+MT,9,movie:1690760,Capio,en
+Q034,zh,exploratory,BM25+MT,10,movie:614933,Atlas,en
+Q035,en,exploratory,BM25,1,movie:1279865,A New Dawn,ja
+Q035,en,exploratory,BM25,2,movie:1701611,Farm House,en
+Q035,en,exploratory,BM25,3,movie:1206008,Ella McCay,en
+Q035,en,exploratory,BM25,4,movie:1244244,Cloud,ja
+Q035,en,exploratory,BM25,5,movie:1315054,Youth (Hard Times),zh
+Q035,en,exploratory,BM25,6,movie:1356890,Faceless,ja
+Q035,en,exploratory,BM25,7,movie:1320480,"Miyazaki, Spirit of Nature",fr
+Q035,en,exploratory,BM25,8,movie:1288316,Eyes of the Abyss,es
+Q035,en,exploratory,BM25,9,movie:1074074,The Beloved,es
+Q035,en,exploratory,BM25,10,movie:1649424,70 Up,en
+Q035,en,exploratory,BM25+MT,1,movie:1279865,A New Dawn,ja
+Q035,en,exploratory,BM25+MT,2,movie:1701611,Farm House,en
+Q035,en,exploratory,BM25+MT,3,movie:1206008,Ella McCay,en
+Q035,en,exploratory,BM25+MT,4,movie:1244244,Cloud,ja
+Q035,en,exploratory,BM25+MT,5,movie:1315054,Youth (Hard Times),zh
+Q035,en,exploratory,BM25+MT,6,movie:1356890,Faceless,ja
+Q035,en,exploratory,BM25+MT,7,movie:1320480,"Miyazaki, Spirit of Nature",fr
+Q035,en,exploratory,BM25+MT,8,movie:1288316,Eyes of the Abyss,es
+Q035,en,exploratory,BM25+MT,9,movie:1074074,The Beloved,es
+Q035,en,exploratory,BM25+MT,10,movie:1649424,70 Up,en
+Q036,zh,exploratory,BM25+MT,1,movie:1758536,The Widower: 'Til Death Do Us Part,en
+Q036,zh,exploratory,BM25+MT,2,movie:1465948,"No Matter What, I Love You",ja
+Q036,zh,exploratory,BM25+MT,3,movie:1497946,"Mr. Nelson, Did You Kill People?",ja
+Q036,zh,exploratory,BM25+MT,4,movie:1206008,Ella McCay,en
+Q036,zh,exploratory,BM25+MT,5,movie:1396539,Shed,en
+Q036,zh,exploratory,BM25+MT,6,movie:1305642,Cesium Fallout,cn
+Q036,zh,exploratory,BM25+MT,7,movie:718821,Twisters,en
+Q036,zh,exploratory,BM25+MT,8,movie:1598494,Blood Haven,vi
+Q036,zh,exploratory,BM25+MT,9,movie:1096342,Beautiful Wedding,en
+Q036,zh,exploratory,BM25+MT,10,movie:1418508,All I Had Was Nothingness,fr
+Q037,en,exploratory,BM25,1,movie:1359916,5 Centimeters per Second,ja
+Q037,en,exploratory,BM25,2,movie:1146556,The 4:30 Movie,en
+Q037,en,exploratory,BM25,3,movie:1214118,The Other Way Around,es
+Q037,en,exploratory,BM25,4,movie:1515175,Norheimsund,es
+Q037,en,exploratory,BM25,5,movie:1622226,267,en
+Q037,en,exploratory,BM25,6,movie:1590933,"You, Like a Star",ja
+Q037,en,exploratory,BM25,7,movie:1538273,Pyaar Prema Kalyanam,ta
+Q037,en,exploratory,BM25,8,movie:1165642,Lost in Starlight,ko
+Q037,en,exploratory,BM25,9,movie:1302904,Practical Magic 2,en
+Q037,en,exploratory,BM25,10,movie:1367642,Reminders of Him,en
+Q037,en,exploratory,BM25+MT,1,movie:1359916,5 Centimeters per Second,ja
+Q037,en,exploratory,BM25+MT,2,movie:1146556,The 4:30 Movie,en
+Q037,en,exploratory,BM25+MT,3,movie:1214118,The Other Way Around,es
+Q037,en,exploratory,BM25+MT,4,movie:1515175,Norheimsund,es
+Q037,en,exploratory,BM25+MT,5,movie:1622226,267,en
+Q037,en,exploratory,BM25+MT,6,movie:1590933,"You, Like a Star",ja
+Q037,en,exploratory,BM25+MT,7,movie:1538273,Pyaar Prema Kalyanam,ta
+Q037,en,exploratory,BM25+MT,8,movie:1165642,Lost in Starlight,ko
+Q037,en,exploratory,BM25+MT,9,movie:1302904,Practical Magic 2,en
+Q037,en,exploratory,BM25+MT,10,movie:1367642,Reminders of Him,en
+Q038,zh,exploratory,BM25+MT,1,movie:1359916,5 Centimeters per Second,ja
+Q038,zh,exploratory,BM25+MT,2,movie:1590780,My Lying Lover,tr
+Q038,zh,exploratory,BM25+MT,3,movie:1635570,Beloved,nn
+Q038,zh,exploratory,BM25+MT,4,movie:1622226,267,en
+Q038,zh,exploratory,BM25+MT,5,movie:1428265,Hearts Around the Table: Jenna's First Love,en
+Q038,zh,exploratory,BM25+MT,6,movie:1316092,“Wuthering Heights”,en
+Q038,zh,exploratory,BM25+MT,7,movie:1146556,The 4:30 Movie,en
+Q038,zh,exploratory,BM25+MT,8,movie:1195803,Wicker,en
+Q038,zh,exploratory,BM25+MT,9,movie:1434580,Thalaivan Thalaivii,ta
+Q038,zh,exploratory,BM25+MT,10,movie:1634479,Angel Flight THE MOVIE,ja
+Q039,en,exploratory,BM25,1,movie:1153399,Coolie,ta
+Q039,en,exploratory,BM25,2,movie:1128377,In Cold Light,en
+Q039,en,exploratory,BM25,3,movie:1234139,Jailer 2,ta
+Q039,en,exploratory,BM25,4,movie:1481746,Rhino,en
+Q039,en,exploratory,BM25,5,movie:1290821,Shelter,en
+Q039,en,exploratory,BM25,6,movie:1256280,Savage,en
+Q039,en,exploratory,BM25,7,movie:365177,Borderlands,en
+Q039,en,exploratory,BM25,8,movie:1320480,"Miyazaki, Spirit of Nature",fr
+Q039,en,exploratory,BM25,9,movie:1649424,70 Up,en
+Q039,en,exploratory,BM25,10,movie:1278036,Kamen Rider Gotchard: The Future Daybreak,ja
+Q039,en,exploratory,BM25+MT,1,movie:1153399,Coolie,ta
+Q039,en,exploratory,BM25+MT,2,movie:1128377,In Cold Light,en
+Q039,en,exploratory,BM25+MT,3,movie:1234139,Jailer 2,ta
+Q039,en,exploratory,BM25+MT,4,movie:1481746,Rhino,en
+Q039,en,exploratory,BM25+MT,5,movie:1290821,Shelter,en
+Q039,en,exploratory,BM25+MT,6,movie:1256280,Savage,en
+Q039,en,exploratory,BM25+MT,7,movie:365177,Borderlands,en
+Q039,en,exploratory,BM25+MT,8,movie:1320480,"Miyazaki, Spirit of Nature",fr
+Q039,en,exploratory,BM25+MT,9,movie:1649424,70 Up,en
+Q039,en,exploratory,BM25+MT,10,movie:1278036,Kamen Rider Gotchard: The Future Daybreak,ja
+Q040,zh,exploratory,BM25+MT,1,movie:1234139,Jailer 2,ta
+Q040,zh,exploratory,BM25+MT,2,movie:1290821,Shelter,en
+Q040,zh,exploratory,BM25+MT,3,movie:365177,Borderlands,en
+Q040,zh,exploratory,BM25+MT,4,movie:1128377,In Cold Light,en
+Q040,zh,exploratory,BM25+MT,5,movie:1278036,Kamen Rider Gotchard: The Future Daybreak,ja
+Q040,zh,exploratory,BM25+MT,6,movie:1212855,Fight or Flight,en
+Q040,zh,exploratory,BM25+MT,7,movie:662707,Starbright,en
+Q040,zh,exploratory,BM25+MT,8,movie:1094836,Uncontained,en
+Q040,zh,exploratory,BM25+MT,9,movie:1153399,Coolie,ta
+Q040,zh,exploratory,BM25+MT,10,movie:932420,Code 8 Part II,en
+Q001,en,known-item,Dense-full,1,movie:687163,Project Hail Mary,en
+Q001,en,known-item,Dense-full,2,movie:1086260,The Astronaut,en
+Q001,en,known-item,Dense-full,3,movie:650033,Free Fall,ru
+Q001,en,known-item,Dense-full,4,movie:516795,Watch the Skies,en
+Q001,en,known-item,Dense-full,5,movie:1754054,The Day We Embraced the Universe,ja
+Q001,en,known-item,Dense-full,6,movie:1494084,"Beam Me Up, Sulu",en
+Q001,en,known-item,Dense-full,7,movie:1632015,To You in the Beyond,ja
+Q001,en,known-item,Dense-full,8,movie:1437707,Unstoppable,zh
+Q001,en,known-item,Dense-full,9,movie:1058424,Hope,ko
+Q001,en,known-item,Dense-full,10,movie:701387,Bugonia,en
+Q002,zh,known-item,Dense-full,1,movie:1437707,Unstoppable,zh
+Q002,zh,known-item,Dense-full,2,movie:1449866,Nemesis,zh
+Q002,zh,known-item,Dense-full,3,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q002,zh,known-item,Dense-full,4,movie:687163,Project Hail Mary,en
+Q002,zh,known-item,Dense-full,5,movie:1353926,Keep Real,zh
+Q002,zh,known-item,Dense-full,6,movie:878608,Resurrection,zh
+Q002,zh,known-item,Dense-full,7,movie:1311537,Octopus with Broken Arms,zh
+Q002,zh,known-item,Dense-full,8,movie:949709,High Forces,zh
+Q002,zh,known-item,Dense-full,9,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q002,zh,known-item,Dense-full,10,movie:1323410,Tashi,bo
+Q003,en,known-item,Dense-full,1,movie:1184918,The Wild Robot,en
+Q003,en,known-item,Dense-full,2,movie:1790935,Instadocs: AI Gone Wild,en
+Q003,en,known-item,Dense-full,3,movie:589018,Savages,fr
+Q003,en,known-item,Dense-full,4,movie:1307118,Soulm8te,en
+Q003,en,known-item,Dense-full,5,movie:1084199,Companion,en
+Q003,en,known-item,Dense-full,6,movie:1327819,Hoppers,en
+Q003,en,known-item,Dense-full,7,movie:1118593,To the Woods,fr
+Q003,en,known-item,Dense-full,8,movie:537921,Fixed,en
+Q003,en,known-item,Dense-full,9,movie:1064028,Subservience,en
+Q003,en,known-item,Dense-full,10,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q004,zh,known-item,Dense-full,1,movie:1184918,The Wild Robot,en
+Q004,zh,known-item,Dense-full,2,movie:1449866,Nemesis,zh
+Q004,zh,known-item,Dense-full,3,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q004,zh,known-item,Dense-full,4,movie:1490320,Pleasant  Goat and Big Big Wolf: Bright New Dawn,zh
+Q004,zh,known-item,Dense-full,5,movie:1327819,Hoppers,en
+Q004,zh,known-item,Dense-full,6,movie:1323410,Tashi,bo
+Q004,zh,known-item,Dense-full,7,movie:589018,Savages,fr
+Q004,zh,known-item,Dense-full,8,movie:1306144,Pleasant Goat and Big Big Wolf: The World Guardians,zh
+Q004,zh,known-item,Dense-full,9,movie:1118593,To the Woods,fr
+Q004,zh,known-item,Dense-full,10,movie:1362519,"I Grass, I Love",zh
+Q005,en,known-item,Dense-full,1,movie:1022789,Inside Out 2,en
+Q005,en,known-item,Dense-full,2,movie:1555986,Mira,da
+Q005,en,known-item,Dense-full,3,movie:947502,In Waves,fr
+Q005,en,known-item,Dense-full,4,movie:1632015,To You in the Beyond,ja
+Q005,en,known-item,Dense-full,5,movie:1431083,GIRLS BAND CRY The Movie: Youth Rhapsody,ja
+Q005,en,known-item,Dense-full,6,movie:1279865,A New Dawn,ja
+Q005,en,known-item,Dense-full,7,movie:1064486,Memoir of a Snail,en
+Q005,en,known-item,Dense-full,8,movie:1179505,Make a Girl,ja
+Q005,en,known-item,Dense-full,9,movie:1405315,Autokar,fr
+Q005,en,known-item,Dense-full,10,movie:1381634,Hot Girl Summer,de
+Q006,zh,known-item,Dense-full,1,movie:1452267,cocoon - One Summer of Girlhood,ja
+Q006,zh,known-item,Dense-full,2,movie:1431083,GIRLS BAND CRY The Movie: Youth Rhapsody,ja
+Q006,zh,known-item,Dense-full,3,movie:1228564,Boonie Bears: Time Twist,zh
+Q006,zh,known-item,Dense-full,4,movie:730251,Happyend,ja
+Q006,zh,known-item,Dense-full,5,movie:1279865,A New Dawn,ja
+Q006,zh,known-item,Dense-full,6,movie:949709,High Forces,zh
+Q006,zh,known-item,Dense-full,7,movie:1490320,Pleasant  Goat and Big Big Wolf: Bright New Dawn,zh
+Q006,zh,known-item,Dense-full,8,movie:1268198,Blue Period,ja
+Q006,zh,known-item,Dense-full,9,movie:1179505,Make a Girl,ja
+Q006,zh,known-item,Dense-full,10,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q007,en,known-item,Dense-full,1,movie:823219,Flow,lv
+Q007,en,known-item,Dense-full,2,movie:1572116,Monster Mia,en
+Q007,en,known-item,Dense-full,3,movie:804616,Something in the Water,en
+Q007,en,known-item,Dense-full,4,movie:1196470,Survive,fr
+Q007,en,known-item,Dense-full,5,movie:947502,In Waves,fr
+Q007,en,known-item,Dense-full,6,movie:1361048,Sweet Bobby: My Catfish Nightmare,en
+Q007,en,known-item,Dense-full,7,movie:1315303,Primate,en
+Q007,en,known-item,Dense-full,8,movie:1330021,Remarkably Bright Creatures,en
+Q007,en,known-item,Dense-full,9,movie:1030588,Ghost Cat Anzu,ja
+Q007,en,known-item,Dense-full,10,movie:895959,Float,en
+Q008,zh,known-item,Dense-full,1,movie:823219,Flow,lv
+Q008,zh,known-item,Dense-full,2,movie:1437707,Unstoppable,zh
+Q008,zh,known-item,Dense-full,3,movie:1323410,Tashi,bo
+Q008,zh,known-item,Dense-full,4,movie:1572116,Monster Mia,en
+Q008,zh,known-item,Dense-full,5,movie:1311537,Octopus with Broken Arms,zh
+Q008,zh,known-item,Dense-full,6,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q008,zh,known-item,Dense-full,7,movie:949709,High Forces,zh
+Q008,zh,known-item,Dense-full,8,movie:1490320,Pleasant  Goat and Big Big Wolf: Bright New Dawn,zh
+Q008,zh,known-item,Dense-full,9,movie:1449866,Nemesis,zh
+Q008,zh,known-item,Dense-full,10,movie:1026821,The Storm,zh
+Q009,en,known-item,Dense-full,1,movie:1068544,Dog Patrol: Operation Santa Paws,en
+Q009,en,known-item,Dense-full,2,movie:774370,Dog Man,en
+Q009,en,known-item,Dense-full,3,movie:1439112,Muzzle: City of Wolves,en
+Q009,en,known-item,Dense-full,4,movie:1219537,The Three Investigators and the Carpathian Dog,de
+Q009,en,known-item,Dense-full,5,movie:1445043,Bleed for Past,zh
+Q009,en,known-item,Dense-full,6,movie:1507275,A Paw Patrol Christmas,en
+Q009,en,known-item,Dense-full,7,movie:1384216,The Dog Stars,en
+Q009,en,known-item,Dense-full,8,movie:608067,The Ultimate Duo,ko
+Q009,en,known-item,Dense-full,9,movie:1185806,PAW Patrol: The Dino Movie,en
+Q009,en,known-item,Dense-full,10,movie:1422096,Good Boy,en
+Q010,zh,known-item,Dense-full,1,movie:1644907,Drug Hunt Mission,zh
+Q010,zh,known-item,Dense-full,2,movie:1687111,Eliminate Criminals,zh
+Q010,zh,known-item,Dense-full,3,movie:1323410,Tashi,bo
+Q010,zh,known-item,Dense-full,4,movie:1445043,Bleed for Past,zh
+Q010,zh,known-item,Dense-full,5,movie:1449866,Nemesis,zh
+Q010,zh,known-item,Dense-full,6,movie:1311537,Octopus with Broken Arms,zh
+Q010,zh,known-item,Dense-full,7,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q010,zh,known-item,Dense-full,8,movie:1240475,Hunt the Wicked,zh
+Q010,zh,known-item,Dense-full,9,movie:1437707,Unstoppable,zh
+Q010,zh,known-item,Dense-full,10,movie:1497788,"Wild Nights, Tamed Beasts",zh
+Q011,en,known-item,Dense-full,1,movie:1463232,I Have a Secret,ja
+Q011,en,known-item,Dense-full,2,movie:1261250,I am the Secret in Your Heart,zh
+Q011,en,known-item,Dense-full,3,movie:1244492,Look Back,ja
+Q011,en,known-item,Dense-full,4,movie:1470465,A Friend of Dorothy,en
+Q011,en,known-item,Dense-full,5,movie:1203524,Penguin Girl,zh
+Q011,en,known-item,Dense-full,6,movie:673593,Mean Girls,en
+Q011,en,known-item,Dense-full,7,movie:1216662,Somebody,ko
+Q011,en,known-item,Dense-full,8,movie:1591675,Look Back,ja
+Q011,en,known-item,Dense-full,9,movie:402431,Wicked,en
+Q011,en,known-item,Dense-full,10,movie:1128505,My Dead Friend Zoe,en
+Q012,zh,known-item,Dense-full,1,movie:1754054,The Day We Embraced the Universe,ja
+Q012,zh,known-item,Dense-full,2,movie:1293968,Hero's Island,ja
+Q012,zh,known-item,Dense-full,3,movie:1644907,Drug Hunt Mission,zh
+Q012,zh,known-item,Dense-full,4,movie:1261250,I am the Secret in Your Heart,zh
+Q012,zh,known-item,Dense-full,5,movie:1283793,Lust in the Rain,ja
+Q012,zh,known-item,Dense-full,6,movie:1449866,Nemesis,zh
+Q012,zh,known-item,Dense-full,7,movie:1323410,Tashi,bo
+Q012,zh,known-item,Dense-full,8,movie:1431182,Green Snake: The Origin,zh
+Q012,zh,known-item,Dense-full,9,movie:1362519,"I Grass, I Love",zh
+Q012,zh,known-item,Dense-full,10,movie:1467486,You and Idol Precure♪ the Movie For You! Our Kirakilala Concert!,ja
+Q013,en,known-item,Dense-full,1,movie:1285660,Son of a Rich,tr
+Q013,en,known-item,Dense-full,2,movie:1064213,Anora,en
+Q013,en,known-item,Dense-full,3,movie:1182047,The Apprentice,en
+Q013,en,known-item,Dense-full,4,movie:1093231,Mother of the Bride,en
+Q013,en,known-item,Dense-full,5,movie:1014590,Upgraded,en
+Q013,en,known-item,Dense-full,6,movie:1465557,"Our Hero, Balthazar",en
+Q013,en,known-item,Dense-full,7,movie:1097549,Babygirl,en
+Q013,en,known-item,Dense-full,8,movie:1734486,Our Share of Sand,en
+Q013,en,known-item,Dense-full,9,movie:1356071,Eastern Western,en
+Q013,en,known-item,Dense-full,10,movie:1309725,The Richest Woman in the World,fr
+Q014,zh,known-item,Dense-full,1,movie:1546855,It's OK,zh
+Q014,zh,known-item,Dense-full,2,movie:1249589,Game of Identity,zh
+Q014,zh,known-item,Dense-full,3,movie:1212009,Viva La Vida,zh
+Q014,zh,known-item,Dense-full,4,movie:876907,No Problem,zh
+Q014,zh,known-item,Dense-full,5,movie:1329643,Second Life,zh
+Q014,zh,known-item,Dense-full,6,movie:1743624,Red Lady With Two Guns,zh
+Q014,zh,known-item,Dense-full,7,movie:1249435,New Life,zh
+Q014,zh,known-item,Dense-full,8,movie:1575644,Homecoming and Going,cn
+Q014,zh,known-item,Dense-full,9,movie:1299537,Successor,zh
+Q014,zh,known-item,Dense-full,10,movie:949709,High Forces,zh
+Q015,en,known-item,Dense-full,1,movie:933260,The Substance,en
+Q015,en,known-item,Dense-full,2,movie:961214,Reawakened Man,ko
+Q015,en,known-item,Dense-full,3,movie:1059128,Queer,en
+Q015,en,known-item,Dense-full,4,movie:989662,A Different Man,en
+Q015,en,known-item,Dense-full,5,movie:661539,A Complete Unknown,en
+Q015,en,known-item,Dense-full,6,movie:1458131,Peak Confrontation,zh
+Q015,en,known-item,Dense-full,7,movie:1182935,The Unknown,fr
+Q015,en,known-item,Dense-full,8,movie:799766,Better Man,en
+Q015,en,known-item,Dense-full,9,movie:715222,27,hu
+Q015,en,known-item,Dense-full,10,movie:1249589,Game of Identity,zh
+Q016,zh,known-item,Dense-full,1,movie:1072890,The Traveller,zh
+Q016,zh,known-item,Dense-full,2,movie:1644907,Drug Hunt Mission,zh
+Q016,zh,known-item,Dense-full,3,movie:1249589,Game of Identity,zh
+Q016,zh,known-item,Dense-full,4,movie:1437707,Unstoppable,zh
+Q016,zh,known-item,Dense-full,5,movie:1573705,Unidentified Murder,cn
+Q016,zh,known-item,Dense-full,6,movie:1458131,Peak Confrontation,zh
+Q016,zh,known-item,Dense-full,7,movie:1445043,Bleed for Past,zh
+Q016,zh,known-item,Dense-full,8,movie:933260,The Substance,en
+Q016,zh,known-item,Dense-full,9,movie:1329643,Second Life,zh
+Q016,zh,known-item,Dense-full,10,movie:1449866,Nemesis,zh
+Q017,en,known-item,Dense-full,1,movie:1466747,Portal in the Pines,en
+Q017,en,known-item,Dense-full,2,movie:1013822,The Dreamed Adventure,de
+Q017,en,known-item,Dense-full,3,movie:1414754,Portals,xx
+Q017,en,known-item,Dense-full,4,movie:1086747,The Watchers,en
+Q017,en,known-item,Dense-full,5,movie:950387,A Minecraft Movie,en
+Q017,en,known-item,Dense-full,6,movie:1147400,"Miraculous World: Paris, Tales of Shadybug and Claw Noir",fr
+Q017,en,known-item,Dense-full,7,movie:1072890,The Traveller,zh
+Q017,en,known-item,Dense-full,8,movie:1368172,Adorable Humans,da
+Q017,en,known-item,Dense-full,9,movie:1213025,Transcending Dimensions,ja
+Q017,en,known-item,Dense-full,10,movie:1388771,The Fairfield County Four,en
+Q018,zh,known-item,Dense-full,1,movie:1072890,The Traveller,zh
+Q018,zh,known-item,Dense-full,2,movie:1213025,Transcending Dimensions,ja
+Q018,zh,known-item,Dense-full,3,movie:1454800,Trapped,zh
+Q018,zh,known-item,Dense-full,4,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q018,zh,known-item,Dense-full,5,movie:949709,High Forces,zh
+Q018,zh,known-item,Dense-full,6,movie:1406563,The Open Door,zh
+Q018,zh,known-item,Dense-full,7,movie:1624812,Magical Secret Tour,ja
+Q018,zh,known-item,Dense-full,8,movie:1417210,The Truth is Murky,zh
+Q018,zh,known-item,Dense-full,9,movie:1359005,Per Aspera Ad Astra,zh
+Q018,zh,known-item,Dense-full,10,movie:1437707,Unstoppable,zh
+Q019,en,known-item,Dense-full,1,movie:552524,Lilo & Stitch,en
+Q019,en,known-item,Dense-full,2,movie:1496928,We Are Aliens,ja
+Q019,en,known-item,Dense-full,3,movie:1754054,The Day We Embraced the Universe,ja
+Q019,en,known-item,Dense-full,4,movie:1434280,Run,en
+Q019,en,known-item,Dense-full,5,movie:605722,Long Distance,en
+Q019,en,known-item,Dense-full,6,movie:1290821,Shelter,en
+Q019,en,known-item,Dense-full,7,movie:945961,Alien: Romulus,en
+Q019,en,known-item,Dense-full,8,movie:1573705,Unidentified Murder,cn
+Q019,en,known-item,Dense-full,9,movie:1422013,Outerlands,en
+Q019,en,known-item,Dense-full,10,movie:1119377,Xeno,en
+Q020,zh,known-item,Dense-full,1,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q020,zh,known-item,Dense-full,2,movie:1325866,Escape from the Outland,zh
+Q020,zh,known-item,Dense-full,3,movie:1329643,Second Life,zh
+Q020,zh,known-item,Dense-full,4,movie:1754054,The Day We Embraced the Universe,ja
+Q020,zh,known-item,Dense-full,5,movie:1353926,Keep Real,zh
+Q020,zh,known-item,Dense-full,6,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q020,zh,known-item,Dense-full,7,movie:1437707,Unstoppable,zh
+Q020,zh,known-item,Dense-full,8,movie:1323410,Tashi,bo
+Q020,zh,known-item,Dense-full,9,movie:552524,Lilo & Stitch,en
+Q020,zh,known-item,Dense-full,10,movie:1249435,New Life,zh
+Q021,en,exploratory,Dense-full,1,movie:1446946,Pets,en
+Q021,en,exploratory,Dense-full,2,movie:1107216,Pets on a Train,fr
+Q021,en,exploratory,Dense-full,3,movie:1572116,Monster Mia,en
+Q021,en,exploratory,Dense-full,4,movie:1329578,Dream Animals the Movie,ja
+Q021,en,exploratory,Dense-full,5,movie:1319522,Gohan,th
+Q021,en,exploratory,Dense-full,6,movie:537921,Fixed,en
+Q021,en,exploratory,Dense-full,7,movie:1236045,Animals,en
+Q021,en,exploratory,Dense-full,8,movie:1599993,Animales,es
+Q021,en,exploratory,Dense-full,9,movie:1214138,Fureru,ja
+Q021,en,exploratory,Dense-full,10,movie:1327819,Hoppers,en
+Q022,zh,exploratory,Dense-full,1,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q022,zh,exploratory,Dense-full,2,movie:1228564,Boonie Bears: Time Twist,zh
+Q022,zh,exploratory,Dense-full,3,movie:1490320,Pleasant  Goat and Big Big Wolf: Bright New Dawn,zh
+Q022,zh,exploratory,Dense-full,4,movie:1221404,Crayon Shinchan the Movie: Our Dinosaur Diary,ja
+Q022,zh,exploratory,Dense-full,5,movie:1323410,Tashi,bo
+Q022,zh,exploratory,Dense-full,6,movie:1306144,Pleasant Goat and Big Big Wolf: The World Guardians,zh
+Q022,zh,exploratory,Dense-full,7,movie:1214138,Fureru,ja
+Q022,zh,exploratory,Dense-full,8,movie:1319522,Gohan,th
+Q022,zh,exploratory,Dense-full,9,movie:1377650,Boonie Bears: Future Reborn,zh
+Q022,zh,exploratory,Dense-full,10,movie:1353926,Keep Real,zh
+Q023,en,exploratory,Dense-full,1,movie:650033,Free Fall,ru
+Q023,en,exploratory,Dense-full,2,movie:605722,Long Distance,en
+Q023,en,exploratory,Dense-full,3,movie:1086260,The Astronaut,en
+Q023,en,exploratory,Dense-full,4,movie:687163,Project Hail Mary,en
+Q023,en,exploratory,Dense-full,5,movie:516795,Watch the Skies,en
+Q023,en,exploratory,Dense-full,6,movie:1381202,The Outer Threat,en
+Q023,en,exploratory,Dense-full,7,movie:434853,Space/Time,en
+Q023,en,exploratory,Dense-full,8,movie:1241470,Osiris,en
+Q023,en,exploratory,Dense-full,9,movie:1434280,Run,en
+Q023,en,exploratory,Dense-full,10,movie:636706,Spaceman,en
+Q024,zh,exploratory,Dense-full,1,movie:1437707,Unstoppable,zh
+Q024,zh,exploratory,Dense-full,2,movie:1353926,Keep Real,zh
+Q024,zh,exploratory,Dense-full,3,movie:1456715,Space Mutation,zh
+Q024,zh,exploratory,Dense-full,4,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q024,zh,exploratory,Dense-full,5,movie:650033,Free Fall,ru
+Q024,zh,exploratory,Dense-full,6,movie:1381202,The Outer Threat,en
+Q024,zh,exploratory,Dense-full,7,movie:878608,Resurrection,zh
+Q024,zh,exploratory,Dense-full,8,movie:1644907,Drug Hunt Mission,zh
+Q024,zh,exploratory,Dense-full,9,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q024,zh,exploratory,Dense-full,10,movie:1359005,Per Aspera Ad Astra,zh
+Q025,en,exploratory,Dense-full,1,movie:1159206,Father Mother Sister Brother,en
+Q025,en,exploratory,Dense-full,2,movie:1210794,Trouble,sv
+Q025,en,exploratory,Dense-full,3,movie:1359694,A Family,nl
+Q025,en,exploratory,Dense-full,4,movie:1327862,Regretting You,en
+Q025,en,exploratory,Dense-full,5,movie:987686,A Family Affair,en
+Q025,en,exploratory,Dense-full,6,movie:1013154,Hard Truths,en
+Q025,en,exploratory,Dense-full,7,movie:1235294,Redress,fr
+Q025,en,exploratory,Dense-full,8,movie:616446,Brothers,en
+Q025,en,exploratory,Dense-full,9,movie:1129573,Family At Large,zh
+Q025,en,exploratory,Dense-full,10,movie:1126336,Anniversary,en
+Q026,zh,exploratory,Dense-full,1,movie:1546855,It's OK,zh
+Q026,zh,exploratory,Dense-full,2,movie:1368447,My Family,zh
+Q026,zh,exploratory,Dense-full,3,movie:1129573,Family At Large,zh
+Q026,zh,exploratory,Dense-full,4,movie:1047884,Family Matters,zh
+Q026,zh,exploratory,Dense-full,5,movie:876907,No Problem,zh
+Q026,zh,exploratory,Dense-full,6,movie:1469141,Dear Stranger,ja
+Q026,zh,exploratory,Dense-full,7,movie:1228564,Boonie Bears: Time Twist,zh
+Q026,zh,exploratory,Dense-full,8,movie:1305715,Unexpected Family,zh
+Q026,zh,exploratory,Dense-full,9,movie:665669,Portrait of a Family,ko
+Q026,zh,exploratory,Dense-full,10,movie:1299537,Successor,zh
+Q027,en,exploratory,Dense-full,1,movie:1147400,"Miraculous World: Paris, Tales of Shadybug and Claw Noir",fr
+Q027,en,exploratory,Dense-full,2,movie:1013822,The Dreamed Adventure,de
+Q027,en,exploratory,Dense-full,3,movie:1147416,"Miraculous World: London, at the Edge of Time",fr
+Q027,en,exploratory,Dense-full,4,movie:719221,Tarot,en
+Q027,en,exploratory,Dense-full,5,movie:1153110,Bookworm,en
+Q027,en,exploratory,Dense-full,6,movie:1555734,A Mighty Adventure,xx
+Q027,en,exploratory,Dense-full,7,movie:592983,Spellbound,en
+Q027,en,exploratory,Dense-full,8,movie:680770,Fleak,fi
+Q027,en,exploratory,Dense-full,9,movie:1330021,Remarkably Bright Creatures,en
+Q027,en,exploratory,Dense-full,10,movie:791523,Wildwood,en
+Q028,zh,exploratory,Dense-full,1,movie:1228564,Boonie Bears: Time Twist,zh
+Q028,zh,exploratory,Dense-full,2,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q028,zh,exploratory,Dense-full,3,movie:1437707,Unstoppable,zh
+Q028,zh,exploratory,Dense-full,4,movie:878608,Resurrection,zh
+Q028,zh,exploratory,Dense-full,5,movie:1490320,Pleasant  Goat and Big Big Wolf: Bright New Dawn,zh
+Q028,zh,exploratory,Dense-full,6,movie:1147400,"Miraculous World: Paris, Tales of Shadybug and Claw Noir",fr
+Q028,zh,exploratory,Dense-full,7,movie:1147416,"Miraculous World: London, at the Edge of Time",fr
+Q028,zh,exploratory,Dense-full,8,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q028,zh,exploratory,Dense-full,9,movie:1561068,Magic Atlas,zh
+Q028,zh,exploratory,Dense-full,10,movie:1249421,Her Turn,zh
+Q029,en,exploratory,Dense-full,1,movie:1205892,Behind the Shadows,cn
+Q029,en,exploratory,Dense-full,2,movie:1597608,Ainsley McGregor Mysteries: A Case For the Watchmaker,en
+Q029,en,exploratory,Dense-full,3,movie:1292315,Hidden Murder,es
+Q029,en,exploratory,Dense-full,4,movie:1181302,The Ainsley McGregor Mysteries: A Case for the Winemaker,en
+Q029,en,exploratory,Dense-full,5,movie:1541413,A Christmas Murder Mystery,en
+Q029,en,exploratory,Dense-full,6,movie:1437226,The Story of Detective Zhan Zhao,zh
+Q029,en,exploratory,Dense-full,7,movie:1219537,The Three Investigators and the Carpathian Dog,de
+Q029,en,exploratory,Dense-full,8,movie:1215185,Undercover,es
+Q029,en,exploratory,Dense-full,9,movie:1500024,Detective Dee: The Celestial Mystery,zh
+Q029,en,exploratory,Dense-full,10,movie:1275779,Disclosure Day,en
+Q030,zh,exploratory,Dense-full,1,movie:1644907,Drug Hunt Mission,zh
+Q030,zh,exploratory,Dense-full,2,movie:1240475,Hunt the Wicked,zh
+Q030,zh,exploratory,Dense-full,3,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q030,zh,exploratory,Dense-full,4,movie:1249421,Her Turn,zh
+Q030,zh,exploratory,Dense-full,5,movie:1387772,Mastermind,cn
+Q030,zh,exploratory,Dense-full,6,movie:1448324,The Hunt Down,zh
+Q030,zh,exploratory,Dense-full,7,movie:1205892,Behind the Shadows,cn
+Q030,zh,exploratory,Dense-full,8,movie:1460795,Hidden Tides: 12 Hours of Terror,zh
+Q030,zh,exploratory,Dense-full,9,movie:1624812,Magical Secret Tour,ja
+Q030,zh,exploratory,Dense-full,10,movie:1300945,A Place Called Silence,zh
+Q031,en,exploratory,Dense-full,1,movie:1452373,Dog Ear,hu
+Q031,en,exploratory,Dense-full,2,movie:1064486,Memoir of a Snail,en
+Q031,en,exploratory,Dense-full,3,movie:838301,Memory,ru
+Q031,en,exploratory,Dense-full,4,movie:1491966,Better Go Mad in the Wild,cs
+Q031,en,exploratory,Dense-full,5,movie:1022789,Inside Out 2,en
+Q031,en,exploratory,Dense-full,6,movie:1339210,Affection,en
+Q031,en,exploratory,Dense-full,7,movie:1353963,Rups,nl
+Q031,en,exploratory,Dense-full,8,movie:1534205,Papaya,pt
+Q031,en,exploratory,Dense-full,9,movie:537921,Fixed,en
+Q031,en,exploratory,Dense-full,10,movie:1433105,Taste and Tears,ja
+Q032,zh,exploratory,Dense-full,1,movie:1490320,Pleasant  Goat and Big Big Wolf: Bright New Dawn,zh
+Q032,zh,exploratory,Dense-full,2,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q032,zh,exploratory,Dense-full,3,movie:1146972,Mobile Suit Gundam SEED FREEDOM,ja
+Q032,zh,exploratory,Dense-full,4,movie:1488147,Soul Land: Sword Master,zh
+Q032,zh,exploratory,Dense-full,5,movie:1228564,Boonie Bears: Time Twist,zh
+Q032,zh,exploratory,Dense-full,6,movie:1221404,Crayon Shinchan the Movie: Our Dinosaur Diary,ja
+Q032,zh,exploratory,Dense-full,7,movie:1279865,A New Dawn,ja
+Q032,zh,exploratory,Dense-full,8,movie:1754054,The Day We Embraced the Universe,ja
+Q032,zh,exploratory,Dense-full,9,movie:1329643,Second Life,zh
+Q032,zh,exploratory,Dense-full,10,movie:1559218,The Imaginary Dog and the Lying Cat,ja
+Q033,en,exploratory,Dense-full,1,movie:1084199,Companion,en
+Q033,en,exploratory,Dense-full,2,movie:1307118,Soulm8te,en
+Q033,en,exploratory,Dense-full,3,movie:1549620,Personhood,en
+Q033,en,exploratory,Dense-full,4,movie:1064028,Subservience,en
+Q033,en,exploratory,Dense-full,5,movie:1125623,Renner,en
+Q033,en,exploratory,Dense-full,6,movie:1184918,The Wild Robot,en
+Q033,en,exploratory,Dense-full,7,movie:1790935,Instadocs: AI Gone Wild,en
+Q033,en,exploratory,Dense-full,8,movie:1327819,Hoppers,en
+Q033,en,exploratory,Dense-full,9,movie:1443260,Rob1n,en
+Q033,en,exploratory,Dense-full,10,movie:1553969,Sheep in the Box,ja
+Q034,zh,exploratory,Dense-full,1,movie:1307118,Soulm8te,en
+Q034,zh,exploratory,Dense-full,2,movie:1553969,Sheep in the Box,ja
+Q034,zh,exploratory,Dense-full,3,movie:1084199,Companion,en
+Q034,zh,exploratory,Dense-full,4,movie:1096228,Musk,en
+Q034,zh,exploratory,Dense-full,5,movie:1549620,Personhood,en
+Q034,zh,exploratory,Dense-full,6,movie:1327819,Hoppers,en
+Q034,zh,exploratory,Dense-full,7,movie:1064028,Subservience,en
+Q034,zh,exploratory,Dense-full,8,movie:1650789,The Story of Everything,en
+Q034,zh,exploratory,Dense-full,9,movie:614933,Atlas,en
+Q034,zh,exploratory,Dense-full,10,movie:777443,The Electric State,en
+Q035,en,exploratory,Dense-full,1,movie:1198994,Send Help,en
+Q035,en,exploratory,Dense-full,2,movie:1290417,Thrash,en
+Q035,en,exploratory,Dense-full,3,movie:1196470,Survive,fr
+Q035,en,exploratory,Dense-full,4,movie:1081012,Aftermath,en
+Q035,en,exploratory,Dense-full,5,movie:1460795,Hidden Tides: 12 Hours of Terror,zh
+Q035,en,exploratory,Dense-full,6,movie:1780005,Surviving Hurricane Otis,es
+Q035,en,exploratory,Dense-full,7,movie:1236295,Planetquake,en
+Q035,en,exploratory,Dense-full,8,movie:914215,Humane,en
+Q035,en,exploratory,Dense-full,9,movie:720321,Breathe,en
+Q035,en,exploratory,Dense-full,10,movie:1332316,Scurry,en
+Q036,zh,exploratory,Dense-full,1,movie:1058424,Hope,ko
+Q036,zh,exploratory,Dense-full,2,movie:1644907,Drug Hunt Mission,zh
+Q036,zh,exploratory,Dense-full,3,movie:1198994,Send Help,en
+Q036,zh,exploratory,Dense-full,4,movie:1322813,To Live Through Death,zh
+Q036,zh,exploratory,Dense-full,5,movie:1523345,Against All Odds,zh
+Q036,zh,exploratory,Dense-full,6,movie:1280444,The Occupant,en
+Q036,zh,exploratory,Dense-full,7,movie:1650789,The Story of Everything,en
+Q036,zh,exploratory,Dense-full,8,movie:1298727,The Volunteers: The Battle of Life and Death,zh
+Q036,zh,exploratory,Dense-full,9,movie:1249458,User Not Found,zh
+Q036,zh,exploratory,Dense-full,10,movie:1437707,Unstoppable,zh
+Q037,en,exploratory,Dense-full,1,movie:605722,Long Distance,en
+Q037,en,exploratory,Dense-full,2,movie:1167351,Longing,en
+Q037,en,exploratory,Dense-full,3,movie:1731771,Don't,en
+Q037,en,exploratory,Dense-full,4,movie:1165642,Lost in Starlight,ko
+Q037,en,exploratory,Dense-full,5,movie:1635570,Beloved,nn
+Q037,en,exploratory,Dense-full,6,movie:1277882,Out of Love,fr
+Q037,en,exploratory,Dense-full,7,movie:1082900,Loveable,no
+Q037,en,exploratory,Dense-full,8,movie:1259102,Eternity,en
+Q037,en,exploratory,Dense-full,9,movie:1351772,Bight,en
+Q037,en,exploratory,Dense-full,10,movie:1469141,Dear Stranger,ja
+Q038,zh,exploratory,Dense-full,1,movie:1469141,Dear Stranger,ja
+Q038,zh,exploratory,Dense-full,2,movie:1671548,Dear You,zh
+Q038,zh,exploratory,Dense-full,3,movie:1325866,Escape from the Outland,zh
+Q038,zh,exploratory,Dense-full,4,movie:1397055,Love In Separate Beds,it
+Q038,zh,exploratory,Dense-full,5,movie:1277882,Out of Love,fr
+Q038,zh,exploratory,Dense-full,6,movie:605722,Long Distance,en
+Q038,zh,exploratory,Dense-full,7,movie:1362519,"I Grass, I Love",zh
+Q038,zh,exploratory,Dense-full,8,movie:1483525,Possible Love,ko
+Q038,zh,exploratory,Dense-full,9,movie:1261250,I am the Secret in Your Heart,zh
+Q038,zh,exploratory,Dense-full,10,movie:1359916,5 Centimeters per Second,ja
+Q039,en,exploratory,Dense-full,1,movie:1383731,Protector,en
+Q039,en,exploratory,Dense-full,2,movie:1290821,Shelter,en
+Q039,en,exploratory,Dense-full,3,movie:1386315,The Runner,en
+Q039,en,exploratory,Dense-full,4,movie:1705729,Man of War,en
+Q039,en,exploratory,Dense-full,5,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q039,en,exploratory,Dense-full,6,movie:1222479,Mirai,te
+Q039,en,exploratory,Dense-full,7,movie:1377237,Runner,en
+Q039,en,exploratory,Dense-full,8,movie:1465557,"Our Hero, Balthazar",en
+Q039,en,exploratory,Dense-full,9,movie:1413976,Citizen Vigilante,en
+Q039,en,exploratory,Dense-full,10,movie:1353926,Keep Real,zh
+Q040,zh,exploratory,Dense-full,1,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q040,zh,exploratory,Dense-full,2,movie:1353926,Keep Real,zh
+Q040,zh,exploratory,Dense-full,3,movie:1437707,Unstoppable,zh
+Q040,zh,exploratory,Dense-full,4,movie:1490320,Pleasant  Goat and Big Big Wolf: Bright New Dawn,zh
+Q040,zh,exploratory,Dense-full,5,movie:1323410,Tashi,bo
+Q040,zh,exploratory,Dense-full,6,movie:1599191,Renegade Immortal: Battle of the Immortal Slayer,zh
+Q040,zh,exploratory,Dense-full,7,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q040,zh,exploratory,Dense-full,8,movie:1687111,Eliminate Criminals,zh
+Q040,zh,exploratory,Dense-full,9,movie:1311537,Octopus with Broken Arms,zh
+Q040,zh,exploratory,Dense-full,10,movie:1445043,Bleed for Past,zh
+Q001,en,known-item,Dense-plot,1,movie:687163,Project Hail Mary,en
+Q001,en,known-item,Dense-plot,2,movie:1437707,Unstoppable,zh
+Q001,en,known-item,Dense-plot,3,movie:650033,Free Fall,ru
+Q001,en,known-item,Dense-plot,4,movie:1397790,Rewrite,ja
+Q001,en,known-item,Dense-plot,5,movie:1086260,The Astronaut,en
+Q001,en,known-item,Dense-plot,6,movie:516795,Watch the Skies,en
+Q001,en,known-item,Dense-plot,7,movie:1456715,Space Mutation,zh
+Q001,en,known-item,Dense-plot,8,movie:1537609,Tribe,en
+Q001,en,known-item,Dense-plot,9,movie:605722,Long Distance,en
+Q001,en,known-item,Dense-plot,10,movie:1422676,Swoon,en
+Q001,en,known-item,Hybrid,1,movie:687163,Project Hail Mary,en
+Q001,en,known-item,Hybrid,2,movie:1437707,Unstoppable,zh
+Q001,en,known-item,Hybrid,3,movie:605722,Long Distance,en
+Q001,en,known-item,Hybrid,4,movie:516795,Watch the Skies,en
+Q001,en,known-item,Hybrid,5,movie:1086260,The Astronaut,en
+Q001,en,known-item,Hybrid,6,movie:650033,Free Fall,ru
+Q001,en,known-item,Hybrid,7,movie:1397790,Rewrite,ja
+Q001,en,known-item,Hybrid,8,movie:931349,Ash,en
+Q001,en,known-item,Hybrid,9,movie:1406657,Scarlet,ja
+Q001,en,known-item,Hybrid,10,movie:1456715,Space Mutation,zh
+Q002,zh,known-item,Dense-plot,1,movie:687163,Project Hail Mary,en
+Q002,zh,known-item,Dense-plot,2,movie:1437707,Unstoppable,zh
+Q002,zh,known-item,Dense-plot,3,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q002,zh,known-item,Dense-plot,4,movie:961214,Reawakened Man,ko
+Q002,zh,known-item,Dense-plot,5,movie:1387772,Mastermind,cn
+Q002,zh,known-item,Dense-plot,6,movie:1456715,Space Mutation,zh
+Q002,zh,known-item,Dense-plot,7,movie:1537609,Tribe,en
+Q002,zh,known-item,Dense-plot,8,movie:1411578,The Savior of the World,zh
+Q002,zh,known-item,Dense-plot,9,movie:1465063,Forgotten Island,en
+Q002,zh,known-item,Dense-plot,10,movie:650033,Free Fall,ru
+Q002,zh,known-item,Hybrid,1,movie:687163,Project Hail Mary,en
+Q002,zh,known-item,Hybrid,2,movie:1437707,Unstoppable,zh
+Q002,zh,known-item,Hybrid,3,movie:1537609,Tribe,en
+Q002,zh,known-item,Hybrid,4,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q002,zh,known-item,Hybrid,5,movie:961214,Reawakened Man,ko
+Q002,zh,known-item,Hybrid,6,movie:605722,Long Distance,en
+Q002,zh,known-item,Hybrid,7,movie:1387772,Mastermind,cn
+Q002,zh,known-item,Hybrid,8,movie:1456715,Space Mutation,zh
+Q002,zh,known-item,Hybrid,9,movie:1449866,Nemesis,zh
+Q002,zh,known-item,Hybrid,10,movie:1165642,Lost in Starlight,ko
+Q003,en,known-item,Dense-plot,1,movie:1184918,The Wild Robot,en
+Q003,en,known-item,Dense-plot,2,movie:589018,Savages,fr
+Q003,en,known-item,Dense-plot,3,movie:1064028,Subservience,en
+Q003,en,known-item,Dense-plot,4,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q003,en,known-item,Dense-plot,5,movie:1084199,Companion,en
+Q003,en,known-item,Dense-plot,6,movie:1327819,Hoppers,en
+Q003,en,known-item,Dense-plot,7,movie:1786344,Sudden Rain,cn
+Q003,en,known-item,Dense-plot,8,movie:1549620,Personhood,en
+Q003,en,known-item,Dense-plot,9,movie:1790935,Instadocs: AI Gone Wild,en
+Q003,en,known-item,Dense-plot,10,movie:1280444,The Occupant,en
+Q003,en,known-item,Hybrid,1,movie:1184918,The Wild Robot,en
+Q003,en,known-item,Hybrid,2,movie:1786344,Sudden Rain,cn
+Q003,en,known-item,Hybrid,3,movie:589018,Savages,fr
+Q003,en,known-item,Hybrid,4,movie:1064028,Subservience,en
+Q003,en,known-item,Hybrid,5,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q003,en,known-item,Hybrid,6,movie:1201753,Get Away,en
+Q003,en,known-item,Hybrid,7,movie:1327819,Hoppers,en
+Q003,en,known-item,Hybrid,8,movie:1084199,Companion,en
+Q003,en,known-item,Hybrid,9,movie:1214140,Monster Island,en
+Q003,en,known-item,Hybrid,10,movie:1280444,The Occupant,en
+Q004,zh,known-item,Dense-plot,1,movie:1184918,The Wild Robot,en
+Q004,zh,known-item,Dense-plot,2,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q004,zh,known-item,Dense-plot,3,movie:589018,Savages,fr
+Q004,zh,known-item,Dense-plot,4,movie:587563,Kensuke's Kingdom,en
+Q004,zh,known-item,Dense-plot,5,movie:1437707,Unstoppable,zh
+Q004,zh,known-item,Dense-plot,6,movie:1293968,Hero's Island,ja
+Q004,zh,known-item,Dense-plot,7,movie:1327819,Hoppers,en
+Q004,zh,known-item,Dense-plot,8,movie:1280444,The Occupant,en
+Q004,zh,known-item,Dense-plot,9,movie:1262693,Solovei vs. Muromets,ru
+Q004,zh,known-item,Dense-plot,10,movie:961214,Reawakened Man,ko
+Q004,zh,known-item,Hybrid,1,movie:1184918,The Wild Robot,en
+Q004,zh,known-item,Hybrid,2,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q004,zh,known-item,Hybrid,3,movie:589018,Savages,fr
+Q004,zh,known-item,Hybrid,4,movie:1266800,The Desert Child,fr
+Q004,zh,known-item,Hybrid,5,movie:587563,Kensuke's Kingdom,en
+Q004,zh,known-item,Hybrid,6,movie:1437707,Unstoppable,zh
+Q004,zh,known-item,Hybrid,7,movie:1293968,Hero's Island,ja
+Q004,zh,known-item,Hybrid,8,movie:1307118,Soulm8te,en
+Q004,zh,known-item,Hybrid,9,movie:1553969,Sheep in the Box,ja
+Q004,zh,known-item,Hybrid,10,movie:1327819,Hoppers,en
+Q005,en,known-item,Dense-plot,1,movie:1022789,Inside Out 2,en
+Q005,en,known-item,Dense-plot,2,movie:947502,In Waves,fr
+Q005,en,known-item,Dense-plot,3,movie:1216662,Somebody,ko
+Q005,en,known-item,Dense-plot,4,movie:1427540,Free at Heart,de
+Q005,en,known-item,Dense-plot,5,movie:639720,IF,en
+Q005,en,known-item,Dense-plot,6,movie:1555986,Mira,da
+Q005,en,known-item,Dense-plot,7,movie:1632015,To You in the Beyond,ja
+Q005,en,known-item,Dense-plot,8,movie:682012,Little Amélie or the Character of Rain,fr
+Q005,en,known-item,Dense-plot,9,movie:1359916,5 Centimeters per Second,ja
+Q005,en,known-item,Dense-plot,10,movie:1291559,Drawing Closer,ja
+Q005,en,known-item,Hybrid,1,movie:1022789,Inside Out 2,en
+Q005,en,known-item,Hybrid,2,movie:947502,In Waves,fr
+Q005,en,known-item,Hybrid,3,movie:1216662,Somebody,ko
+Q005,en,known-item,Hybrid,4,movie:1427540,Free at Heart,de
+Q005,en,known-item,Hybrid,5,movie:639720,IF,en
+Q005,en,known-item,Hybrid,6,movie:1555986,Mira,da
+Q005,en,known-item,Hybrid,7,movie:1064307,Spermageddon,no
+Q005,en,known-item,Hybrid,8,movie:1632015,To You in the Beyond,ja
+Q005,en,known-item,Hybrid,9,movie:682012,Little Amélie or the Character of Rain,fr
+Q005,en,known-item,Hybrid,10,movie:673593,Mean Girls,en
+Q006,zh,known-item,Dense-plot,1,movie:1022789,Inside Out 2,en
+Q006,zh,known-item,Dense-plot,2,movie:1452267,cocoon - One Summer of Girlhood,ja
+Q006,zh,known-item,Dense-plot,3,movie:1216662,Somebody,ko
+Q006,zh,known-item,Dense-plot,4,movie:1431089,"GIRLS BAND CRY The Movie: Hey, Our Future",ja
+Q006,zh,known-item,Dense-plot,5,movie:1397790,Rewrite,ja
+Q006,zh,known-item,Dense-plot,6,movie:1359916,5 Centimeters per Second,ja
+Q006,zh,known-item,Dense-plot,7,movie:730251,Happyend,ja
+Q006,zh,known-item,Dense-plot,8,movie:1387772,Mastermind,cn
+Q006,zh,known-item,Dense-plot,9,movie:1431083,GIRLS BAND CRY The Movie: Youth Rhapsody,ja
+Q006,zh,known-item,Dense-plot,10,movie:1586876,Chiikawa the Movie: The Secret of the Mermaid Island,ja
+Q006,zh,known-item,Hybrid,1,movie:1022789,Inside Out 2,en
+Q006,zh,known-item,Hybrid,2,movie:1452267,cocoon - One Summer of Girlhood,ja
+Q006,zh,known-item,Hybrid,3,movie:1431089,"GIRLS BAND CRY The Movie: Hey, Our Future",ja
+Q006,zh,known-item,Hybrid,4,movie:1431083,GIRLS BAND CRY The Movie: Youth Rhapsody,ja
+Q006,zh,known-item,Hybrid,5,movie:1216662,Somebody,ko
+Q006,zh,known-item,Hybrid,6,movie:1397790,Rewrite,ja
+Q006,zh,known-item,Hybrid,7,movie:1359916,5 Centimeters per Second,ja
+Q006,zh,known-item,Hybrid,8,movie:730251,Happyend,ja
+Q006,zh,known-item,Hybrid,9,movie:1387772,Mastermind,cn
+Q006,zh,known-item,Hybrid,10,movie:1586876,Chiikawa the Movie: The Secret of the Mermaid Island,ja
+Q007,en,known-item,Dense-plot,1,movie:823219,Flow,lv
+Q007,en,known-item,Dense-plot,2,movie:1192209,Noah's Ark,pt
+Q007,en,known-item,Dense-plot,3,movie:339849,Not Without Hope,en
+Q007,en,known-item,Dense-plot,4,movie:1196470,Survive,fr
+Q007,en,known-item,Dense-plot,5,movie:937393,Bloat,en
+Q007,en,known-item,Dense-plot,6,movie:567811,10 Lives,en
+Q007,en,known-item,Dense-plot,7,movie:1244531,Beast of War,en
+Q007,en,known-item,Dense-plot,8,movie:991754,Swimming Home,en
+Q007,en,known-item,Dense-plot,9,movie:1361048,Sweet Bobby: My Catfish Nightmare,en
+Q007,en,known-item,Dense-plot,10,movie:982843,The Great Flood,ko
+Q007,en,known-item,Hybrid,1,movie:823219,Flow,lv
+Q007,en,known-item,Hybrid,2,movie:567811,10 Lives,en
+Q007,en,known-item,Hybrid,3,movie:1030588,Ghost Cat Anzu,ja
+Q007,en,known-item,Hybrid,4,movie:1020829,Wild Foxes,fr
+Q007,en,known-item,Hybrid,5,movie:1659077,Adgwa-Ata,xx
+Q007,en,known-item,Hybrid,6,movie:1192209,Noah's Ark,pt
+Q007,en,known-item,Hybrid,7,movie:339849,Not Without Hope,en
+Q007,en,known-item,Hybrid,8,movie:1329578,Dream Animals the Movie,ja
+Q007,en,known-item,Hybrid,9,movie:1493680,Full Nest,xx
+Q007,en,known-item,Hybrid,10,movie:982843,The Great Flood,ko
+Q008,zh,known-item,Dense-plot,1,movie:823219,Flow,lv
+Q008,zh,known-item,Dense-plot,2,movie:1437707,Unstoppable,zh
+Q008,zh,known-item,Dense-plot,3,movie:1192209,Noah's Ark,pt
+Q008,zh,known-item,Dense-plot,4,movie:1026821,The Storm,zh
+Q008,zh,known-item,Dense-plot,5,movie:587563,Kensuke's Kingdom,en
+Q008,zh,known-item,Dense-plot,6,movie:961214,Reawakened Man,ko
+Q008,zh,known-item,Dense-plot,7,movie:1432547,ALL YOU NEED IS KILL,ja
+Q008,zh,known-item,Dense-plot,8,movie:1657007,The Jianglong of Longkuo,zh
+Q008,zh,known-item,Dense-plot,9,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q008,zh,known-item,Dense-plot,10,movie:339849,Not Without Hope,en
+Q008,zh,known-item,Hybrid,1,movie:823219,Flow,lv
+Q008,zh,known-item,Hybrid,2,movie:1437707,Unstoppable,zh
+Q008,zh,known-item,Hybrid,3,movie:1192209,Noah's Ark,pt
+Q008,zh,known-item,Hybrid,4,movie:1493680,Full Nest,xx
+Q008,zh,known-item,Hybrid,5,movie:1601885,Light Pillar,zh
+Q008,zh,known-item,Hybrid,6,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q008,zh,known-item,Hybrid,7,movie:567811,10 Lives,en
+Q008,zh,known-item,Hybrid,8,movie:1026821,The Storm,zh
+Q008,zh,known-item,Hybrid,9,movie:636706,Spaceman,en
+Q008,zh,known-item,Hybrid,10,movie:974397,My Freaky Family,en
+Q009,en,known-item,Dense-plot,1,movie:774370,Dog Man,en
+Q009,en,known-item,Dense-plot,2,movie:1439112,Muzzle: City of Wolves,en
+Q009,en,known-item,Dense-plot,3,movie:1445043,Bleed for Past,zh
+Q009,en,known-item,Dense-plot,4,movie:608067,The Ultimate Duo,ko
+Q009,en,known-item,Dense-plot,5,movie:1266798,Dog 51,fr
+Q009,en,known-item,Dense-plot,6,movie:1068544,Dog Patrol: Operation Santa Paws,en
+Q009,en,known-item,Dense-plot,7,movie:1263337,Heart of the Beast,en
+Q009,en,known-item,Dense-plot,8,movie:977331,Cat and Dog,fr
+Q009,en,known-item,Dense-plot,9,movie:1219537,The Three Investigators and the Carpathian Dog,de
+Q009,en,known-item,Dense-plot,10,movie:1422096,Good Boy,en
+Q009,en,known-item,Hybrid,1,movie:774370,Dog Man,en
+Q009,en,known-item,Hybrid,2,movie:1439112,Muzzle: City of Wolves,en
+Q009,en,known-item,Hybrid,3,movie:1266798,Dog 51,fr
+Q009,en,known-item,Hybrid,4,movie:1537690,Busted Water Pipes,zh
+Q009,en,known-item,Hybrid,5,movie:1374534,Almost Cops,nl
+Q009,en,known-item,Hybrid,6,movie:1445043,Bleed for Past,zh
+Q009,en,known-item,Hybrid,7,movie:977331,Cat and Dog,fr
+Q009,en,known-item,Hybrid,8,movie:1263337,Heart of the Beast,en
+Q009,en,known-item,Hybrid,9,movie:608067,The Ultimate Duo,ko
+Q009,en,known-item,Hybrid,10,movie:1219537,The Three Investigators and the Carpathian Dog,de
+Q010,zh,known-item,Dense-plot,1,movie:1445043,Bleed for Past,zh
+Q010,zh,known-item,Dense-plot,2,movie:774370,Dog Man,en
+Q010,zh,known-item,Dense-plot,3,movie:1387772,Mastermind,cn
+Q010,zh,known-item,Dense-plot,4,movie:1687111,Eliminate Criminals,zh
+Q010,zh,known-item,Dense-plot,5,movie:608067,The Ultimate Duo,ko
+Q010,zh,known-item,Dense-plot,6,movie:1437707,Unstoppable,zh
+Q010,zh,known-item,Dense-plot,7,movie:1439112,Muzzle: City of Wolves,en
+Q010,zh,known-item,Dense-plot,8,movie:1311537,Octopus with Broken Arms,zh
+Q010,zh,known-item,Dense-plot,9,movie:1644907,Drug Hunt Mission,zh
+Q010,zh,known-item,Dense-plot,10,movie:1449866,Nemesis,zh
+Q010,zh,known-item,Hybrid,1,movie:774370,Dog Man,en
+Q010,zh,known-item,Hybrid,2,movie:1445043,Bleed for Past,zh
+Q010,zh,known-item,Hybrid,3,movie:1439112,Muzzle: City of Wolves,en
+Q010,zh,known-item,Hybrid,4,movie:1387772,Mastermind,cn
+Q010,zh,known-item,Hybrid,5,movie:1687111,Eliminate Criminals,zh
+Q010,zh,known-item,Hybrid,6,movie:608067,The Ultimate Duo,ko
+Q010,zh,known-item,Hybrid,7,movie:1437707,Unstoppable,zh
+Q010,zh,known-item,Hybrid,8,movie:1644907,Drug Hunt Mission,zh
+Q010,zh,known-item,Hybrid,9,movie:952009,Thunderstruck Cop,ko
+Q010,zh,known-item,Hybrid,10,movie:1341685,Jailbreak: Love on the Run,en
+Q011,en,known-item,Dense-plot,1,movie:402431,Wicked,en
+Q011,en,known-item,Dense-plot,2,movie:1463232,I Have a Secret,ja
+Q011,en,known-item,Dense-plot,3,movie:1216662,Somebody,ko
+Q011,en,known-item,Dense-plot,4,movie:1590782,Friendship love,tr
+Q011,en,known-item,Dense-plot,5,movie:1244492,Look Back,ja
+Q011,en,known-item,Dense-plot,6,movie:1261250,I am the Secret in Your Heart,zh
+Q011,en,known-item,Dense-plot,7,movie:1442922,A Year of School,it
+Q011,en,known-item,Dense-plot,8,movie:1591675,Look Back,ja
+Q011,en,known-item,Dense-plot,9,movie:673593,Mean Girls,en
+Q011,en,known-item,Dense-plot,10,movie:1392396,A Moon in the Ordinary,ja
+Q011,en,known-item,Hybrid,1,movie:402431,Wicked,en
+Q011,en,known-item,Hybrid,2,movie:1463232,I Have a Secret,ja
+Q011,en,known-item,Hybrid,3,movie:1244492,Look Back,ja
+Q011,en,known-item,Hybrid,4,movie:1591675,Look Back,ja
+Q011,en,known-item,Hybrid,5,movie:1216662,Somebody,ko
+Q011,en,known-item,Hybrid,6,movie:673593,Mean Girls,en
+Q011,en,known-item,Hybrid,7,movie:1590782,Friendship love,tr
+Q011,en,known-item,Hybrid,8,movie:1261250,I am the Secret in Your Heart,zh
+Q011,en,known-item,Hybrid,9,movie:1442922,A Year of School,it
+Q011,en,known-item,Hybrid,10,movie:1392396,A Moon in the Ordinary,ja
+Q012,zh,known-item,Dense-plot,1,movie:1201262,Grafted,en
+Q012,zh,known-item,Dense-plot,2,movie:1261250,I am the Secret in Your Heart,zh
+Q012,zh,known-item,Dense-plot,3,movie:1293968,Hero's Island,ja
+Q012,zh,known-item,Dense-plot,4,movie:1590782,Friendship love,tr
+Q012,zh,known-item,Dense-plot,5,movie:402431,Wicked,en
+Q012,zh,known-item,Dense-plot,6,movie:961214,Reawakened Man,ko
+Q012,zh,known-item,Dense-plot,7,movie:1216623,Trapezium,ja
+Q012,zh,known-item,Dense-plot,8,movie:1437707,Unstoppable,zh
+Q012,zh,known-item,Dense-plot,9,movie:1490334,Yorushika LIVE 2024 [ZENSE],ja
+Q012,zh,known-item,Dense-plot,10,movie:1418817,Kamen Rider Gavv: Invaders of the Candy House,ja
+Q012,zh,known-item,Hybrid,1,movie:402431,Wicked,en
+Q012,zh,known-item,Hybrid,2,movie:1201262,Grafted,en
+Q012,zh,known-item,Hybrid,3,movie:1261250,I am the Secret in Your Heart,zh
+Q012,zh,known-item,Hybrid,4,movie:1293968,Hero's Island,ja
+Q012,zh,known-item,Hybrid,5,movie:1590782,Friendship love,tr
+Q012,zh,known-item,Hybrid,6,movie:961214,Reawakened Man,ko
+Q012,zh,known-item,Hybrid,7,movie:1216623,Trapezium,ja
+Q012,zh,known-item,Hybrid,8,movie:1437707,Unstoppable,zh
+Q012,zh,known-item,Hybrid,9,movie:1490334,Yorushika LIVE 2024 [ZENSE],ja
+Q012,zh,known-item,Hybrid,10,movie:1418817,Kamen Rider Gavv: Invaders of the Candy House,ja
+Q013,en,known-item,Dense-plot,1,movie:1285660,Son of a Rich,tr
+Q013,en,known-item,Dense-plot,2,movie:1064213,Anora,en
+Q013,en,known-item,Dense-plot,3,movie:1314129,Preparation for the Next Life,en
+Q013,en,known-item,Dense-plot,4,movie:1244068,Ponman,ml
+Q013,en,known-item,Dense-plot,5,movie:1309725,The Richest Woman in the World,fr
+Q013,en,known-item,Dense-plot,6,movie:1472638,Buen Camino,it
+Q013,en,known-item,Dense-plot,7,movie:1002398,Virgin,tl
+Q013,en,known-item,Dense-plot,8,movie:1274746,Baby,pt
+Q013,en,known-item,Dense-plot,9,movie:1437703,Flies,es
+Q013,en,known-item,Dense-plot,10,movie:1465557,"Our Hero, Balthazar",en
+Q013,en,known-item,Hybrid,1,movie:1064213,Anora,en
+Q013,en,known-item,Hybrid,2,movie:1285660,Son of a Rich,tr
+Q013,en,known-item,Hybrid,3,movie:1314129,Preparation for the Next Life,en
+Q013,en,known-item,Hybrid,4,movie:1244068,Ponman,ml
+Q013,en,known-item,Hybrid,5,movie:1706450,Our Child,en
+Q013,en,known-item,Hybrid,6,movie:1309725,The Richest Woman in the World,fr
+Q013,en,known-item,Hybrid,7,movie:1472638,Buen Camino,it
+Q013,en,known-item,Hybrid,8,movie:1002398,Virgin,tl
+Q013,en,known-item,Hybrid,9,movie:1465557,"Our Hero, Balthazar",en
+Q013,en,known-item,Hybrid,10,movie:1430386,Woman and Child,fa
+Q014,zh,known-item,Dense-plot,1,movie:1260951,Her Story,zh
+Q014,zh,known-item,Dense-plot,2,movie:1546855,It's OK,zh
+Q014,zh,known-item,Dense-plot,3,movie:696047,Citizen of a Kind,ko
+Q014,zh,known-item,Dense-plot,4,movie:1706450,Our Child,en
+Q014,zh,known-item,Dense-plot,5,movie:1299537,Successor,zh
+Q014,zh,known-item,Dense-plot,6,movie:1212009,Viva La Vida,zh
+Q014,zh,known-item,Dense-plot,7,movie:1231180,The Glory of Life,de
+Q014,zh,known-item,Dense-plot,8,movie:1787570,Changed Forever,en
+Q014,zh,known-item,Dense-plot,9,movie:1445905,The Way Out,zh
+Q014,zh,known-item,Dense-plot,10,movie:1126336,Anniversary,en
+Q014,zh,known-item,Hybrid,1,movie:1787570,Changed Forever,en
+Q014,zh,known-item,Hybrid,2,movie:1260951,Her Story,zh
+Q014,zh,known-item,Hybrid,3,movie:1546855,It's OK,zh
+Q014,zh,known-item,Hybrid,4,movie:1661910,Penguin,et
+Q014,zh,known-item,Hybrid,5,movie:1285660,Son of a Rich,tr
+Q014,zh,known-item,Hybrid,6,movie:696047,Citizen of a Kind,ko
+Q014,zh,known-item,Hybrid,7,movie:1706450,Our Child,en
+Q014,zh,known-item,Hybrid,8,movie:1469141,Dear Stranger,ja
+Q014,zh,known-item,Hybrid,9,movie:1064213,Anora,en
+Q014,zh,known-item,Hybrid,10,movie:1212009,Viva La Vida,zh
+Q015,en,known-item,Dense-plot,1,movie:933260,The Substance,en
+Q015,en,known-item,Dense-plot,2,movie:1481946,Thinestra,en
+Q015,en,known-item,Dense-plot,3,movie:961214,Reawakened Man,ko
+Q015,en,known-item,Dense-plot,4,movie:1653260,Young Blood,tl
+Q015,en,known-item,Dense-plot,5,movie:989662,A Different Man,en
+Q015,en,known-item,Dense-plot,6,movie:1059128,Queer,en
+Q015,en,known-item,Dense-plot,7,movie:1266791,Alter Ego,fr
+Q015,en,known-item,Dense-plot,8,movie:1314832,Thingy,en
+Q015,en,known-item,Dense-plot,9,movie:1216662,Somebody,ko
+Q015,en,known-item,Dense-plot,10,movie:1269980,Byte,en
+Q015,en,known-item,Hybrid,1,movie:933260,The Substance,en
+Q015,en,known-item,Hybrid,2,movie:961214,Reawakened Man,ko
+Q015,en,known-item,Hybrid,3,movie:1481946,Thinestra,en
+Q015,en,known-item,Hybrid,4,movie:1653260,Young Blood,tl
+Q015,en,known-item,Hybrid,5,movie:989662,A Different Man,en
+Q015,en,known-item,Hybrid,6,movie:1059128,Queer,en
+Q015,en,known-item,Hybrid,7,movie:1319473,Feeling Better,it
+Q015,en,known-item,Hybrid,8,movie:1266791,Alter Ego,fr
+Q015,en,known-item,Hybrid,9,movie:1314832,Thingy,en
+Q015,en,known-item,Hybrid,10,movie:1216662,Somebody,ko
+Q016,zh,known-item,Dense-plot,1,movie:933260,The Substance,en
+Q016,zh,known-item,Dense-plot,2,movie:961214,Reawakened Man,ko
+Q016,zh,known-item,Dense-plot,3,movie:1437707,Unstoppable,zh
+Q016,zh,known-item,Dense-plot,4,movie:1399515,The Adventure,zh
+Q016,zh,known-item,Dense-plot,5,movie:1387772,Mastermind,cn
+Q016,zh,known-item,Dense-plot,6,movie:1319473,Feeling Better,it
+Q016,zh,known-item,Dense-plot,7,movie:1445043,Bleed for Past,zh
+Q016,zh,known-item,Dense-plot,8,movie:1458131,Peak Confrontation,zh
+Q016,zh,known-item,Dense-plot,9,movie:1072890,The Traveller,zh
+Q016,zh,known-item,Dense-plot,10,movie:1518130,Illuminant Object,zh
+Q016,zh,known-item,Hybrid,1,movie:933260,The Substance,en
+Q016,zh,known-item,Hybrid,2,movie:961214,Reawakened Man,ko
+Q016,zh,known-item,Hybrid,3,movie:1437707,Unstoppable,zh
+Q016,zh,known-item,Hybrid,4,movie:1399515,The Adventure,zh
+Q016,zh,known-item,Hybrid,5,movie:1387772,Mastermind,cn
+Q016,zh,known-item,Hybrid,6,movie:1319473,Feeling Better,it
+Q016,zh,known-item,Hybrid,7,movie:1445043,Bleed for Past,zh
+Q016,zh,known-item,Hybrid,8,movie:1458131,Peak Confrontation,zh
+Q016,zh,known-item,Hybrid,9,movie:1047884,Family Matters,zh
+Q016,zh,known-item,Hybrid,10,movie:1072890,The Traveller,zh
+Q017,en,known-item,Dense-plot,1,movie:1466747,Portal in the Pines,en
+Q017,en,known-item,Dense-plot,2,movie:950387,A Minecraft Movie,en
+Q017,en,known-item,Dense-plot,3,movie:677561,The Legendaries,fr
+Q017,en,known-item,Dense-plot,4,movie:1269980,Byte,en
+Q017,en,known-item,Dense-plot,5,movie:1414754,Portals,xx
+Q017,en,known-item,Dense-plot,6,movie:1522377,Two Worlds One Wish,tr
+Q017,en,known-item,Dense-plot,7,movie:1469458,Sambhavam Adhyayam Onnu,ml
+Q017,en,known-item,Dense-plot,8,movie:1329361,Go On,en
+Q017,en,known-item,Dense-plot,9,movie:1249458,User Not Found,zh
+Q017,en,known-item,Dense-plot,10,movie:423881,Sanatorium Under the Sign of the Hourglass,pl
+Q017,en,known-item,Hybrid,1,movie:950387,A Minecraft Movie,en
+Q017,en,known-item,Hybrid,2,movie:1466747,Portal in the Pines,en
+Q017,en,known-item,Hybrid,3,movie:677561,The Legendaries,fr
+Q017,en,known-item,Hybrid,4,movie:1269980,Byte,en
+Q017,en,known-item,Hybrid,5,movie:1521352,Sai: Disaster,ja
+Q017,en,known-item,Hybrid,6,movie:1368172,Adorable Humans,da
+Q017,en,known-item,Hybrid,7,movie:1465063,Forgotten Island,en
+Q017,en,known-item,Hybrid,8,movie:793058,Hi-Five,ko
+Q017,en,known-item,Hybrid,9,movie:1414754,Portals,xx
+Q017,en,known-item,Hybrid,10,movie:1720684,Tales of the Bizarre: 2026 Summer Special,ja
+Q018,zh,known-item,Dense-plot,1,movie:1437707,Unstoppable,zh
+Q018,zh,known-item,Dense-plot,2,movie:1454800,Trapped,zh
+Q018,zh,known-item,Dense-plot,3,movie:1387772,Mastermind,cn
+Q018,zh,known-item,Dense-plot,4,movie:1411578,The Savior of the World,zh
+Q018,zh,known-item,Dense-plot,5,movie:1303336,Into The Mortal World,zh
+Q018,zh,known-item,Dense-plot,6,movie:677561,The Legendaries,fr
+Q018,zh,known-item,Dense-plot,7,movie:1445043,Bleed for Past,zh
+Q018,zh,known-item,Dense-plot,8,movie:1118593,To the Woods,fr
+Q018,zh,known-item,Dense-plot,9,movie:1251506,The Devil's Teardrop,en
+Q018,zh,known-item,Dense-plot,10,movie:1397790,Rewrite,ja
+Q018,zh,known-item,Hybrid,1,movie:950387,A Minecraft Movie,en
+Q018,zh,known-item,Hybrid,2,movie:1437707,Unstoppable,zh
+Q018,zh,known-item,Hybrid,3,movie:1454800,Trapped,zh
+Q018,zh,known-item,Hybrid,4,movie:1387772,Mastermind,cn
+Q018,zh,known-item,Hybrid,5,movie:1521352,Sai: Disaster,ja
+Q018,zh,known-item,Hybrid,6,movie:1411578,The Savior of the World,zh
+Q018,zh,known-item,Hybrid,7,movie:1466747,Portal in the Pines,en
+Q018,zh,known-item,Hybrid,8,movie:1303336,Into The Mortal World,zh
+Q018,zh,known-item,Hybrid,9,movie:677561,The Legendaries,fr
+Q018,zh,known-item,Hybrid,10,movie:1445043,Bleed for Past,zh
+Q019,en,known-item,Dense-plot,1,movie:552524,Lilo & Stitch,en
+Q019,en,known-item,Dense-plot,2,movie:1216662,Somebody,ko
+Q019,en,known-item,Dense-plot,3,movie:1314832,Thingy,en
+Q019,en,known-item,Dense-plot,4,movie:1119377,Xeno,en
+Q019,en,known-item,Dense-plot,5,movie:1496928,We Are Aliens,ja
+Q019,en,known-item,Dense-plot,6,movie:1280444,The Occupant,en
+Q019,en,known-item,Dense-plot,7,movie:605722,Long Distance,en
+Q019,en,known-item,Dense-plot,8,movie:1084199,Companion,en
+Q019,en,known-item,Dense-plot,9,movie:1339666,The Kidnapping of Arabella,it
+Q019,en,known-item,Dense-plot,10,movie:1422013,Outerlands,en
+Q019,en,known-item,Hybrid,1,movie:552524,Lilo & Stitch,en
+Q019,en,known-item,Hybrid,2,movie:1119377,Xeno,en
+Q019,en,known-item,Hybrid,3,movie:1216662,Somebody,ko
+Q019,en,known-item,Hybrid,4,movie:605722,Long Distance,en
+Q019,en,known-item,Hybrid,5,movie:1314832,Thingy,en
+Q019,en,known-item,Hybrid,6,movie:1496928,We Are Aliens,ja
+Q019,en,known-item,Hybrid,7,movie:1280444,The Occupant,en
+Q019,en,known-item,Hybrid,8,movie:1084199,Companion,en
+Q019,en,known-item,Hybrid,9,movie:1339666,The Kidnapping of Arabella,it
+Q019,en,known-item,Hybrid,10,movie:516795,Watch the Skies,en
+Q020,zh,known-item,Dense-plot,1,movie:552524,Lilo & Stitch,en
+Q020,zh,known-item,Dense-plot,2,movie:1437707,Unstoppable,zh
+Q020,zh,known-item,Dense-plot,3,movie:1465063,Forgotten Island,en
+Q020,zh,known-item,Dense-plot,4,movie:1216662,Somebody,ko
+Q020,zh,known-item,Dense-plot,5,movie:961214,Reawakened Man,ko
+Q020,zh,known-item,Dense-plot,6,movie:1260951,Her Story,zh
+Q020,zh,known-item,Dense-plot,7,movie:1119377,Xeno,en
+Q020,zh,known-item,Dense-plot,8,movie:1325866,Escape from the Outland,zh
+Q020,zh,known-item,Dense-plot,9,movie:1432547,ALL YOU NEED IS KILL,ja
+Q020,zh,known-item,Dense-plot,10,movie:1293968,Hero's Island,ja
+Q020,zh,known-item,Hybrid,1,movie:552524,Lilo & Stitch,en
+Q020,zh,known-item,Hybrid,2,movie:1437707,Unstoppable,zh
+Q020,zh,known-item,Hybrid,3,movie:1465063,Forgotten Island,en
+Q020,zh,known-item,Hybrid,4,movie:1216662,Somebody,ko
+Q020,zh,known-item,Hybrid,5,movie:961214,Reawakened Man,ko
+Q020,zh,known-item,Hybrid,6,movie:1249435,New Life,zh
+Q020,zh,known-item,Hybrid,7,movie:1260951,Her Story,zh
+Q020,zh,known-item,Hybrid,8,movie:1119377,Xeno,en
+Q020,zh,known-item,Hybrid,9,movie:1325866,Escape from the Outland,zh
+Q020,zh,known-item,Hybrid,10,movie:1463232,I Have a Secret,ja
+Q021,en,exploratory,Dense-plot,1,movie:1329578,Dream Animals the Movie,ja
+Q021,en,exploratory,Dense-plot,2,movie:1221404,Crayon Shinchan the Movie: Our Dinosaur Diary,ja
+Q021,en,exploratory,Dense-plot,3,movie:1214138,Fureru,ja
+Q021,en,exploratory,Dense-plot,4,movie:1327819,Hoppers,en
+Q021,en,exploratory,Dense-plot,5,movie:1234731,Anaconda,en
+Q021,en,exploratory,Dense-plot,6,movie:1319522,Gohan,th
+Q021,en,exploratory,Dense-plot,7,movie:1661910,Penguin,et
+Q021,en,exploratory,Dense-plot,8,movie:1107216,Pets on a Train,fr
+Q021,en,exploratory,Dense-plot,9,movie:1228564,Boonie Bears: Time Twist,zh
+Q021,en,exploratory,Dense-plot,10,movie:1744667,Only Bears,en
+Q021,en,exploratory,Hybrid,1,movie:1319522,Gohan,th
+Q021,en,exploratory,Hybrid,2,movie:1329578,Dream Animals the Movie,ja
+Q021,en,exploratory,Hybrid,3,movie:1327819,Hoppers,en
+Q021,en,exploratory,Hybrid,4,movie:1221404,Crayon Shinchan the Movie: Our Dinosaur Diary,ja
+Q021,en,exploratory,Hybrid,5,movie:1214138,Fureru,ja
+Q021,en,exploratory,Hybrid,6,movie:1205229,Night of the Zoopocalypse,en
+Q021,en,exploratory,Hybrid,7,movie:1572116,Monster Mia,en
+Q021,en,exploratory,Hybrid,8,movie:1107216,Pets on a Train,fr
+Q021,en,exploratory,Hybrid,9,movie:1234731,Anaconda,en
+Q021,en,exploratory,Hybrid,10,movie:1446946,Pets,en
+Q022,zh,exploratory,Dense-plot,1,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q022,zh,exploratory,Dense-plot,2,movie:1221404,Crayon Shinchan the Movie: Our Dinosaur Diary,ja
+Q022,zh,exploratory,Dense-plot,3,movie:1586876,Chiikawa the Movie: The Secret of the Mermaid Island,ja
+Q022,zh,exploratory,Dense-plot,4,movie:1228564,Boonie Bears: Time Twist,zh
+Q022,zh,exploratory,Dense-plot,5,movie:1590782,Friendship love,tr
+Q022,zh,exploratory,Dense-plot,6,movie:1214138,Fureru,ja
+Q022,zh,exploratory,Dense-plot,7,movie:1377650,Boonie Bears: Future Reborn,zh
+Q022,zh,exploratory,Dense-plot,8,movie:1418817,Kamen Rider Gavv: Invaders of the Candy House,ja
+Q022,zh,exploratory,Dense-plot,9,movie:1192209,Noah's Ark,pt
+Q022,zh,exploratory,Dense-plot,10,movie:1329578,Dream Animals the Movie,ja
+Q022,zh,exploratory,Hybrid,1,movie:1319522,Gohan,th
+Q022,zh,exploratory,Hybrid,2,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q022,zh,exploratory,Hybrid,3,movie:1221404,Crayon Shinchan the Movie: Our Dinosaur Diary,ja
+Q022,zh,exploratory,Hybrid,4,movie:1586876,Chiikawa the Movie: The Secret of the Mermaid Island,ja
+Q022,zh,exploratory,Hybrid,5,movie:1228564,Boonie Bears: Time Twist,zh
+Q022,zh,exploratory,Hybrid,6,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q022,zh,exploratory,Hybrid,7,movie:1590782,Friendship love,tr
+Q022,zh,exploratory,Hybrid,8,movie:1214138,Fureru,ja
+Q022,zh,exploratory,Hybrid,9,movie:1377650,Boonie Bears: Future Reborn,zh
+Q022,zh,exploratory,Hybrid,10,movie:1241894,Woodwalkers,de
+Q023,en,exploratory,Dense-plot,1,movie:650033,Free Fall,ru
+Q023,en,exploratory,Dense-plot,2,movie:1741456,Final Orbit,en
+Q023,en,exploratory,Dense-plot,3,movie:605722,Long Distance,en
+Q023,en,exploratory,Dense-plot,4,movie:434853,Space/Time,en
+Q023,en,exploratory,Dense-plot,5,movie:636706,Spaceman,en
+Q023,en,exploratory,Dense-plot,6,movie:1263249,Sentinel,en
+Q023,en,exploratory,Dense-plot,7,movie:1241470,Osiris,en
+Q023,en,exploratory,Dense-plot,8,movie:687163,Project Hail Mary,en
+Q023,en,exploratory,Dense-plot,9,movie:916728,Slingshot,en
+Q023,en,exploratory,Dense-plot,10,movie:1196470,Survive,fr
+Q023,en,exploratory,Hybrid,1,movie:650033,Free Fall,ru
+Q023,en,exploratory,Hybrid,2,movie:1590097,Afterlight,en
+Q023,en,exploratory,Hybrid,3,movie:434853,Space/Time,en
+Q023,en,exploratory,Hybrid,4,movie:1741456,Final Orbit,en
+Q023,en,exploratory,Hybrid,5,movie:605722,Long Distance,en
+Q023,en,exploratory,Hybrid,6,movie:636706,Spaceman,en
+Q023,en,exploratory,Hybrid,7,movie:687163,Project Hail Mary,en
+Q023,en,exploratory,Hybrid,8,movie:916728,Slingshot,en
+Q023,en,exploratory,Hybrid,9,movie:1086260,The Astronaut,en
+Q023,en,exploratory,Hybrid,10,movie:1241470,Osiris,en
+Q024,zh,exploratory,Dense-plot,1,movie:650033,Free Fall,ru
+Q024,zh,exploratory,Dense-plot,2,movie:1437707,Unstoppable,zh
+Q024,zh,exploratory,Dense-plot,3,movie:1456715,Space Mutation,zh
+Q024,zh,exploratory,Dense-plot,4,movie:434853,Space/Time,en
+Q024,zh,exploratory,Dense-plot,5,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q024,zh,exploratory,Dense-plot,6,movie:1116201,Iron Lung,en
+Q024,zh,exploratory,Dense-plot,7,movie:1741456,Final Orbit,en
+Q024,zh,exploratory,Dense-plot,8,movie:605722,Long Distance,en
+Q024,zh,exploratory,Dense-plot,9,movie:575265,Mission: Impossible - The Final Reckoning,en
+Q024,zh,exploratory,Dense-plot,10,movie:1392079,Ultraman Arc the Movie: The Clash of Light and Evil,ja
+Q024,zh,exploratory,Hybrid,1,movie:650033,Free Fall,ru
+Q024,zh,exploratory,Hybrid,2,movie:1437707,Unstoppable,zh
+Q024,zh,exploratory,Hybrid,3,movie:605722,Long Distance,en
+Q024,zh,exploratory,Hybrid,4,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q024,zh,exploratory,Hybrid,5,movie:434853,Space/Time,en
+Q024,zh,exploratory,Hybrid,6,movie:1381202,The Outer Threat,en
+Q024,zh,exploratory,Hybrid,7,movie:1741456,Final Orbit,en
+Q024,zh,exploratory,Hybrid,8,movie:1456715,Space Mutation,zh
+Q024,zh,exploratory,Hybrid,9,movie:1086260,The Astronaut,en
+Q024,zh,exploratory,Hybrid,10,movie:849178,ZsaZsa Zaturnnah vs The Amazonistas of Planet X,en
+Q025,en,exploratory,Dense-plot,1,movie:1359694,A Family,nl
+Q025,en,exploratory,Dense-plot,2,movie:1159206,Father Mother Sister Brother,en
+Q025,en,exploratory,Dense-plot,3,movie:1210794,Trouble,sv
+Q025,en,exploratory,Dense-plot,4,movie:1276704,53 Sundays,es
+Q025,en,exploratory,Dense-plot,5,movie:1327862,Regretting You,en
+Q025,en,exploratory,Dense-plot,6,movie:1404400,Tell Me Everything,he
+Q025,en,exploratory,Dense-plot,7,movie:974292,Magpie,en
+Q025,en,exploratory,Dense-plot,8,movie:616446,Brothers,en
+Q025,en,exploratory,Dense-plot,9,movie:1247811,"Wind, Talk to Me",sr
+Q025,en,exploratory,Dense-plot,10,movie:1126336,Anniversary,en
+Q025,en,exploratory,Hybrid,1,movie:1404400,Tell Me Everything,he
+Q025,en,exploratory,Hybrid,2,movie:1359694,A Family,nl
+Q025,en,exploratory,Hybrid,3,movie:1159206,Father Mother Sister Brother,en
+Q025,en,exploratory,Hybrid,4,movie:1364608,Anemone,en
+Q025,en,exploratory,Hybrid,5,movie:1210794,Trouble,sv
+Q025,en,exploratory,Hybrid,6,movie:1276704,53 Sundays,es
+Q025,en,exploratory,Hybrid,7,movie:1327862,Regretting You,en
+Q025,en,exploratory,Hybrid,8,movie:1452110,Clean Hands,en
+Q025,en,exploratory,Hybrid,9,movie:1247811,"Wind, Talk to Me",sr
+Q025,en,exploratory,Hybrid,10,movie:974292,Magpie,en
+Q026,zh,exploratory,Dense-plot,1,movie:1469141,Dear Stranger,ja
+Q026,zh,exploratory,Dense-plot,2,movie:1546855,It's OK,zh
+Q026,zh,exploratory,Dense-plot,3,movie:1247811,"Wind, Talk to Me",sr
+Q026,zh,exploratory,Dense-plot,4,movie:1359694,A Family,nl
+Q026,zh,exploratory,Dense-plot,5,movie:973628,A Normal Family,ko
+Q026,zh,exploratory,Dense-plot,6,movie:1239037,Deep Quiet Room,zh
+Q026,zh,exploratory,Dense-plot,7,movie:1000837,I'm Still Here,pt
+Q026,zh,exploratory,Dense-plot,8,movie:1228564,Boonie Bears: Time Twist,zh
+Q026,zh,exploratory,Dense-plot,9,movie:1159206,Father Mother Sister Brother,en
+Q026,zh,exploratory,Dense-plot,10,movie:1671548,Dear You,zh
+Q026,zh,exploratory,Hybrid,1,movie:1469141,Dear Stranger,ja
+Q026,zh,exploratory,Hybrid,2,movie:1247811,"Wind, Talk to Me",sr
+Q026,zh,exploratory,Hybrid,3,movie:1546855,It's OK,zh
+Q026,zh,exploratory,Hybrid,4,movie:1359694,A Family,nl
+Q026,zh,exploratory,Hybrid,5,movie:973628,A Normal Family,ko
+Q026,zh,exploratory,Hybrid,6,movie:1404400,Tell Me Everything,he
+Q026,zh,exploratory,Hybrid,7,movie:1239037,Deep Quiet Room,zh
+Q026,zh,exploratory,Hybrid,8,movie:1000837,I'm Still Here,pt
+Q026,zh,exploratory,Hybrid,9,movie:1228564,Boonie Bears: Time Twist,zh
+Q026,zh,exploratory,Hybrid,10,movie:1159206,Father Mother Sister Brother,en
+Q027,en,exploratory,Dense-plot,1,movie:592983,Spellbound,en
+Q027,en,exploratory,Dense-plot,2,movie:1214138,Fureru,ja
+Q027,en,exploratory,Dense-plot,3,movie:1561068,Magic Atlas,zh
+Q027,en,exploratory,Dense-plot,4,movie:1555734,A Mighty Adventure,xx
+Q027,en,exploratory,Dense-plot,5,movie:587370,Tales from the Magic Garden,cs
+Q027,en,exploratory,Dense-plot,6,movie:680770,Fleak,fi
+Q027,en,exploratory,Dense-plot,7,movie:1208491,Zak & Wowo: The Legend of Lendarys,fr
+Q027,en,exploratory,Dense-plot,8,movie:1067341,Warchief,en
+Q027,en,exploratory,Dense-plot,9,movie:1140521,The Magic Faraway Tree,en
+Q027,en,exploratory,Dense-plot,10,movie:639720,IF,en
+Q027,en,exploratory,Hybrid,1,movie:1555734,A Mighty Adventure,xx
+Q027,en,exploratory,Hybrid,2,movie:1208491,Zak & Wowo: The Legend of Lendarys,fr
+Q027,en,exploratory,Hybrid,3,movie:1140521,The Magic Faraway Tree,en
+Q027,en,exploratory,Hybrid,4,movie:592983,Spellbound,en
+Q027,en,exploratory,Hybrid,5,movie:1067341,Warchief,en
+Q027,en,exploratory,Hybrid,6,movie:587370,Tales from the Magic Garden,cs
+Q027,en,exploratory,Hybrid,7,movie:1214138,Fureru,ja
+Q027,en,exploratory,Hybrid,8,movie:1561068,Magic Atlas,zh
+Q027,en,exploratory,Hybrid,9,movie:1151265,Cloud Girl,fr
+Q027,en,exploratory,Hybrid,10,movie:791523,Wildwood,en
+Q028,zh,exploratory,Dense-plot,1,movie:1437707,Unstoppable,zh
+Q028,zh,exploratory,Dense-plot,2,movie:1228564,Boonie Bears: Time Twist,zh
+Q028,zh,exploratory,Dense-plot,3,movie:1469405,Aikatsu! × PriPara THE MOVIE -A Miraculous Meeting!-,ja
+Q028,zh,exploratory,Dense-plot,4,movie:1315772,Minions & Monsters,en
+Q028,zh,exploratory,Dense-plot,5,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q028,zh,exploratory,Dense-plot,6,movie:1387772,Mastermind,cn
+Q028,zh,exploratory,Dense-plot,7,movie:1304434,Nobody,zh
+Q028,zh,exploratory,Dense-plot,8,movie:1377650,Boonie Bears: Future Reborn,zh
+Q028,zh,exploratory,Dense-plot,9,movie:1147411,"Miraculous World: Tokyo, Stellar Force",fr
+Q028,zh,exploratory,Dense-plot,10,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q028,zh,exploratory,Hybrid,1,movie:1315772,Minions & Monsters,en
+Q028,zh,exploratory,Hybrid,2,movie:1437707,Unstoppable,zh
+Q028,zh,exploratory,Hybrid,3,movie:1586876,Chiikawa the Movie: The Secret of the Mermaid Island,ja
+Q028,zh,exploratory,Hybrid,4,movie:1208491,Zak & Wowo: The Legend of Lendarys,fr
+Q028,zh,exploratory,Hybrid,5,movie:1228564,Boonie Bears: Time Twist,zh
+Q028,zh,exploratory,Hybrid,6,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q028,zh,exploratory,Hybrid,7,movie:1469405,Aikatsu! × PriPara THE MOVIE -A Miraculous Meeting!-,ja
+Q028,zh,exploratory,Hybrid,8,movie:1140521,The Magic Faraway Tree,en
+Q028,zh,exploratory,Hybrid,9,movie:639720,IF,en
+Q028,zh,exploratory,Hybrid,10,movie:822653,Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-,ja
+Q029,en,exploratory,Dense-plot,1,movie:1545486,Unmadham,ml
+Q029,en,exploratory,Dense-plot,2,movie:1205892,Behind the Shadows,cn
+Q029,en,exploratory,Dense-plot,3,movie:1282960,Detained,en
+Q029,en,exploratory,Dense-plot,4,movie:1500024,Detective Dee: The Celestial Mystery,zh
+Q029,en,exploratory,Dense-plot,5,movie:1242332,Normal,en
+Q029,en,exploratory,Dense-plot,6,movie:1255718,Plainclothes,en
+Q029,en,exploratory,Dense-plot,7,movie:1597608,Ainsley McGregor Mysteries: A Case For the Watchmaker,en
+Q029,en,exploratory,Dense-plot,8,movie:1561969,Baramulla,hi
+Q029,en,exploratory,Dense-plot,9,movie:1330443,Strange Harvest,en
+Q029,en,exploratory,Dense-plot,10,movie:1181302,The Ainsley McGregor Mysteries: A Case for the Winemaker,en
+Q029,en,exploratory,Hybrid,1,movie:1282960,Detained,en
+Q029,en,exploratory,Hybrid,2,movie:1545486,Unmadham,ml
+Q029,en,exploratory,Hybrid,3,movie:1330443,Strange Harvest,en
+Q029,en,exploratory,Hybrid,4,movie:1205892,Behind the Shadows,cn
+Q029,en,exploratory,Hybrid,5,movie:1597608,Ainsley McGregor Mysteries: A Case For the Watchmaker,en
+Q029,en,exploratory,Hybrid,6,movie:1555951,Salikmata,tl
+Q029,en,exploratory,Hybrid,7,movie:1153399,Coolie,ta
+Q029,en,exploratory,Hybrid,8,movie:1500024,Detective Dee: The Celestial Mystery,zh
+Q029,en,exploratory,Hybrid,9,movie:1242332,Normal,en
+Q029,en,exploratory,Hybrid,10,movie:1255718,Plainclothes,en
+Q030,zh,exploratory,Dense-plot,1,movie:1387772,Mastermind,cn
+Q030,zh,exploratory,Dense-plot,2,movie:1240475,Hunt the Wicked,zh
+Q030,zh,exploratory,Dense-plot,3,movie:1492976,Seduced by His Lies,en
+Q030,zh,exploratory,Dense-plot,4,movie:1205892,Behind the Shadows,cn
+Q030,zh,exploratory,Dense-plot,5,movie:978592,Sleeping Dogs,en
+Q030,zh,exploratory,Dense-plot,6,movie:1255718,Plainclothes,en
+Q030,zh,exploratory,Dense-plot,7,movie:1249421,Her Turn,zh
+Q030,zh,exploratory,Dense-plot,8,movie:936245,Hidden Face,ko
+Q030,zh,exploratory,Dense-plot,9,movie:1445043,Bleed for Past,zh
+Q030,zh,exploratory,Dense-plot,10,movie:1242332,Normal,en
+Q030,zh,exploratory,Hybrid,1,movie:1387772,Mastermind,cn
+Q030,zh,exploratory,Hybrid,2,movie:1271314,GTO Revival,ja
+Q030,zh,exploratory,Hybrid,3,movie:1240475,Hunt the Wicked,zh
+Q030,zh,exploratory,Hybrid,4,movie:1492976,Seduced by His Lies,en
+Q030,zh,exploratory,Hybrid,5,movie:1205892,Behind the Shadows,cn
+Q030,zh,exploratory,Hybrid,6,movie:1330443,Strange Harvest,en
+Q030,zh,exploratory,Hybrid,7,movie:978592,Sleeping Dogs,en
+Q030,zh,exploratory,Hybrid,8,movie:1255718,Plainclothes,en
+Q030,zh,exploratory,Hybrid,9,movie:1249421,Her Turn,zh
+Q030,zh,exploratory,Hybrid,10,movie:936245,Hidden Face,ko
+Q031,en,exploratory,Dense-plot,1,movie:1022789,Inside Out 2,en
+Q031,en,exploratory,Dense-plot,2,movie:1064486,Memoir of a Snail,en
+Q031,en,exploratory,Dense-plot,3,movie:1640615,Porridge Monster,pl
+Q031,en,exploratory,Dense-plot,4,movie:1452373,Dog Ear,hu
+Q031,en,exploratory,Dense-plot,5,movie:1049082,Jumbo,id
+Q031,en,exploratory,Dense-plot,6,movie:1235761,Ramy Youssef: More Feelings,en
+Q031,en,exploratory,Dense-plot,7,movie:592983,Spellbound,en
+Q031,en,exploratory,Dense-plot,8,movie:1508427,Bâan -The Boundaries of Adulthood-,ja
+Q031,en,exploratory,Dense-plot,9,movie:1586876,Chiikawa the Movie: The Secret of the Mermaid Island,ja
+Q031,en,exploratory,Dense-plot,10,movie:1653973,Our Walls,sl
+Q031,en,exploratory,Hybrid,1,movie:1022789,Inside Out 2,en
+Q031,en,exploratory,Hybrid,2,movie:1640615,Porridge Monster,pl
+Q031,en,exploratory,Hybrid,3,movie:1064486,Memoir of a Snail,en
+Q031,en,exploratory,Hybrid,4,movie:1452373,Dog Ear,hu
+Q031,en,exploratory,Hybrid,5,movie:1049082,Jumbo,id
+Q031,en,exploratory,Hybrid,6,movie:1235761,Ramy Youssef: More Feelings,en
+Q031,en,exploratory,Hybrid,7,movie:592983,Spellbound,en
+Q031,en,exploratory,Hybrid,8,movie:1653973,Our Walls,sl
+Q031,en,exploratory,Hybrid,9,movie:1508427,Bâan -The Boundaries of Adulthood-,ja
+Q031,en,exploratory,Hybrid,10,movie:1371727,Sing: Thriller,en
+Q032,zh,exploratory,Dense-plot,1,movie:1586876,Chiikawa the Movie: The Secret of the Mermaid Island,ja
+Q032,zh,exploratory,Dense-plot,2,movie:1319473,Feeling Better,it
+Q032,zh,exploratory,Dense-plot,3,movie:1431089,"GIRLS BAND CRY The Movie: Hey, Our Future",ja
+Q032,zh,exploratory,Dense-plot,4,movie:1418817,Kamen Rider Gavv: Invaders of the Candy House,ja
+Q032,zh,exploratory,Dense-plot,5,movie:682012,Little Amélie or the Character of Rain,fr
+Q032,zh,exploratory,Dense-plot,6,movie:1359916,5 Centimeters per Second,ja
+Q032,zh,exploratory,Dense-plot,7,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q032,zh,exploratory,Dense-plot,8,movie:1387772,Mastermind,cn
+Q032,zh,exploratory,Dense-plot,9,movie:1432547,ALL YOU NEED IS KILL,ja
+Q032,zh,exploratory,Dense-plot,10,movie:1022789,Inside Out 2,en
+Q032,zh,exploratory,Hybrid,1,movie:1022789,Inside Out 2,en
+Q032,zh,exploratory,Hybrid,2,movie:1586876,Chiikawa the Movie: The Secret of the Mermaid Island,ja
+Q032,zh,exploratory,Hybrid,3,movie:1640615,Porridge Monster,pl
+Q032,zh,exploratory,Hybrid,4,movie:1319473,Feeling Better,it
+Q032,zh,exploratory,Hybrid,5,movie:1431089,"GIRLS BAND CRY The Movie: Hey, Our Future",ja
+Q032,zh,exploratory,Hybrid,6,movie:996448,Bury Us in a Lone Desert,vi
+Q032,zh,exploratory,Hybrid,7,movie:1418817,Kamen Rider Gavv: Invaders of the Candy House,ja
+Q032,zh,exploratory,Hybrid,8,movie:1363899,True Beauty: The Movie - Part 1,ja
+Q032,zh,exploratory,Hybrid,9,movie:1660526,Please,en
+Q032,zh,exploratory,Hybrid,10,movie:682012,Little Amélie or the Character of Rain,fr
+Q033,en,exploratory,Dense-plot,1,movie:1549620,Personhood,en
+Q033,en,exploratory,Dense-plot,2,movie:1084199,Companion,en
+Q033,en,exploratory,Dense-plot,3,movie:1064028,Subservience,en
+Q033,en,exploratory,Dense-plot,4,movie:1307118,Soulm8te,en
+Q033,en,exploratory,Dense-plot,5,movie:614933,Atlas,en
+Q033,en,exploratory,Dense-plot,6,movie:914206,The Beast,fr
+Q033,en,exploratory,Dense-plot,7,movie:1327819,Hoppers,en
+Q033,en,exploratory,Dense-plot,8,movie:1553969,Sheep in the Box,ja
+Q033,en,exploratory,Dense-plot,9,movie:1184918,The Wild Robot,en
+Q033,en,exploratory,Dense-plot,10,movie:777443,The Electric State,en
+Q033,en,exploratory,Hybrid,1,movie:1549620,Personhood,en
+Q033,en,exploratory,Hybrid,2,movie:1084199,Companion,en
+Q033,en,exploratory,Hybrid,3,movie:614933,Atlas,en
+Q033,en,exploratory,Hybrid,4,movie:1507206,Weird to Be Human,pl
+Q033,en,exploratory,Hybrid,5,movie:914206,The Beast,fr
+Q033,en,exploratory,Hybrid,6,movie:1295415,Mutant,zh
+Q033,en,exploratory,Hybrid,7,movie:1064028,Subservience,en
+Q033,en,exploratory,Hybrid,8,movie:1125623,Renner,en
+Q033,en,exploratory,Hybrid,9,movie:1307118,Soulm8te,en
+Q033,en,exploratory,Hybrid,10,movie:1690760,Capio,en
+Q034,zh,exploratory,Dense-plot,1,movie:1549620,Personhood,en
+Q034,zh,exploratory,Dense-plot,2,movie:914206,The Beast,fr
+Q034,zh,exploratory,Dense-plot,3,movie:1307118,Soulm8te,en
+Q034,zh,exploratory,Dense-plot,4,movie:1553969,Sheep in the Box,ja
+Q034,zh,exploratory,Dense-plot,5,movie:1084199,Companion,en
+Q034,zh,exploratory,Dense-plot,6,movie:1064028,Subservience,en
+Q034,zh,exploratory,Dense-plot,7,movie:1071585,M3GAN 2.0,en
+Q034,zh,exploratory,Dense-plot,8,movie:1327819,Hoppers,en
+Q034,zh,exploratory,Dense-plot,9,movie:777443,The Electric State,en
+Q034,zh,exploratory,Dense-plot,10,movie:1295415,Mutant,zh
+Q034,zh,exploratory,Hybrid,1,movie:1549620,Personhood,en
+Q034,zh,exploratory,Hybrid,2,movie:1084199,Companion,en
+Q034,zh,exploratory,Hybrid,3,movie:914206,The Beast,fr
+Q034,zh,exploratory,Hybrid,4,movie:1295415,Mutant,zh
+Q034,zh,exploratory,Hybrid,5,movie:1507206,Weird to Be Human,pl
+Q034,zh,exploratory,Hybrid,6,movie:1553969,Sheep in the Box,ja
+Q034,zh,exploratory,Hybrid,7,movie:1307118,Soulm8te,en
+Q034,zh,exploratory,Hybrid,8,movie:1071585,M3GAN 2.0,en
+Q034,zh,exploratory,Hybrid,9,movie:614933,Atlas,en
+Q034,zh,exploratory,Hybrid,10,movie:1064028,Subservience,en
+Q035,en,exploratory,Dense-plot,1,movie:720321,Breathe,en
+Q035,en,exploratory,Dense-plot,2,movie:1332316,Scurry,en
+Q035,en,exploratory,Dense-plot,3,movie:1198994,Send Help,en
+Q035,en,exploratory,Dense-plot,4,movie:1362052,The Sound,en
+Q035,en,exploratory,Dense-plot,5,movie:1196470,Survive,fr
+Q035,en,exploratory,Dense-plot,6,movie:1257960,Sikandar,hi
+Q035,en,exploratory,Dense-plot,7,movie:1081012,Aftermath,en
+Q035,en,exploratory,Dense-plot,8,movie:1290417,Thrash,en
+Q035,en,exploratory,Dense-plot,9,movie:1586941,Herman,en
+Q035,en,exploratory,Dense-plot,10,movie:914215,Humane,en
+Q035,en,exploratory,Hybrid,1,movie:720321,Breathe,en
+Q035,en,exploratory,Hybrid,2,movie:1332316,Scurry,en
+Q035,en,exploratory,Hybrid,3,movie:1198994,Send Help,en
+Q035,en,exploratory,Hybrid,4,movie:1279865,A New Dawn,ja
+Q035,en,exploratory,Hybrid,5,movie:1362052,The Sound,en
+Q035,en,exploratory,Hybrid,6,movie:1196470,Survive,fr
+Q035,en,exploratory,Hybrid,7,movie:1257960,Sikandar,hi
+Q035,en,exploratory,Hybrid,8,movie:1081012,Aftermath,en
+Q035,en,exploratory,Hybrid,9,movie:1290417,Thrash,en
+Q035,en,exploratory,Hybrid,10,movie:1586941,Herman,en
+Q036,zh,exploratory,Dense-plot,1,movie:650033,Free Fall,ru
+Q036,zh,exploratory,Dense-plot,2,movie:1469687,Fair Rain,en
+Q036,zh,exploratory,Dense-plot,3,movie:1437707,Unstoppable,zh
+Q036,zh,exploratory,Dense-plot,4,movie:575265,Mission: Impossible - The Final Reckoning,en
+Q036,zh,exploratory,Dense-plot,5,movie:1210794,Trouble,sv
+Q036,zh,exploratory,Dense-plot,6,movie:1322813,To Live Through Death,zh
+Q036,zh,exploratory,Dense-plot,7,movie:1058424,Hope,ko
+Q036,zh,exploratory,Dense-plot,8,movie:1523345,Against All Odds,zh
+Q036,zh,exploratory,Dense-plot,9,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q036,zh,exploratory,Dense-plot,10,movie:1251506,The Devil's Teardrop,en
+Q036,zh,exploratory,Hybrid,1,movie:1469687,Fair Rain,en
+Q036,zh,exploratory,Hybrid,2,movie:650033,Free Fall,ru
+Q036,zh,exploratory,Hybrid,3,movie:1437707,Unstoppable,zh
+Q036,zh,exploratory,Hybrid,4,movie:575265,Mission: Impossible - The Final Reckoning,en
+Q036,zh,exploratory,Hybrid,5,movie:1594363,Dogs and War: What I saw in Ukraine,ja
+Q036,zh,exploratory,Hybrid,6,movie:1210794,Trouble,sv
+Q036,zh,exploratory,Hybrid,7,movie:1322813,To Live Through Death,zh
+Q036,zh,exploratory,Hybrid,8,movie:1058424,Hope,ko
+Q036,zh,exploratory,Hybrid,9,movie:1523345,Against All Odds,zh
+Q036,zh,exploratory,Hybrid,10,movie:1521352,Sai: Disaster,ja
+Q037,en,exploratory,Dense-plot,1,movie:1165642,Lost in Starlight,ko
+Q037,en,exploratory,Dense-plot,2,movie:1351772,Bight,en
+Q037,en,exploratory,Dense-plot,3,movie:1731771,Don't,en
+Q037,en,exploratory,Dense-plot,4,movie:1167351,Longing,en
+Q037,en,exploratory,Dense-plot,5,movie:1229947,Telusu Kada,te
+Q037,en,exploratory,Dense-plot,6,movie:605722,Long Distance,en
+Q037,en,exploratory,Dense-plot,7,movie:1434580,Thalaivan Thalaivii,ta
+Q037,en,exploratory,Dense-plot,8,movie:1082900,Loveable,no
+Q037,en,exploratory,Dense-plot,9,movie:1515175,Norheimsund,es
+Q037,en,exploratory,Dense-plot,10,movie:881415,Love Me,en
+Q037,en,exploratory,Hybrid,1,movie:1165642,Lost in Starlight,ko
+Q037,en,exploratory,Hybrid,2,movie:1359916,5 Centimeters per Second,ja
+Q037,en,exploratory,Hybrid,3,movie:1515175,Norheimsund,es
+Q037,en,exploratory,Hybrid,4,movie:1731771,Don't,en
+Q037,en,exploratory,Hybrid,5,movie:1351772,Bight,en
+Q037,en,exploratory,Hybrid,6,movie:605722,Long Distance,en
+Q037,en,exploratory,Hybrid,7,movie:1434580,Thalaivan Thalaivii,ta
+Q037,en,exploratory,Hybrid,8,movie:1167351,Longing,en
+Q037,en,exploratory,Hybrid,9,movie:1371540,Umjolo: The Gone Girl,zu
+Q037,en,exploratory,Hybrid,10,movie:1229947,Telusu Kada,te
+Q038,zh,exploratory,Dense-plot,1,movie:1469141,Dear Stranger,ja
+Q038,zh,exploratory,Dense-plot,2,movie:1165642,Lost in Starlight,ko
+Q038,zh,exploratory,Dense-plot,3,movie:1590782,Friendship love,tr
+Q038,zh,exploratory,Dense-plot,4,movie:1731771,Don't,en
+Q038,zh,exploratory,Dense-plot,5,movie:1359916,5 Centimeters per Second,ja
+Q038,zh,exploratory,Dense-plot,6,movie:1261250,I am the Secret in Your Heart,zh
+Q038,zh,exploratory,Dense-plot,7,movie:1387772,Mastermind,cn
+Q038,zh,exploratory,Dense-plot,8,movie:1351772,Bight,en
+Q038,zh,exploratory,Dense-plot,9,movie:1131785,Assalamualaikum Beijing 2: Lost in Ningxia,id
+Q038,zh,exploratory,Dense-plot,10,movie:1575644,Homecoming and Going,cn
+Q038,zh,exploratory,Hybrid,1,movie:1359916,5 Centimeters per Second,ja
+Q038,zh,exploratory,Hybrid,2,movie:1165642,Lost in Starlight,ko
+Q038,zh,exploratory,Hybrid,3,movie:1469141,Dear Stranger,ja
+Q038,zh,exploratory,Hybrid,4,movie:1590782,Friendship love,tr
+Q038,zh,exploratory,Hybrid,5,movie:1731771,Don't,en
+Q038,zh,exploratory,Hybrid,6,movie:1261250,I am the Secret in Your Heart,zh
+Q038,zh,exploratory,Hybrid,7,movie:1387772,Mastermind,cn
+Q038,zh,exploratory,Hybrid,8,movie:1351772,Bight,en
+Q038,zh,exploratory,Hybrid,9,movie:1131785,Assalamualaikum Beijing 2: Lost in Ningxia,id
+Q038,zh,exploratory,Hybrid,10,movie:1495694,Beauty from Pain,en
+Q039,en,exploratory,Dense-plot,1,movie:986056,Thunderbolts*,en
+Q039,en,exploratory,Dense-plot,2,movie:1377237,Runner,en
+Q039,en,exploratory,Dense-plot,3,movie:1297181,Madharaasi,ta
+Q039,en,exploratory,Dense-plot,4,movie:969681,Spider-Man: Brand New Day,en
+Q039,en,exploratory,Dense-plot,5,movie:1383731,Protector,en
+Q039,en,exploratory,Dense-plot,6,movie:936622,Bade Miyan Chote Miyan,hi
+Q039,en,exploratory,Dense-plot,7,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q039,en,exploratory,Dense-plot,8,movie:1284046,Onslaught,en
+Q039,en,exploratory,Dense-plot,9,movie:1257960,Sikandar,hi
+Q039,en,exploratory,Dense-plot,10,movie:829402,Ultraman: Rising,en
+Q039,en,exploratory,Hybrid,1,movie:986056,Thunderbolts*,en
+Q039,en,exploratory,Hybrid,2,movie:1377237,Runner,en
+Q039,en,exploratory,Hybrid,3,movie:1153399,Coolie,ta
+Q039,en,exploratory,Hybrid,4,movie:1297181,Madharaasi,ta
+Q039,en,exploratory,Hybrid,5,movie:969681,Spider-Man: Brand New Day,en
+Q039,en,exploratory,Hybrid,6,movie:1256280,Savage,en
+Q039,en,exploratory,Hybrid,7,movie:1383731,Protector,en
+Q039,en,exploratory,Hybrid,8,movie:936622,Bade Miyan Chote Miyan,hi
+Q039,en,exploratory,Hybrid,9,movie:1128377,In Cold Light,en
+Q039,en,exploratory,Hybrid,10,movie:1439713,Mana ShankaraVaraPrasad Garu,te
+Q040,zh,exploratory,Dense-plot,1,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q040,zh,exploratory,Dense-plot,2,movie:1437707,Unstoppable,zh
+Q040,zh,exploratory,Dense-plot,3,movie:650033,Free Fall,ru
+Q040,zh,exploratory,Dense-plot,4,movie:1392079,Ultraman Arc the Movie: The Clash of Light and Evil,ja
+Q040,zh,exploratory,Dense-plot,5,movie:677561,The Legendaries,fr
+Q040,zh,exploratory,Dense-plot,6,movie:1387772,Mastermind,cn
+Q040,zh,exploratory,Dense-plot,7,movie:1508485,No Escape,zh
+Q040,zh,exploratory,Dense-plot,8,movie:1417260,The Shallows,zh
+Q040,zh,exploratory,Dense-plot,9,movie:986056,Thunderbolts*,en
+Q040,zh,exploratory,Dense-plot,10,movie:1665092,Swallowed Star The Movie  - Battle on Primal Star,zh
+Q040,zh,exploratory,Hybrid,1,movie:1607088,Boonie Bears: The Hidden Protector,zh
+Q040,zh,exploratory,Hybrid,2,movie:1290821,Shelter,en
+Q040,zh,exploratory,Hybrid,3,movie:1437707,Unstoppable,zh
+Q040,zh,exploratory,Hybrid,4,movie:650033,Free Fall,ru
+Q040,zh,exploratory,Hybrid,5,movie:1234139,Jailer 2,ta
+Q040,zh,exploratory,Hybrid,6,movie:1398725,Swallowed Star The Movie: Xueluo Continent,zh
+Q040,zh,exploratory,Hybrid,7,movie:365177,Borderlands,en
+Q040,zh,exploratory,Hybrid,8,movie:1128377,In Cold Light,en
+Q040,zh,exploratory,Hybrid,9,movie:1392079,Ultraman Arc the Movie: The Clash of Light and Evil,ja
+Q040,zh,exploratory,Hybrid,10,movie:677561,The Legendaries,fr
